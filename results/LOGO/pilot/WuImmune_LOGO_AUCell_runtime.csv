@@ -1,0 +1,2 @@
+"Method","Cells","Genes","Original_signatures_scored","LOGO_signatures","Total_signatures_scored","Pilot_signatures_saved","Batch_size","Batches","AUC_max_rank","Ranking_seconds","AUC_seconds","Scoring_seconds","Total_seconds","Package_version"
+"AUCell",50063,29733,62,8,70,9,500,101,1487,27.8496735095978,64.3662104606628,98.6684219837189,107.815500020981,"1.34.0"

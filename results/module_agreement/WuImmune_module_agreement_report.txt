@@ -1,0 +1,146 @@
+                  Annotation_level Agreement_category Number_of_modules
+celltype_major.1    celltype_major               High                43
+celltype_major.2    celltype_major       Intermediate                10
+celltype_major.3    celltype_major              Lower                 9
+celltype_minor.1    celltype_minor               High                38
+celltype_minor.2    celltype_minor       Intermediate                13
+celltype_minor.3    celltype_minor              Lower                11
+celltype_subset.1  celltype_subset               High                34
+celltype_subset.2  celltype_subset       Intermediate                17
+celltype_subset.3  celltype_subset              Lower                11
+                  Percentage
+celltype_major.1    69.35484
+celltype_major.2    16.12903
+celltype_major.3    14.51613
+celltype_minor.1    61.29032
+celltype_minor.2    20.96774
+celltype_minor.3    17.74194
+celltype_subset.1   54.83871
+celltype_subset.2   27.41935
+celltype_subset.3   17.74194
+                                 Module                     Consensus_cell_type
+63              Activated_B_cell_module                                NK cells
+64        Activated_migratory_DC_module                                     DCs
+66  Adhesion_stromal_interaction_module                              Macrophage
+67              Age_associated_B_module                            Plasmablasts
+68    Antigen_cross_presentation_module                                     DCs
+69           Autophagy_lysosomal_module                              Macrophage
+70               B_cell_identity_module                           B cells Naive
+71                           C1Q_module                              Macrophage
+74                  CD4_identity_module                            T cells CD4+
+75                  CD8_identity_module                               NKT cells
+76                 cDC1_identity_module                                     DCs
+80                  Class_switch_module                            Plasmablasts
+81            Cycling_centrosome_module                         Cycling T-cells
+82                     Cytotoxic_module                               NKT cells
+84      ECM_remodeling_migration_module                              Macrophage
+86              Endocytic_uptake_module                              Macrophage
+93                IFN_stimulated_module                              Macrophage
+94    IL1B_inflammasome_effector_module                                Monocyte
+95      Immediate_early_response_module                              Macrophage
+96             Inflammatory_cDC3_module                                Monocyte
+97    Inflammatory_monocyte_core_module                                Monocyte
+98              Innate_NK_like_T_module                               NKT cells
+99     Innate_sensing_regulation_module                                Monocyte
+101            Lipid_handling_DC_module                              Macrophage
+102                  MAIT_like_T_module                               NKT cells
+103                Memory_B_cell_module                            Plasmablasts
+104           Metabolic_rewiring_module                              Macrophage
+106                 Naive_B_cell_module                           B cells Naive
+107                 Naive_memory_module                            T cells CD4+
+109       NFkB_feedback_response_module                                Monocyte
+112  Plasma_cell_differentiation_module                            Plasmablasts
+113                Proliferating_module                         Cycling T-cells
+115                      S_phase_module                         Cycling T-cells
+117          Terminal_exhaustion_module                         Cycling T-cells
+120   Tissue_resident_macrophage_module                              Macrophage
+122                Tpex_stemlike_module                            T cells CD4+
+123                   Tph_B_help_module                         Cycling T-cells
+124                         Treg_module                         Cycling T-cells
+83             Early_dysfunction_module                                     DCs
+87                  GC_dark_zone_module                         Cycling T-cells
+89       HOBIT_tissue_adaptation_module                                NK cells
+90                   IFN_high_DC_module                              Macrophage
+100                     LAMP3_DC_module                                     DCs
+110                 pDC_identity_module                                     DCs
+111             pDC_IFN_producer_module                                     DCs
+114                 Regulatory_B_module                            Plasmablasts
+77                 cDC2_identity_module                                     DCs
+79               Chemokines_IFNG_module                                NK cells
+88                 GC_light_zone_module                                     DCs
+105   MHCII_antigen_presentation_module                                     DCs
+119                          Th2_module                                NK cells
+65     Adhesion_retention_egress_module                         Cycling T-cells
+78                 cDC3_identity_module                                Monocyte
+118                 Th1_effector_module                            T cells CD8+
+73                           CD3_module                            T cells CD8+
+72                  CD39_IL18R_T_module                            T cells CD4+
+85           Effector_activation_module                            T cells CD4+
+92     IFN_stimulated_lymphocyte_module                           B cells Naive
+108            NFkB_activated_DC_module                                Monocyte
+121               Tolerogenic_DC_module                              Macrophage
+91              IFN_responsive_B_module                                     DCs
+116          TCR_NFkB_activation_module Cycling T-cells; NK cells; T cells CD4+
+    Methods_agreeing Agreement_category
+63                 9               High
+64                 9               High
+66                 9               High
+67                 9               High
+68                 9               High
+69                 9               High
+70                 9               High
+71                 9               High
+74                 9               High
+75                 9               High
+76                 9               High
+80                 9               High
+81                 9               High
+82                 9               High
+84                 9               High
+86                 9               High
+93                 9               High
+94                 9               High
+95                 9               High
+96                 9               High
+97                 9               High
+98                 9               High
+99                 9               High
+101                9               High
+102                9               High
+103                9               High
+104                9               High
+106                9               High
+107                9               High
+109                9               High
+112                9               High
+113                9               High
+115                9               High
+117                9               High
+120                9               High
+122                9               High
+123                9               High
+124                9               High
+83                 8       Intermediate
+87                 8       Intermediate
+89                 8       Intermediate
+90                 8       Intermediate
+100                8       Intermediate
+110                8       Intermediate
+111                8       Intermediate
+114                8       Intermediate
+77                 7       Intermediate
+79                 7       Intermediate
+88                 7       Intermediate
+105                7       Intermediate
+119                7       Intermediate
+65                 6              Lower
+78                 6              Lower
+118                6              Lower
+73                 5              Lower
+72                 5              Lower
+85                 5              Lower
+92                 5              Lower
+108                5              Lower
+121                5              Lower
+91                 4              Lower
+116                3              Lower

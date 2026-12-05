@@ -1,0 +1,23 @@
+Method: ssGSEA
+Dataset: WuImmune
+Assay: RNA
+Input: log-normalized expression.
+Alpha: 0.25.
+minSize: 1.
+maxSize: Inf.
+normalize: FALSE during batch scoring.
+Parallel processing: SerialParam.
+Batch size: 500.
+Batch validation seed: 42.
+Original Script 26 scoring settings retained.
+Full expression matrix retained.
+All 62 original signatures retained.
+Eight Cytotoxic LOGO variants appended.
+Normalization factor calculated from the 62 original signatures only.
+The same normalization factor was applied to all original and modified signatures.
+Normalization factor: 17306.217376655819
+All 62 original score vectors verified.
+Only module membership was modified.
+Nine Cytotoxic pilot score vectors saved.
+Heatmap colours are normalized independently within each metric.
+Results describe whole-dataset sensitivity, not population-specific biological effects.

@@ -1,0 +1,5 @@
+"Method","Module","LOGO_module","Removed_gene","Original_module_size","LOGO_module_size","Spearman","Pearson","Ranking_disruption","Mean_signed_change","Mean_absolute_change","RMSE"
+"UCell","Plasma_cell_differentiation_module","Plasma_cell_differentiation_module__LOGO__XBP1","XBP1",4,3,0.742183959624714,0.913383553941889,0.257816040375286,-0.0324761595944377,0.0518515539073682,0.0857483430586965
+"UCell","Plasma_cell_differentiation_module","Plasma_cell_differentiation_module__LOGO__PRDM1","PRDM1",4,3,0.846820949218699,0.941196076238588,0.153179050781301,0.00180835220107522,0.0461788961501609,0.0799555456033755
+"UCell","Plasma_cell_differentiation_module","Plasma_cell_differentiation_module__LOGO__JCHAIN","JCHAIN",4,3,0.954311895674539,0.961941602412066,0.0456881043254613,0.0147620816812782,0.0341098283806665,0.0572388181714564
+"UCell","Plasma_cell_differentiation_module","Plasma_cell_differentiation_module__LOGO__MZB1","MZB1",4,3,0.977889931585027,0.968700487387612,0.0221100684149729,0.0157388571746872,0.0316928220327123,0.0512278568039492

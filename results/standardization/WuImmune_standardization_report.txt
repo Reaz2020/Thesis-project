@@ -1,0 +1,185 @@
+                                Check  Status
+1                  Dataset dimensions    PASS
+2        Normalized expression values    PASS
+3 Patient identifiers and annotations    PASS
+4 Coverage of saved module gene lists    PASS
+5               Nine scoring matrices    PASS
+6         Scoring script availability    PASS
+7             Comparison with Mahnoor PENDING
+8     Shared workflow standardization PENDING
+   Dataset Cells Genes Modules Assay Layer Non_finite_values Negative_values
+1 WuImmune 50063 29733      62   RNA  data                 0               0
+  Zero_percentage
+1        96.00335
+                Metadata_column Missing_values Unique_values
+Patient                 Patient              0            26
+celltype_major   celltype_major              0             4
+celltype_minor   celltype_minor              0            12
+celltype_subset celltype_subset              0            28
+                   Annotation_level                       Cell_type
+celltype_major.1     celltype_major                         B-cells
+celltype_major.2     celltype_major                         Myeloid
+celltype_major.3     celltype_major                    Plasmablasts
+celltype_major.4     celltype_major                         T-cells
+celltype_minor.1     celltype_minor                  B cells Memory
+celltype_minor.2     celltype_minor                   B cells Naive
+celltype_minor.3     celltype_minor                 Cycling T-cells
+celltype_minor.4     celltype_minor                 Cycling_Myeloid
+celltype_minor.5     celltype_minor                             DCs
+celltype_minor.6     celltype_minor                      Macrophage
+celltype_minor.7     celltype_minor                        Monocyte
+celltype_minor.8     celltype_minor                        NK cells
+celltype_minor.9     celltype_minor                       NKT cells
+celltype_minor.10    celltype_minor                    Plasmablasts
+celltype_minor.11    celltype_minor                    T cells CD4+
+celltype_minor.12    celltype_minor                    T cells CD8+
+celltype_subset.1   celltype_subset                  B cells Memory
+celltype_subset.2   celltype_subset                   B cells Naive
+celltype_subset.3   celltype_subset                 Cycling_Myeloid
+celltype_subset.4   celltype_subset             Myeloid_c0_DC_LAMP3
+celltype_subset.5   celltype_subset           Myeloid_c1_LAM1_FABP5
+celltype_subset.6   celltype_subset   Myeloid_c10_Macrophage_1_EGR1
+celltype_subset.7   celltype_subset           Myeloid_c11_cDC2_CD1C
+celltype_subset.8   celltype_subset     Myeloid_c12_Monocyte_1_IL1B
+celltype_subset.9   celltype_subset            Myeloid_c2_LAM2_APOE
+celltype_subset.10  celltype_subset          Myeloid_c3_cDC1_CLEC9A
+celltype_subset.11  celltype_subset         Myeloid_c4_DCs_pDC_IRF7
+celltype_subset.12  celltype_subset Myeloid_c5_Macrophage_3_SIGLEC1
+celltype_subset.13  celltype_subset    Myeloid_c7_Monocyte_3_FCGR3A
+celltype_subset.14  celltype_subset    Myeloid_c8_Monocyte_2_S100A9
+celltype_subset.15  celltype_subset  Myeloid_c9_Macrophage_2_CXCL10
+celltype_subset.16  celltype_subset                    Plasmablasts
+celltype_subset.17  celltype_subset            T_cells_c0_CD4+_CCR7
+celltype_subset.18  celltype_subset            T_cells_c1_CD4+_IL7R
+celltype_subset.19  celltype_subset    T_cells_c10_NKT_cells_FCGR3A
+celltype_subset.20  celltype_subset               T_cells_c11_MKI67
+celltype_subset.21  celltype_subset    T_cells_c2_CD4+_T-regs_FOXP3
+celltype_subset.22  celltype_subset      T_cells_c3_CD4+_Tfh_CXCL13
+celltype_subset.23  celltype_subset           T_cells_c4_CD8+_ZFP36
+celltype_subset.24  celltype_subset            T_cells_c5_CD8+_GZMK
+celltype_subset.25  celltype_subset                T_cells_c6_IFIT1
+celltype_subset.26  celltype_subset            T_cells_c7_CD8+_IFNG
+celltype_subset.27  celltype_subset            T_cells_c8_CD8+_LAG3
+celltype_subset.28  celltype_subset        T_cells_c9_NK_cells_AREG
+                   Number_of_cells Number_of_patients
+celltype_major.1              3128                 20
+celltype_major.2              9142                 26
+celltype_major.3              3044                 14
+celltype_major.4             34749                 26
+celltype_minor.1              2503                 20
+celltype_minor.2               625                  9
+celltype_minor.3              1501                 25
+celltype_minor.4               429                 25
+celltype_minor.5               940                 26
+celltype_minor.6              5510                 26
+celltype_minor.7              2263                 26
+celltype_minor.8              1835                 24
+celltype_minor.9              1100                 25
+celltype_minor.10             3044                 14
+celltype_minor.11            18956                 26
+celltype_minor.12            11357                 26
+celltype_subset.1             2503                 20
+celltype_subset.2              625                  9
+celltype_subset.3              429                 25
+celltype_subset.4              123                 23
+celltype_subset.5             1934                 26
+celltype_subset.6             2033                 24
+celltype_subset.7              333                 24
+celltype_subset.8             1287                 26
+celltype_subset.9             1034                 24
+celltype_subset.10             155                 24
+celltype_subset.11             329                 24
+celltype_subset.12              26                  1
+celltype_subset.13              54                 18
+celltype_subset.14             922                 24
+celltype_subset.15             483                 25
+celltype_subset.16            3044                 14
+celltype_subset.17            4948                 25
+celltype_subset.18            7572                 26
+celltype_subset.19            1100                 25
+celltype_subset.20            1501                 25
+celltype_subset.21            4202                 26
+celltype_subset.22            2234                 26
+celltype_subset.23            5042                 25
+celltype_subset.24             284                  6
+celltype_subset.25            1010                 25
+celltype_subset.26            3077                 26
+celltype_subset.27            1944                 23
+celltype_subset.28            1835                 24
+                   Cells_with_missing_patient
+celltype_major.1                            0
+celltype_major.2                            0
+celltype_major.3                            0
+celltype_major.4                            0
+celltype_minor.1                            0
+celltype_minor.2                            0
+celltype_minor.3                            0
+celltype_minor.4                            0
+celltype_minor.5                            0
+celltype_minor.6                            0
+celltype_minor.7                            0
+celltype_minor.8                            0
+celltype_minor.9                            0
+celltype_minor.10                           0
+celltype_minor.11                           0
+celltype_minor.12                           0
+celltype_subset.1                           0
+celltype_subset.2                           0
+celltype_subset.3                           0
+celltype_subset.4                           0
+celltype_subset.5                           0
+celltype_subset.6                           0
+celltype_subset.7                           0
+celltype_subset.8                           0
+celltype_subset.9                           0
+celltype_subset.10                          0
+celltype_subset.11                          0
+celltype_subset.12                          0
+celltype_subset.13                          0
+celltype_subset.14                          0
+celltype_subset.15                          0
+celltype_subset.16                          0
+celltype_subset.17                          0
+celltype_subset.18                          0
+celltype_subset.19                          0
+celltype_subset.20                          0
+celltype_subset.21                          0
+celltype_subset.22                          0
+celltype_subset.23                          0
+celltype_subset.24                          0
+celltype_subset.25                          0
+celltype_subset.26                          0
+celltype_subset.27                          0
+celltype_subset.28                          0
+                       Method Number_of_cells Number_of_modules Same_cell_IDs
+AddModuleScore AddModuleScore           50063                62          TRUE
+UCell                   UCell           50063                62          TRUE
+AUCell                 AUCell           50063                62          TRUE
+JASMINE               JASMINE           50063                62          TRUE
+VISION                 VISION           50063                62          TRUE
+GSVA                     GSVA           50063                62          TRUE
+singscore           singscore           50063                62          TRUE
+MeanExpr             MeanExpr           50063                62          TRUE
+ssGSEA                 ssGSEA           50063                62          TRUE
+               Same_module_names Original_cell_order_identical Missing_scores
+AddModuleScore              TRUE                          TRUE              0
+UCell                       TRUE                          TRUE              0
+AUCell                      TRUE                          TRUE              0
+JASMINE                     TRUE                          TRUE              0
+VISION                      TRUE                          TRUE              0
+GSVA                        TRUE                          TRUE              0
+singscore                   TRUE                          TRUE              0
+MeanExpr                    TRUE                          TRUE              0
+ssGSEA                      TRUE                          TRUE              0
+               Non_finite_scores Constant_modules Status
+AddModuleScore                 0                0   PASS
+UCell                          0                0   PASS
+AUCell                         0                0   PASS
+JASMINE                        0                0   PASS
+VISION                         0                0   PASS
+GSVA                           0                0   PASS
+singscore                      0                0   PASS
+MeanExpr                       0                0   PASS
+ssGSEA                         0                0   PASS
+
+Runtime: 14.67098 seconds

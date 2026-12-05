@@ -1,0 +1,21 @@
+Method: AUCell
+Dataset: WuImmune
+Assay: RNA
+Normalized expression data used.
+Random seed: 123
+Batch size: 500
+Number of cores: 1
+AUC maximum rank: top 5 percent of genes.
+Normalized AUC: TRUE
+Original Script 13 parameters retained.
+All original 62 modules retained in original order.
+Eight Cytotoxic LOGO variants appended.
+All original module scores verified.
+Only Cytotoxic pilot scores saved.
+Full expression matrix retained.
+Only module membership was modified.
+AUCell may randomly resolve tied gene ranks. Original seed and batch structure were retained.
+Original and modified signatures were scored using the same rankings within each batch.
+Removing a gene changes both signature composition and size-dependent AUC normalization.
+Heatmap colours are normalized independently within each metric.
+Results describe whole-dataset sensitivity, not population-specific biological effects.

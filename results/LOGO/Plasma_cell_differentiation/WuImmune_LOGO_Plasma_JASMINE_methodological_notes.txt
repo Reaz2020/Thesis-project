@@ -1,0 +1,17 @@
+Method: JASMINE oddsratio.
+Dataset: WuImmune.
+Module: Plasma_cell_differentiation_module.
+Branch B: Biological robustness.
+Input: log-normalized RNA expression.
+Batch size: 500.
+RankCalculation and ORCalculation retained.
+Each component normalized across all cells.
+Final score: average of normalized components.
+Each signature normalized independently.
+One original signature and four LOGO variants.
+Original score verification: PASS.
+Full expression matrix retained.
+Original dataset and original scores unchanged.
+Heatmap colours normalized within each metric.
+Score changes may reflect both gene removal and normalization.
+Biological specificity requires separate evaluation.

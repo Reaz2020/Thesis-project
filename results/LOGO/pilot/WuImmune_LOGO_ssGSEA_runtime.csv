@@ -1,0 +1,2 @@
+"Method","Cells","Genes","Original_signatures","LOGO_signatures","Total_signatures_scored","Pilot_signatures_saved","Batch_size","Number_of_batches","Batch_validation_difference","Signature_context_difference","Original_raw_minimum","Original_raw_maximum","Normalization_factor","Scoring_seconds","Total_seconds","Package_version"
+"ssGSEA",50063,29733,62,8,70,9,500,101,0,0,-2440.71747195817,14865.4999046976,17306.2173766558,174.836698055267,185.912750959396,"2.6.12"

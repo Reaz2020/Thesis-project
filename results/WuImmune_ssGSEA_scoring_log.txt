@@ -1,0 +1,365 @@
+Loading required package: SeuratObject
+Loading required package: sp
+‘SeuratObject’ was built under R 4.6.0 but the current version is
+4.6.1; it is recomended that you reinstall ‘SeuratObject’ as the ABI
+for R may have changed
+
+Attaching package: ‘SeuratObject’
+
+The following objects are masked from ‘package:base’:
+
+    intersect, t
+
+Loading WuImmune dataset...
+Genes: 29733 
+Cells: 50063 
+Modules: 62 
+GSVA version: 2.6.12 
+            used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells  10981548 586.5   17457200  932.4         NA  12334501  658.8
+Vcells 108740066 829.7  335987719 2563.4      16384 368331389 2810.2
+
+Validating batch-based scoring...
+ℹ 105285 nonzeros (less than 2^31) and 96.46% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+ℹ 46997 nonzeros (less than 2^31) and 96.84% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+ℹ 58288 nonzeros (less than 2^31) and 96.08% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Maximum difference between batched and unbatched scores: 0 
+Batch validation passed.
+            used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells  11036058 589.4   17457200  932.4         NA  17457200  932.4
+Vcells 108847100 830.5  335987719 2563.4      16384 368331389 2810.2
+
+Batch size: 500 
+Total batches: 101 
+ℹ 387652 nonzeros (less than 2^31) and 97.39% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 1 of 101 | Cells completed: 500 of 50063 
+ℹ 444612 nonzeros (less than 2^31) and 97.01% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 2 of 101 | Cells completed: 1000 of 50063 
+ℹ 397065 nonzeros (less than 2^31) and 97.33% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 3 of 101 | Cells completed: 1500 of 50063 
+ℹ 414955 nonzeros (less than 2^31) and 97.21% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 4 of 101 | Cells completed: 2000 of 50063 
+ℹ 422658 nonzeros (less than 2^31) and 97.16% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 5 of 101 | Cells completed: 2500 of 50063 
+ℹ 397541 nonzeros (less than 2^31) and 97.33% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 6 of 101 | Cells completed: 3000 of 50063 
+ℹ 389748 nonzeros (less than 2^31) and 97.38% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 7 of 101 | Cells completed: 3500 of 50063 
+ℹ 373486 nonzeros (less than 2^31) and 97.49% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 8 of 101 | Cells completed: 4000 of 50063 
+ℹ 474317 nonzeros (less than 2^31) and 96.81% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 9 of 101 | Cells completed: 4500 of 50063 
+ℹ 587440 nonzeros (less than 2^31) and 96.05% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 10 of 101 | Cells completed: 5000 of 50063 
+ℹ 854775 nonzeros (less than 2^31) and 94.25% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 11 of 101 | Cells completed: 5500 of 50063 
+ℹ 848942 nonzeros (less than 2^31) and 94.29% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 12 of 101 | Cells completed: 6000 of 50063 
+ℹ 1042053 nonzeros (less than 2^31) and 92.99% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 13 of 101 | Cells completed: 6500 of 50063 
+ℹ 1040132 nonzeros (less than 2^31) and 93.00% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 14 of 101 | Cells completed: 7000 of 50063 
+ℹ 507309 nonzeros (less than 2^31) and 96.59% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 15 of 101 | Cells completed: 7500 of 50063 
+ℹ 477062 nonzeros (less than 2^31) and 96.79% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 16 of 101 | Cells completed: 8000 of 50063 
+ℹ 687901 nonzeros (less than 2^31) and 95.37% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 17 of 101 | Cells completed: 8500 of 50063 
+ℹ 902971 nonzeros (less than 2^31) and 93.93% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 18 of 101 | Cells completed: 9000 of 50063 
+ℹ 347661 nonzeros (less than 2^31) and 97.66% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 19 of 101 | Cells completed: 9500 of 50063 
+ℹ 294469 nonzeros (less than 2^31) and 98.02% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 20 of 101 | Cells completed: 10000 of 50063 
+ℹ 270489 nonzeros (less than 2^31) and 98.18% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 21 of 101 | Cells completed: 10500 of 50063 
+ℹ 313209 nonzeros (less than 2^31) and 97.89% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 22 of 101 | Cells completed: 11000 of 50063 
+ℹ 590274 nonzeros (less than 2^31) and 96.03% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 23 of 101 | Cells completed: 11500 of 50063 
+ℹ 527048 nonzeros (less than 2^31) and 96.45% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 24 of 101 | Cells completed: 12000 of 50063 
+ℹ 545846 nonzeros (less than 2^31) and 96.33% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 25 of 101 | Cells completed: 12500 of 50063 
+ℹ 461563 nonzeros (less than 2^31) and 96.90% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 26 of 101 | Cells completed: 13000 of 50063 
+ℹ 559626 nonzeros (less than 2^31) and 96.24% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 27 of 101 | Cells completed: 13500 of 50063 
+ℹ 775860 nonzeros (less than 2^31) and 94.78% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 28 of 101 | Cells completed: 14000 of 50063 
+ℹ 854028 nonzeros (less than 2^31) and 94.26% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 29 of 101 | Cells completed: 14500 of 50063 
+ℹ 804189 nonzeros (less than 2^31) and 94.59% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 30 of 101 | Cells completed: 15000 of 50063 
+ℹ 684943 nonzeros (less than 2^31) and 95.39% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 31 of 101 | Cells completed: 15500 of 50063 
+ℹ 849754 nonzeros (less than 2^31) and 94.28% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 32 of 101 | Cells completed: 16000 of 50063 
+ℹ 349153 nonzeros (less than 2^31) and 97.65% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 33 of 101 | Cells completed: 16500 of 50063 
+ℹ 337854 nonzeros (less than 2^31) and 97.73% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 34 of 101 | Cells completed: 17000 of 50063 
+ℹ 317946 nonzeros (less than 2^31) and 97.86% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 35 of 101 | Cells completed: 17500 of 50063 
+ℹ 389392 nonzeros (less than 2^31) and 97.38% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 36 of 101 | Cells completed: 18000 of 50063 
+ℹ 621291 nonzeros (less than 2^31) and 95.82% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 37 of 101 | Cells completed: 18500 of 50063 
+ℹ 274795 nonzeros (less than 2^31) and 98.15% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 38 of 101 | Cells completed: 19000 of 50063 
+ℹ 464493 nonzeros (less than 2^31) and 96.88% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 39 of 101 | Cells completed: 19500 of 50063 
+ℹ 239263 nonzeros (less than 2^31) and 98.39% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 40 of 101 | Cells completed: 20000 of 50063 
+ℹ 432943 nonzeros (less than 2^31) and 97.09% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 41 of 101 | Cells completed: 20500 of 50063 
+ℹ 271124 nonzeros (less than 2^31) and 98.18% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 42 of 101 | Cells completed: 21000 of 50063 
+ℹ 253500 nonzeros (less than 2^31) and 98.29% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 43 of 101 | Cells completed: 21500 of 50063 
+ℹ 256537 nonzeros (less than 2^31) and 98.27% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 44 of 101 | Cells completed: 22000 of 50063 
+ℹ 248134 nonzeros (less than 2^31) and 98.33% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 45 of 101 | Cells completed: 22500 of 50063 
+ℹ 263835 nonzeros (less than 2^31) and 98.23% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 46 of 101 | Cells completed: 23000 of 50063 
+ℹ 310963 nonzeros (less than 2^31) and 97.91% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 47 of 101 | Cells completed: 23500 of 50063 
+ℹ 359541 nonzeros (less than 2^31) and 97.58% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 48 of 101 | Cells completed: 24000 of 50063 
+ℹ 484820 nonzeros (less than 2^31) and 96.74% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 49 of 101 | Cells completed: 24500 of 50063 
+ℹ 372734 nonzeros (less than 2^31) and 97.49% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 50 of 101 | Cells completed: 25000 of 50063 
+ℹ 418698 nonzeros (less than 2^31) and 97.18% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 51 of 101 | Cells completed: 25500 of 50063 
+ℹ 437799 nonzeros (less than 2^31) and 97.06% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 52 of 101 | Cells completed: 26000 of 50063 
+ℹ 560953 nonzeros (less than 2^31) and 96.23% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 53 of 101 | Cells completed: 26500 of 50063 
+ℹ 673834 nonzeros (less than 2^31) and 95.47% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 54 of 101 | Cells completed: 27000 of 50063 
+ℹ 670179 nonzeros (less than 2^31) and 95.49% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 55 of 101 | Cells completed: 27500 of 50063 
+ℹ 557363 nonzeros (less than 2^31) and 96.25% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 56 of 101 | Cells completed: 28000 of 50063 
+ℹ 763902 nonzeros (less than 2^31) and 94.86% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 57 of 101 | Cells completed: 28500 of 50063 
+ℹ 574287 nonzeros (less than 2^31) and 96.14% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 58 of 101 | Cells completed: 29000 of 50063 
+ℹ 623101 nonzeros (less than 2^31) and 95.81% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 59 of 101 | Cells completed: 29500 of 50063 
+ℹ 575080 nonzeros (less than 2^31) and 96.13% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 60 of 101 | Cells completed: 30000 of 50063 
+ℹ 530687 nonzeros (less than 2^31) and 96.43% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 61 of 101 | Cells completed: 30500 of 50063 
+ℹ 542666 nonzeros (less than 2^31) and 96.35% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 62 of 101 | Cells completed: 31000 of 50063 
+ℹ 710975 nonzeros (less than 2^31) and 95.22% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 63 of 101 | Cells completed: 31500 of 50063 
+ℹ 843175 nonzeros (less than 2^31) and 94.33% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 64 of 101 | Cells completed: 32000 of 50063 
+ℹ 1111959 nonzeros (less than 2^31) and 92.52% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 65 of 101 | Cells completed: 32500 of 50063 
+ℹ 1333044 nonzeros (less than 2^31) and 91.03% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 66 of 101 | Cells completed: 33000 of 50063 
+ℹ 723373 nonzeros (less than 2^31) and 95.13% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 67 of 101 | Cells completed: 33500 of 50063 
+ℹ 611903 nonzeros (less than 2^31) and 95.88% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 68 of 101 | Cells completed: 34000 of 50063 
+ℹ 562058 nonzeros (less than 2^31) and 96.22% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 69 of 101 | Cells completed: 34500 of 50063 
+ℹ 630054 nonzeros (less than 2^31) and 95.76% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 70 of 101 | Cells completed: 35000 of 50063 
+ℹ 578286 nonzeros (less than 2^31) and 96.11% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 71 of 101 | Cells completed: 35500 of 50063 
+ℹ 538928 nonzeros (less than 2^31) and 96.37% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 72 of 101 | Cells completed: 36000 of 50063 
+ℹ 520554 nonzeros (less than 2^31) and 96.50% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 73 of 101 | Cells completed: 36500 of 50063 
+ℹ 632101 nonzeros (less than 2^31) and 95.75% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 74 of 101 | Cells completed: 37000 of 50063 
+ℹ 676190 nonzeros (less than 2^31) and 95.45% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 75 of 101 | Cells completed: 37500 of 50063 
+ℹ 971773 nonzeros (less than 2^31) and 93.46% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 76 of 101 | Cells completed: 38000 of 50063 
+ℹ 1098105 nonzeros (less than 2^31) and 92.61% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 77 of 101 | Cells completed: 38500 of 50063 
+ℹ 536680 nonzeros (less than 2^31) and 96.39% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 78 of 101 | Cells completed: 39000 of 50063 
+ℹ 419538 nonzeros (less than 2^31) and 97.18% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 79 of 101 | Cells completed: 39500 of 50063 
+ℹ 482909 nonzeros (less than 2^31) and 96.75% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 80 of 101 | Cells completed: 40000 of 50063 
+ℹ 383879 nonzeros (less than 2^31) and 97.42% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 81 of 101 | Cells completed: 40500 of 50063 
+ℹ 575044 nonzeros (less than 2^31) and 96.13% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 82 of 101 | Cells completed: 41000 of 50063 
+ℹ 722187 nonzeros (less than 2^31) and 95.14% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 83 of 101 | Cells completed: 41500 of 50063 
+ℹ 616587 nonzeros (less than 2^31) and 95.85% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 84 of 101 | Cells completed: 42000 of 50063 
+ℹ 758544 nonzeros (less than 2^31) and 94.90% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 85 of 101 | Cells completed: 42500 of 50063 
+ℹ 1098614 nonzeros (less than 2^31) and 92.61% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 86 of 101 | Cells completed: 43000 of 50063 
+ℹ 1065924 nonzeros (less than 2^31) and 92.83% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 87 of 101 | Cells completed: 43500 of 50063 
+ℹ 1139058 nonzeros (less than 2^31) and 92.34% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 88 of 101 | Cells completed: 44000 of 50063 
+ℹ 1209874 nonzeros (less than 2^31) and 91.86% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 89 of 101 | Cells completed: 44500 of 50063 
+ℹ 1055777 nonzeros (less than 2^31) and 92.90% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 90 of 101 | Cells completed: 45000 of 50063 
+ℹ 1151730 nonzeros (less than 2^31) and 92.25% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 91 of 101 | Cells completed: 45500 of 50063 
+ℹ 406351 nonzeros (less than 2^31) and 97.27% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 92 of 101 | Cells completed: 46000 of 50063 
+ℹ 515277 nonzeros (less than 2^31) and 96.53% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 93 of 101 | Cells completed: 46500 of 50063 
+ℹ 789478 nonzeros (less than 2^31) and 94.69% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 94 of 101 | Cells completed: 47000 of 50063 
+ℹ 413119 nonzeros (less than 2^31) and 97.22% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 95 of 101 | Cells completed: 47500 of 50063 
+ℹ 398543 nonzeros (less than 2^31) and 97.32% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 96 of 101 | Cells completed: 48000 of 50063 
+ℹ 502140 nonzeros (less than 2^31) and 96.62% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 97 of 101 | Cells completed: 48500 of 50063 
+ℹ 562169 nonzeros (less than 2^31) and 96.22% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 98 of 101 | Cells completed: 49000 of 50063 
+ℹ 571844 nonzeros (less than 2^31) and 96.15% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 99 of 101 | Cells completed: 49500 of 50063 
+ℹ 743114 nonzeros (less than 2^31) and 95.00% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 100 of 101 | Cells completed: 50000 of 50063 
+ℹ 123819 nonzeros (less than 2^31) and 93.39% sparsity
+! Input expression data is sparse, but the ssGSEA algorithm does not deal with sparsity in any specific way, and data will be converted into a dense matrix format
+Batch 101 of 101 | Cells completed: 50063 of 50063 
+
+Applying global normalization...
+Raw score minimum: -2440.717 
+Raw score maximum: 14865.5 
+Normalization factor: 17306.22 
+
+====================================
+ssGSEA scoring completed successfully
+====================================
+Genes: 29733 
+Cells: 50063 
+Modules: 62 
+Total scores: 3103906 
+Total batches: 101 
+Invalid scores: 0 
+Constant modules: 0 
+Runtime in seconds: 179.8044 
+Runtime in minutes: 2.99674 
+
+Results saved in results/
+ Method Package Version Cells Genes Modules Batch_size Total_batches Alpha
+ ssGSEA    GSVA  2.6.12 50063 29733      62        500           101  0.25
+ Normalization Normalization_factor Validation_max_difference Runtime_seconds
+        Global             17306.22                         0        179.8044
+ Runtime_minutes Invalid_scores Constant_modules
+         2.99674              0                0

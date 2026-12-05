@@ -1,0 +1,10 @@
+"Module","Original_size","LOGO_variants","New_score_vectors","New_cell_scores"
+"Cytotoxic_module",8,8,72,3604536
+"Plasma_cell_differentiation_module",4,4,36,1802268
+"Memory_B_cell_module",6,6,54,2703402
+"Class_switch_module",6,6,54,2703402
+"IFN_high_DC_module",6,6,54,2703402
+"IFN_responsive_B_module",5,5,45,2252835
+"IFN_stimulated_lymphocyte_module",6,6,54,2703402
+"IFN_stimulated_module",21,21,189,9461907
+"B_cell_identity_module",7,7,63,3153969

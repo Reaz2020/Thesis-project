@@ -1,0 +1,2 @@
+"Method","Module","Cells","Original_signatures","LOGO_signatures","Total_signatures_scored","Relevant_signatures_saved","Batch_size","Number_of_batches","Alpha","Batch_validation_difference","Signature_context_difference","Original_raw_minimum","Original_raw_maximum","Normalization_factor","Scoring_seconds","Total_seconds","Package_version"
+"ssGSEA","Plasma_cell_differentiation_module",50063,62,4,66,5,500,101,0.25,0,0,-2440.71747195817,14865.4999046976,17306.2173766558,202.781490087509,214.36448597908,"2.6.12"

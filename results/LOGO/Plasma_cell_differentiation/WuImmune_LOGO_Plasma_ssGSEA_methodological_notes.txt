@@ -1,0 +1,22 @@
+Method: ssGSEA
+Dataset: WuImmune
+Module: Plasma_cell_differentiation_module
+Branch B: Biological robustness.
+Input: log-normalized RNA expression.
+Alpha: 0.25.
+Batch size: 500.
+minSize: 1.
+maxSize: Inf.
+normalize: FALSE during batch scoring.
+Parallel processing: SerialParam.
+All 62 original modules retained.
+Four LOGO variants appended.
+Normalization factor derived from original modules only.
+Same normalization factor applied to all 66 signatures.
+All 62 original scores verified.
+Full expression matrix retained.
+Only module membership was modified.
+Five relevant score vectors saved.
+Heatmap colours normalized within each metric.
+Results measure whole-dataset gene removal sensitivity.
+Biological cell-type specificity requires separate evaluation.

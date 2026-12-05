@@ -1,0 +1,19 @@
+Method: VISION
+Dataset: WuImmune
+Assay: RNA
+Input: log-normalized expression.
+Random seed: 123.
+All gene weights: 1.
+min_signature_genes: 3.
+sig_gene_threshold: 0.
+sig_norm_method: NULL.
+sig_gene_importance: TRUE.
+Original Script 16 scoring settings retained.
+Full expression matrix retained.
+All 62 original signatures retained.
+Eight LOGO variants appended.
+All 62 original score vectors verified.
+Only module membership was modified.
+Nine Cytotoxic pilot score vectors saved.
+Heatmap colours are normalized independently within each metric.
+Results describe whole-dataset sensitivity, not population-specific biological effects.

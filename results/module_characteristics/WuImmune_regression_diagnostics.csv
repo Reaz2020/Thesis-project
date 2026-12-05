@@ -1,0 +1,6 @@
+"Model","Number_of_modules","Complete_agreement","Incomplete_agreement","AIC","Converged","Extreme_fitted_probabilities","Large_standard_errors","Warnings"
+"Size_only",62,38,24,79.5094424961806,TRUE,0,FALSE,""
+"Biology_only",62,38,24,84.8286422603764,TRUE,0,FALSE,""
+"Size_and_biology",62,38,24,81.107452807145,TRUE,0,FALSE,""
+"Size_biology_detection",62,38,24,80.6879918457726,TRUE,0,FALSE,""
+"Size_biology_overlap",62,38,24,75.7097104383382,TRUE,0,FALSE,""

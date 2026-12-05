@@ -1,0 +1,14 @@
+Method: Seurat AddModuleScore
+Dataset: WuImmune
+Random seed: 123
+Assay: RNA
+Normalized expression data used.
+Original 62 modules retained in original order.
+Eight LOGO variants appended.
+All original module scores verified.
+Only Cytotoxic pilot scores saved.
+LOGO variants may have different sampled background control genes.
+Observed score changes may reflect both gene removal and background control changes.
+Fixed-background sensitivity analysis is recommended for separating these effects.
+Heatmap colours are normalized independently within each metric.
+Results describe whole-dataset sensitivity, not population-specific biological effects.

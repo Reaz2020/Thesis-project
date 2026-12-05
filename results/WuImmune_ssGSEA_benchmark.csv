@@ -1,0 +1,2 @@
+"Method","Package","Version","Cells","Genes","Modules","Batch_size","Total_batches","Alpha","Normalization","Normalization_factor","Validation_max_difference","Runtime_seconds","Runtime_minutes","Invalid_scores","Constant_modules"
+"ssGSEA","GSVA","2.6.12",50063,29733,62,500,101,0.25,"Global",17306.2173766558,0,179.804380893707,2.99673968156179,0,0

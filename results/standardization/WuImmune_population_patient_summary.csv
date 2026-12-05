@@ -1,0 +1,45 @@
+"Annotation_level","Cell_type","Number_of_cells","Number_of_patients","Cells_with_missing_patient"
+"celltype_major","B-cells",3128,20,0
+"celltype_major","Myeloid",9142,26,0
+"celltype_major","Plasmablasts",3044,14,0
+"celltype_major","T-cells",34749,26,0
+"celltype_minor","B cells Memory",2503,20,0
+"celltype_minor","B cells Naive",625,9,0
+"celltype_minor","Cycling T-cells",1501,25,0
+"celltype_minor","Cycling_Myeloid",429,25,0
+"celltype_minor","DCs",940,26,0
+"celltype_minor","Macrophage",5510,26,0
+"celltype_minor","Monocyte",2263,26,0
+"celltype_minor","NK cells",1835,24,0
+"celltype_minor","NKT cells",1100,25,0
+"celltype_minor","Plasmablasts",3044,14,0
+"celltype_minor","T cells CD4+",18956,26,0
+"celltype_minor","T cells CD8+",11357,26,0
+"celltype_subset","B cells Memory",2503,20,0
+"celltype_subset","B cells Naive",625,9,0
+"celltype_subset","Cycling_Myeloid",429,25,0
+"celltype_subset","Myeloid_c0_DC_LAMP3",123,23,0
+"celltype_subset","Myeloid_c1_LAM1_FABP5",1934,26,0
+"celltype_subset","Myeloid_c10_Macrophage_1_EGR1",2033,24,0
+"celltype_subset","Myeloid_c11_cDC2_CD1C",333,24,0
+"celltype_subset","Myeloid_c12_Monocyte_1_IL1B",1287,26,0
+"celltype_subset","Myeloid_c2_LAM2_APOE",1034,24,0
+"celltype_subset","Myeloid_c3_cDC1_CLEC9A",155,24,0
+"celltype_subset","Myeloid_c4_DCs_pDC_IRF7",329,24,0
+"celltype_subset","Myeloid_c5_Macrophage_3_SIGLEC1",26,1,0
+"celltype_subset","Myeloid_c7_Monocyte_3_FCGR3A",54,18,0
+"celltype_subset","Myeloid_c8_Monocyte_2_S100A9",922,24,0
+"celltype_subset","Myeloid_c9_Macrophage_2_CXCL10",483,25,0
+"celltype_subset","Plasmablasts",3044,14,0
+"celltype_subset","T_cells_c0_CD4+_CCR7",4948,25,0
+"celltype_subset","T_cells_c1_CD4+_IL7R",7572,26,0
+"celltype_subset","T_cells_c10_NKT_cells_FCGR3A",1100,25,0
+"celltype_subset","T_cells_c11_MKI67",1501,25,0
+"celltype_subset","T_cells_c2_CD4+_T-regs_FOXP3",4202,26,0
+"celltype_subset","T_cells_c3_CD4+_Tfh_CXCL13",2234,26,0
+"celltype_subset","T_cells_c4_CD8+_ZFP36",5042,25,0
+"celltype_subset","T_cells_c5_CD8+_GZMK",284,6,0
+"celltype_subset","T_cells_c6_IFIT1",1010,25,0
+"celltype_subset","T_cells_c7_CD8+_IFNG",3077,26,0
+"celltype_subset","T_cells_c8_CD8+_LAG3",1944,23,0
+"celltype_subset","T_cells_c9_NK_cells_AREG",1835,24,0

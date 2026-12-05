@@ -1,0 +1,15 @@
+Method: UCell
+Dataset: WuImmune
+Assay: RNA
+Normalized expression data used.
+Chunk size: 500
+Number of cores: 1
+Original Script 12 parameters retained.
+Full expression matrix retained.
+Only module membership was modified.
+Original Cytotoxic scores reproduced.
+UCell uses within-cell gene rankings.
+Removing a gene changes both gene composition and signature size.
+Observed score changes do not establish biological causality.
+Heatmap colours are normalized independently within each metric.
+Results describe whole-dataset sensitivity, not population-specific biological effects.

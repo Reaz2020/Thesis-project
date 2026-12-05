@@ -1,0 +1,18 @@
+Method: singscore
+Dataset: WuImmune
+Assay: RNA
+Input: log-normalized expression.
+Batch size: 128.
+Ranking ties method: average.
+Scoring function: simpleScore.
+centerScore: TRUE.
+Original Script 24 scoring settings retained.
+Full expression matrix retained.
+One original Cytotoxic signature scored.
+Eight LOGO variants scored.
+Original Cytotoxic scores reproduced.
+Only module membership was modified.
+Original and modified signatures use the same within-cell gene rankings.
+Removing a gene changes module composition and size-dependent score normalization.
+Heatmap colours are normalized independently within each metric.
+Results describe whole-dataset sensitivity, not population-specific biological effects.

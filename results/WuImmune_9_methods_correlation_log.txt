@@ -1,0 +1,648 @@
+Loading required package: SeuratObject
+Loading required package: sp
+‘SeuratObject’ was built under R 4.6.0 but the current version is
+4.6.1; it is recomended that you reinstall ‘SeuratObject’ as the ABI
+for R may have changed
+
+Attaching package: ‘SeuratObject’
+
+The following objects are masked from ‘package:base’:
+
+    intersect, t
+
+Loading WuImmune dataset...
+Total cells: 50063 
+Total modules: 62 
+          used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells 3533343 188.8    6618721  353.5         NA   4748854  253.7
+Vcells 6993769  53.4  323418239 2467.5      16384 347365695 2650.2
+Methods: 9 
+Unique method pairs: 36 
+Loading scores: AddModuleScore 
+Loading scores: UCell 
+Loading scores: AUCell 
+Loading scores: JASMINE 
+Loading scores: VISION 
+Loading scores: GSVA 
+Loading scores: singscore 
+Loading scores: MeanExpr 
+Loading scores: ssGSEA 
+           used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells  3535693 188.9    6618721  353.5         NA   4748854  253.7
+Vcells 35111998 267.9  258734592 1974.0      16384 347365695 2650.2
+
+All nine scoring matrices loaded and aligned.
+
+POPULATION COUNTS
+    Population Number_of_cells
+     All_cells           50063
+       B_cells            3128
+       T_cells           34749
+   CD4_T_cells           18956
+ Myeloid_cells            9142
+      NK_cells            1835
+Missing major annotations: 0 
+Missing minor annotations: 0 
+
+====================================
+Population: All_cells 
+Cells: 50063 
+====================================
+Module 1 of 62 | Activated_B_cell_module 
+Module 2 of 62 | Activated_migratory_DC_module 
+Module 3 of 62 | Adhesion_retention_egress_module 
+Module 4 of 62 | Adhesion_stromal_interaction_module 
+Module 5 of 62 | Age_associated_B_module 
+Module 6 of 62 | Antigen_cross_presentation_module 
+Module 7 of 62 | Autophagy_lysosomal_module 
+Module 8 of 62 | B_cell_identity_module 
+Module 9 of 62 | C1Q_module 
+Module 10 of 62 | CD39_IL18R_T_module 
+Module 11 of 62 | CD3_module 
+Module 12 of 62 | CD4_identity_module 
+Module 13 of 62 | CD8_identity_module 
+Module 14 of 62 | cDC1_identity_module 
+Module 15 of 62 | cDC2_identity_module 
+Module 16 of 62 | cDC3_identity_module 
+Module 17 of 62 | Chemokines_IFNG_module 
+Module 18 of 62 | Class_switch_module 
+Module 19 of 62 | Cycling_centrosome_module 
+Module 20 of 62 | Cytotoxic_module 
+Module 21 of 62 | Early_dysfunction_module 
+Module 22 of 62 | ECM_remodeling_migration_module 
+Module 23 of 62 | Effector_activation_module 
+Module 24 of 62 | Endocytic_uptake_module 
+Module 25 of 62 | GC_dark_zone_module 
+Module 26 of 62 | GC_light_zone_module 
+Module 27 of 62 | HOBIT_tissue_adaptation_module 
+Module 28 of 62 | IFN_high_DC_module 
+Module 29 of 62 | IFN_responsive_B_module 
+Module 30 of 62 | IFN_stimulated_lymphocyte_module 
+Module 31 of 62 | IFN_stimulated_module 
+Module 32 of 62 | IL1B_inflammasome_effector_module 
+Module 33 of 62 | Immediate_early_response_module 
+Module 34 of 62 | Inflammatory_cDC3_module 
+Module 35 of 62 | Inflammatory_monocyte_core_module 
+Module 36 of 62 | Innate_NK_like_T_module 
+Module 37 of 62 | Innate_sensing_regulation_module 
+Module 38 of 62 | LAMP3_DC_module 
+Module 39 of 62 | Lipid_handling_DC_module 
+Module 40 of 62 | MAIT_like_T_module 
+Module 41 of 62 | Memory_B_cell_module 
+Module 42 of 62 | Metabolic_rewiring_module 
+Module 43 of 62 | MHCII_antigen_presentation_module 
+Module 44 of 62 | Naive_B_cell_module 
+Module 45 of 62 | Naive_memory_module 
+Module 46 of 62 | NFkB_activated_DC_module 
+Module 47 of 62 | NFkB_feedback_response_module 
+Module 48 of 62 | pDC_identity_module 
+Module 49 of 62 | pDC_IFN_producer_module 
+Module 50 of 62 | Plasma_cell_differentiation_module 
+Module 51 of 62 | Proliferating_module 
+Module 52 of 62 | Regulatory_B_module 
+Module 53 of 62 | S_phase_module 
+Module 54 of 62 | TCR_NFkB_activation_module 
+Module 55 of 62 | Terminal_exhaustion_module 
+Module 56 of 62 | Th1_effector_module 
+Module 57 of 62 | Th2_module 
+Module 58 of 62 | Tissue_resident_macrophage_module 
+Module 59 of 62 | Tolerogenic_DC_module 
+Module 60 of 62 | Tpex_stemlike_module 
+Module 61 of 62 | Tph_B_help_module 
+Module 62 of 62 | Treg_module 
+
+Completed population: All_cells 
+Undefined Spearman correlations: 0 
+Undefined Pearson correlations: 0 
+
+====================================
+Population: B_cells 
+Cells: 3128 
+====================================
+Module 1 of 62 | Activated_B_cell_module 
+Module 2 of 62 | Activated_migratory_DC_module 
+Module 3 of 62 | Adhesion_retention_egress_module 
+Module 4 of 62 | Adhesion_stromal_interaction_module 
+Module 5 of 62 | Age_associated_B_module 
+Module 6 of 62 | Antigen_cross_presentation_module 
+Module 7 of 62 | Autophagy_lysosomal_module 
+Module 8 of 62 | B_cell_identity_module 
+Module 9 of 62 | C1Q_module 
+Module 10 of 62 | CD39_IL18R_T_module 
+Module 11 of 62 | CD3_module 
+Module 12 of 62 | CD4_identity_module 
+Module 13 of 62 | CD8_identity_module 
+Module 14 of 62 | cDC1_identity_module 
+Module 15 of 62 | cDC2_identity_module 
+Module 16 of 62 | cDC3_identity_module 
+Module 17 of 62 | Chemokines_IFNG_module 
+Module 18 of 62 | Class_switch_module 
+Module 19 of 62 | Cycling_centrosome_module 
+Module 20 of 62 | Cytotoxic_module 
+Module 21 of 62 | Early_dysfunction_module 
+Module 22 of 62 | ECM_remodeling_migration_module 
+Module 23 of 62 | Effector_activation_module 
+Module 24 of 62 | Endocytic_uptake_module 
+Module 25 of 62 | GC_dark_zone_module 
+Module 26 of 62 | GC_light_zone_module 
+Module 27 of 62 | HOBIT_tissue_adaptation_module 
+Module 28 of 62 | IFN_high_DC_module 
+Module 29 of 62 | IFN_responsive_B_module 
+Module 30 of 62 | IFN_stimulated_lymphocyte_module 
+Module 31 of 62 | IFN_stimulated_module 
+Module 32 of 62 | IL1B_inflammasome_effector_module 
+Module 33 of 62 | Immediate_early_response_module 
+Module 34 of 62 | Inflammatory_cDC3_module 
+Module 35 of 62 | Inflammatory_monocyte_core_module 
+Module 36 of 62 | Innate_NK_like_T_module 
+Module 37 of 62 | Innate_sensing_regulation_module 
+Module 38 of 62 | LAMP3_DC_module 
+Module 39 of 62 | Lipid_handling_DC_module 
+Module 40 of 62 | MAIT_like_T_module 
+Module 41 of 62 | Memory_B_cell_module 
+Module 42 of 62 | Metabolic_rewiring_module 
+Module 43 of 62 | MHCII_antigen_presentation_module 
+Module 44 of 62 | Naive_B_cell_module 
+Module 45 of 62 | Naive_memory_module 
+Module 46 of 62 | NFkB_activated_DC_module 
+Module 47 of 62 | NFkB_feedback_response_module 
+Module 48 of 62 | pDC_identity_module 
+Module 49 of 62 | pDC_IFN_producer_module 
+Module 50 of 62 | Plasma_cell_differentiation_module 
+Module 51 of 62 | Proliferating_module 
+Module 52 of 62 | Regulatory_B_module 
+Module 53 of 62 | S_phase_module 
+Module 54 of 62 | TCR_NFkB_activation_module 
+Module 55 of 62 | Terminal_exhaustion_module 
+Module 56 of 62 | Th1_effector_module 
+Module 57 of 62 | Th2_module 
+Module 58 of 62 | Tissue_resident_macrophage_module 
+Module 59 of 62 | Tolerogenic_DC_module 
+Module 60 of 62 | Tpex_stemlike_module 
+Module 61 of 62 | Tph_B_help_module 
+Module 62 of 62 | Treg_module 
+
+Completed population: B_cells 
+Undefined Spearman correlations: 0 
+Undefined Pearson correlations: 0 
+
+====================================
+Population: T_cells 
+Cells: 34749 
+====================================
+Module 1 of 62 | Activated_B_cell_module 
+Module 2 of 62 | Activated_migratory_DC_module 
+Module 3 of 62 | Adhesion_retention_egress_module 
+Module 4 of 62 | Adhesion_stromal_interaction_module 
+Module 5 of 62 | Age_associated_B_module 
+Module 6 of 62 | Antigen_cross_presentation_module 
+Module 7 of 62 | Autophagy_lysosomal_module 
+Module 8 of 62 | B_cell_identity_module 
+Module 9 of 62 | C1Q_module 
+Module 10 of 62 | CD39_IL18R_T_module 
+Module 11 of 62 | CD3_module 
+Module 12 of 62 | CD4_identity_module 
+Module 13 of 62 | CD8_identity_module 
+Module 14 of 62 | cDC1_identity_module 
+Module 15 of 62 | cDC2_identity_module 
+Module 16 of 62 | cDC3_identity_module 
+Module 17 of 62 | Chemokines_IFNG_module 
+Module 18 of 62 | Class_switch_module 
+Module 19 of 62 | Cycling_centrosome_module 
+Module 20 of 62 | Cytotoxic_module 
+Module 21 of 62 | Early_dysfunction_module 
+Module 22 of 62 | ECM_remodeling_migration_module 
+Module 23 of 62 | Effector_activation_module 
+Module 24 of 62 | Endocytic_uptake_module 
+Module 25 of 62 | GC_dark_zone_module 
+Module 26 of 62 | GC_light_zone_module 
+Module 27 of 62 | HOBIT_tissue_adaptation_module 
+Module 28 of 62 | IFN_high_DC_module 
+Module 29 of 62 | IFN_responsive_B_module 
+Module 30 of 62 | IFN_stimulated_lymphocyte_module 
+Module 31 of 62 | IFN_stimulated_module 
+Module 32 of 62 | IL1B_inflammasome_effector_module 
+Module 33 of 62 | Immediate_early_response_module 
+Module 34 of 62 | Inflammatory_cDC3_module 
+Module 35 of 62 | Inflammatory_monocyte_core_module 
+Module 36 of 62 | Innate_NK_like_T_module 
+Module 37 of 62 | Innate_sensing_regulation_module 
+Module 38 of 62 | LAMP3_DC_module 
+Module 39 of 62 | Lipid_handling_DC_module 
+Module 40 of 62 | MAIT_like_T_module 
+Module 41 of 62 | Memory_B_cell_module 
+Module 42 of 62 | Metabolic_rewiring_module 
+Module 43 of 62 | MHCII_antigen_presentation_module 
+Module 44 of 62 | Naive_B_cell_module 
+Module 45 of 62 | Naive_memory_module 
+Module 46 of 62 | NFkB_activated_DC_module 
+Module 47 of 62 | NFkB_feedback_response_module 
+Module 48 of 62 | pDC_identity_module 
+Module 49 of 62 | pDC_IFN_producer_module 
+Module 50 of 62 | Plasma_cell_differentiation_module 
+Module 51 of 62 | Proliferating_module 
+Module 52 of 62 | Regulatory_B_module 
+Module 53 of 62 | S_phase_module 
+Module 54 of 62 | TCR_NFkB_activation_module 
+Module 55 of 62 | Terminal_exhaustion_module 
+Module 56 of 62 | Th1_effector_module 
+Module 57 of 62 | Th2_module 
+Module 58 of 62 | Tissue_resident_macrophage_module 
+Module 59 of 62 | Tolerogenic_DC_module 
+Module 60 of 62 | Tpex_stemlike_module 
+Module 61 of 62 | Tph_B_help_module 
+Module 62 of 62 | Treg_module 
+
+Completed population: T_cells 
+Undefined Spearman correlations: 0 
+Undefined Pearson correlations: 0 
+
+====================================
+Population: CD4_T_cells 
+Cells: 18956 
+====================================
+Module 1 of 62 | Activated_B_cell_module 
+Module 2 of 62 | Activated_migratory_DC_module 
+Module 3 of 62 | Adhesion_retention_egress_module 
+Module 4 of 62 | Adhesion_stromal_interaction_module 
+Module 5 of 62 | Age_associated_B_module 
+Module 6 of 62 | Antigen_cross_presentation_module 
+Module 7 of 62 | Autophagy_lysosomal_module 
+Module 8 of 62 | B_cell_identity_module 
+Module 9 of 62 | C1Q_module 
+Module 10 of 62 | CD39_IL18R_T_module 
+Module 11 of 62 | CD3_module 
+Module 12 of 62 | CD4_identity_module 
+Module 13 of 62 | CD8_identity_module 
+Module 14 of 62 | cDC1_identity_module 
+Module 15 of 62 | cDC2_identity_module 
+Module 16 of 62 | cDC3_identity_module 
+Module 17 of 62 | Chemokines_IFNG_module 
+Module 18 of 62 | Class_switch_module 
+Module 19 of 62 | Cycling_centrosome_module 
+Module 20 of 62 | Cytotoxic_module 
+Module 21 of 62 | Early_dysfunction_module 
+Module 22 of 62 | ECM_remodeling_migration_module 
+Module 23 of 62 | Effector_activation_module 
+Module 24 of 62 | Endocytic_uptake_module 
+Module 25 of 62 | GC_dark_zone_module 
+Module 26 of 62 | GC_light_zone_module 
+Module 27 of 62 | HOBIT_tissue_adaptation_module 
+Module 28 of 62 | IFN_high_DC_module 
+Module 29 of 62 | IFN_responsive_B_module 
+Module 30 of 62 | IFN_stimulated_lymphocyte_module 
+Module 31 of 62 | IFN_stimulated_module 
+Module 32 of 62 | IL1B_inflammasome_effector_module 
+Module 33 of 62 | Immediate_early_response_module 
+Module 34 of 62 | Inflammatory_cDC3_module 
+Module 35 of 62 | Inflammatory_monocyte_core_module 
+Module 36 of 62 | Innate_NK_like_T_module 
+Module 37 of 62 | Innate_sensing_regulation_module 
+Module 38 of 62 | LAMP3_DC_module 
+Module 39 of 62 | Lipid_handling_DC_module 
+Module 40 of 62 | MAIT_like_T_module 
+Module 41 of 62 | Memory_B_cell_module 
+Module 42 of 62 | Metabolic_rewiring_module 
+Module 43 of 62 | MHCII_antigen_presentation_module 
+Module 44 of 62 | Naive_B_cell_module 
+Module 45 of 62 | Naive_memory_module 
+Module 46 of 62 | NFkB_activated_DC_module 
+Module 47 of 62 | NFkB_feedback_response_module 
+Module 48 of 62 | pDC_identity_module 
+Module 49 of 62 | pDC_IFN_producer_module 
+Module 50 of 62 | Plasma_cell_differentiation_module 
+Module 51 of 62 | Proliferating_module 
+Module 52 of 62 | Regulatory_B_module 
+Module 53 of 62 | S_phase_module 
+Module 54 of 62 | TCR_NFkB_activation_module 
+Module 55 of 62 | Terminal_exhaustion_module 
+Module 56 of 62 | Th1_effector_module 
+Module 57 of 62 | Th2_module 
+Module 58 of 62 | Tissue_resident_macrophage_module 
+Module 59 of 62 | Tolerogenic_DC_module 
+Module 60 of 62 | Tpex_stemlike_module 
+Module 61 of 62 | Tph_B_help_module 
+Module 62 of 62 | Treg_module 
+
+Completed population: CD4_T_cells 
+Undefined Spearman correlations: 0 
+Undefined Pearson correlations: 0 
+
+====================================
+Population: Myeloid_cells 
+Cells: 9142 
+====================================
+Module 1 of 62 | Activated_B_cell_module 
+Module 2 of 62 | Activated_migratory_DC_module 
+Module 3 of 62 | Adhesion_retention_egress_module 
+Module 4 of 62 | Adhesion_stromal_interaction_module 
+Module 5 of 62 | Age_associated_B_module 
+Module 6 of 62 | Antigen_cross_presentation_module 
+Module 7 of 62 | Autophagy_lysosomal_module 
+Module 8 of 62 | B_cell_identity_module 
+Module 9 of 62 | C1Q_module 
+Module 10 of 62 | CD39_IL18R_T_module 
+Module 11 of 62 | CD3_module 
+Module 12 of 62 | CD4_identity_module 
+Module 13 of 62 | CD8_identity_module 
+Module 14 of 62 | cDC1_identity_module 
+Module 15 of 62 | cDC2_identity_module 
+Module 16 of 62 | cDC3_identity_module 
+Module 17 of 62 | Chemokines_IFNG_module 
+Module 18 of 62 | Class_switch_module 
+Module 19 of 62 | Cycling_centrosome_module 
+Module 20 of 62 | Cytotoxic_module 
+Module 21 of 62 | Early_dysfunction_module 
+Module 22 of 62 | ECM_remodeling_migration_module 
+Module 23 of 62 | Effector_activation_module 
+Module 24 of 62 | Endocytic_uptake_module 
+Module 25 of 62 | GC_dark_zone_module 
+Module 26 of 62 | GC_light_zone_module 
+Module 27 of 62 | HOBIT_tissue_adaptation_module 
+Module 28 of 62 | IFN_high_DC_module 
+Module 29 of 62 | IFN_responsive_B_module 
+Module 30 of 62 | IFN_stimulated_lymphocyte_module 
+Module 31 of 62 | IFN_stimulated_module 
+Module 32 of 62 | IL1B_inflammasome_effector_module 
+Module 33 of 62 | Immediate_early_response_module 
+Module 34 of 62 | Inflammatory_cDC3_module 
+Module 35 of 62 | Inflammatory_monocyte_core_module 
+Module 36 of 62 | Innate_NK_like_T_module 
+Module 37 of 62 | Innate_sensing_regulation_module 
+Module 38 of 62 | LAMP3_DC_module 
+Module 39 of 62 | Lipid_handling_DC_module 
+Module 40 of 62 | MAIT_like_T_module 
+Module 41 of 62 | Memory_B_cell_module 
+Module 42 of 62 | Metabolic_rewiring_module 
+Module 43 of 62 | MHCII_antigen_presentation_module 
+Module 44 of 62 | Naive_B_cell_module 
+Module 45 of 62 | Naive_memory_module 
+Module 46 of 62 | NFkB_activated_DC_module 
+Module 47 of 62 | NFkB_feedback_response_module 
+Module 48 of 62 | pDC_identity_module 
+Module 49 of 62 | pDC_IFN_producer_module 
+Module 50 of 62 | Plasma_cell_differentiation_module 
+Module 51 of 62 | Proliferating_module 
+Module 52 of 62 | Regulatory_B_module 
+Module 53 of 62 | S_phase_module 
+Module 54 of 62 | TCR_NFkB_activation_module 
+Module 55 of 62 | Terminal_exhaustion_module 
+Module 56 of 62 | Th1_effector_module 
+Module 57 of 62 | Th2_module 
+Module 58 of 62 | Tissue_resident_macrophage_module 
+Module 59 of 62 | Tolerogenic_DC_module 
+Module 60 of 62 | Tpex_stemlike_module 
+Module 61 of 62 | Tph_B_help_module 
+Module 62 of 62 | Treg_module 
+
+Completed population: Myeloid_cells 
+Undefined Spearman correlations: 0 
+Undefined Pearson correlations: 0 
+
+====================================
+Population: NK_cells 
+Cells: 1835 
+====================================
+Module 1 of 62 | Activated_B_cell_module 
+Module 2 of 62 | Activated_migratory_DC_module 
+Module 3 of 62 | Adhesion_retention_egress_module 
+Module 4 of 62 | Adhesion_stromal_interaction_module 
+Module 5 of 62 | Age_associated_B_module 
+Module 6 of 62 | Antigen_cross_presentation_module 
+Module 7 of 62 | Autophagy_lysosomal_module 
+Module 8 of 62 | B_cell_identity_module 
+Module 9 of 62 | C1Q_module 
+Module 10 of 62 | CD39_IL18R_T_module 
+Module 11 of 62 | CD3_module 
+Module 12 of 62 | CD4_identity_module 
+Module 13 of 62 | CD8_identity_module 
+Module 14 of 62 | cDC1_identity_module 
+Module 15 of 62 | cDC2_identity_module 
+Module 16 of 62 | cDC3_identity_module 
+Module 17 of 62 | Chemokines_IFNG_module 
+Module 18 of 62 | Class_switch_module 
+Module 19 of 62 | Cycling_centrosome_module 
+Module 20 of 62 | Cytotoxic_module 
+Module 21 of 62 | Early_dysfunction_module 
+Module 22 of 62 | ECM_remodeling_migration_module 
+Module 23 of 62 | Effector_activation_module 
+Module 24 of 62 | Endocytic_uptake_module 
+Module 25 of 62 | GC_dark_zone_module 
+Module 26 of 62 | GC_light_zone_module 
+Module 27 of 62 | HOBIT_tissue_adaptation_module 
+Module 28 of 62 | IFN_high_DC_module 
+Module 29 of 62 | IFN_responsive_B_module 
+Module 30 of 62 | IFN_stimulated_lymphocyte_module 
+Module 31 of 62 | IFN_stimulated_module 
+Module 32 of 62 | IL1B_inflammasome_effector_module 
+Module 33 of 62 | Immediate_early_response_module 
+Module 34 of 62 | Inflammatory_cDC3_module 
+Module 35 of 62 | Inflammatory_monocyte_core_module 
+Module 36 of 62 | Innate_NK_like_T_module 
+Module 37 of 62 | Innate_sensing_regulation_module 
+Module 38 of 62 | LAMP3_DC_module 
+Module 39 of 62 | Lipid_handling_DC_module 
+Module 40 of 62 | MAIT_like_T_module 
+Module 41 of 62 | Memory_B_cell_module 
+Module 42 of 62 | Metabolic_rewiring_module 
+Module 43 of 62 | MHCII_antigen_presentation_module 
+Module 44 of 62 | Naive_B_cell_module 
+Module 45 of 62 | Naive_memory_module 
+Module 46 of 62 | NFkB_activated_DC_module 
+Module 47 of 62 | NFkB_feedback_response_module 
+Module 48 of 62 | pDC_identity_module 
+Module 49 of 62 | pDC_IFN_producer_module 
+Module 50 of 62 | Plasma_cell_differentiation_module 
+Module 51 of 62 | Proliferating_module 
+Module 52 of 62 | Regulatory_B_module 
+Module 53 of 62 | S_phase_module 
+Module 54 of 62 | TCR_NFkB_activation_module 
+Module 55 of 62 | Terminal_exhaustion_module 
+Module 56 of 62 | Th1_effector_module 
+Module 57 of 62 | Th2_module 
+Module 58 of 62 | Tissue_resident_macrophage_module 
+Module 59 of 62 | Tolerogenic_DC_module 
+Module 60 of 62 | Tpex_stemlike_module 
+Module 61 of 62 | Tph_B_help_module 
+Module 62 of 62 | Treg_module 
+
+Completed population: NK_cells 
+Undefined Spearman correlations: 0 
+Undefined Pearson correlations: 0 
+
+Shared SD color scale: 0 to 0.4 
+Saved heatmap: All_cells Mean_Spearman 
+Saved heatmap: All_cells SD_Spearman 
+Saved heatmap: All_cells Mean_Pearson 
+Saved heatmap: All_cells SD_Pearson 
+Saved heatmap: B_cells Mean_Spearman 
+Saved heatmap: B_cells SD_Spearman 
+Saved heatmap: B_cells Mean_Pearson 
+Saved heatmap: B_cells SD_Pearson 
+Saved heatmap: T_cells Mean_Spearman 
+Saved heatmap: T_cells SD_Spearman 
+Saved heatmap: T_cells Mean_Pearson 
+Saved heatmap: T_cells SD_Pearson 
+Saved heatmap: CD4_T_cells Mean_Spearman 
+Saved heatmap: CD4_T_cells SD_Spearman 
+Saved heatmap: CD4_T_cells Mean_Pearson 
+Saved heatmap: CD4_T_cells SD_Pearson 
+Saved heatmap: Myeloid_cells Mean_Spearman 
+Saved heatmap: Myeloid_cells SD_Spearman 
+Saved heatmap: Myeloid_cells Mean_Pearson 
+Saved heatmap: Myeloid_cells SD_Pearson 
+Saved heatmap: NK_cells Mean_Spearman 
+Saved heatmap: NK_cells SD_Spearman 
+Saved heatmap: NK_cells Mean_Pearson 
+Saved heatmap: NK_cells SD_Pearson 
+
+============================================
+NINE-METHOD CORRELATION ANALYSIS COMPLETED
+============================================
+Methods: 9 
+Modules: 62 
+Method pairs: 36 
+Populations: 6 
+Module-level comparison rows: 13392 
+Total attempted correlations: 26784 
+Valid Spearman correlations: 13392 
+Valid Pearson correlations: 13392 
+Undefined Spearman correlations: 0 
+Undefined Pearson correlations: 0 
+Heatmaps: 24 
+Runtime in seconds: 28.2441 
+Runtime in minutes: 0.4707351 
+
+POPULATION AGREEMENT SUMMARY
+    Population Number_of_cells Mean_pairwise_Spearman Mean_pairwise_Pearson
+     All_cells           50063              0.8518455             0.8790049
+       B_cells            3128              0.8094903             0.8588542
+       T_cells           34749              0.8160468             0.8568122
+   CD4_T_cells           18956              0.8013230             0.8536041
+ Myeloid_cells            9142              0.7781922             0.8098874
+      NK_cells            1835              0.8157814             0.8532443
+ Average_SD_Spearman Average_SD_Pearson Undefined_Spearman Undefined_Pearson
+           0.1099253         0.07878226                  0                 0
+           0.1605608         0.11343923                  0                 0
+           0.1510690         0.10467959                  0                 0
+           0.1595116         0.10644865                  0                 0
+           0.1469993         0.09736345                  0                 0
+           0.1462671         0.10454738                  0                 0
+
+FULL DATASET METHOD AGREEMENT
+ Population        Method1   Method2 Number_of_cells Mean_Spearman SD_Spearman
+  All_cells         VISION singscore           50063     0.9889008  0.01388047
+  All_cells      singscore    ssGSEA           50063     0.9660111  0.02759967
+  All_cells          UCell  MeanExpr           50063     0.9637107  0.02559322
+  All_cells AddModuleScore    VISION           50063     0.9628406  0.02156689
+  All_cells         VISION    ssGSEA           50063     0.9556474  0.03501066
+  All_cells AddModuleScore singscore           50063     0.9393209  0.02906549
+  All_cells          UCell    AUCell           50063     0.9368714  0.05721572
+  All_cells           GSVA singscore           50063     0.9333122  0.04219591
+  All_cells         VISION      GSVA           50063     0.9209801  0.04794086
+  All_cells AddModuleScore    ssGSEA           50063     0.9126586  0.04226325
+  All_cells         AUCell  MeanExpr           50063     0.9114069  0.06115303
+  All_cells           GSVA    ssGSEA           50063     0.9090852  0.05260430
+  All_cells         VISION  MeanExpr           50063     0.9019757  0.10819051
+  All_cells      singscore  MeanExpr           50063     0.8998543  0.10758326
+  All_cells AddModuleScore      GSVA           50063     0.8820770  0.05630269
+  All_cells AddModuleScore  MeanExpr           50063     0.8647515  0.09955645
+  All_cells          UCell    VISION           50063     0.8631009  0.10605862
+  All_cells       MeanExpr    ssGSEA           50063     0.8616282  0.10517150
+  All_cells          UCell   JASMINE           50063     0.8571283  0.23201350
+  All_cells          UCell singscore           50063     0.8543883  0.10308518
+  All_cells         AUCell    VISION           50063     0.8494070  0.10757258
+  All_cells AddModuleScore     UCell           50063     0.8450021  0.09718961
+  All_cells         AUCell singscore           50063     0.8408901  0.10491104
+  All_cells AddModuleScore    AUCell           50063     0.8336866  0.10312095
+  All_cells          UCell    ssGSEA           50063     0.8245220  0.09845822
+  All_cells        JASMINE  MeanExpr           50063     0.8243158  0.25971689
+  All_cells           GSVA  MeanExpr           50063     0.8144145  0.11192158
+  All_cells         AUCell    ssGSEA           50063     0.8127568  0.09895880
+  All_cells         AUCell   JASMINE           50063     0.8008974  0.21710630
+  All_cells          UCell      GSVA           50063     0.7763172  0.10628843
+  All_cells         AUCell      GSVA           50063     0.7695177  0.10305737
+  All_cells        JASMINE    VISION           50063     0.7112924  0.23075132
+  All_cells        JASMINE singscore           50063     0.7042524  0.24288141
+  All_cells AddModuleScore   JASMINE           50063     0.6878097  0.20522966
+  All_cells        JASMINE    ssGSEA           50063     0.6772587  0.24244813
+  All_cells        JASMINE      GSVA           50063     0.6084474  0.25364879
+ Mean_Pearson  SD_Pearson Valid_Spearman_Modules Valid_Pearson_Modules
+    0.9523192 0.024156298                     62                    62
+    0.9476098 0.048654886                     62                    62
+    0.9675147 0.019970801                     62                    62
+    0.9785256 0.009642167                     62                    62
+    0.9132744 0.052688741                     62                    62
+    0.9128586 0.043048607                     62                    62
+    0.9766709 0.019492283                     62                    62
+    0.9354791 0.034323386                     62                    62
+    0.8790573 0.048420276                     62                    62
+    0.8857801 0.056295113                     62                    62
+    0.9488525 0.033795237                     62                    62
+    0.8806015 0.059175541                     62                    62
+    0.9895260 0.007252206                     62                    62
+    0.9705370 0.011251245                     62                    62
+    0.8555767 0.058673359                     62                    62
+    0.9587636 0.017650740                     62                    62
+    0.9489262 0.023260636                     62                    62
+    0.9245829 0.052212294                     62                    62
+    0.7954940 0.199143664                     62                    62
+    0.9191850 0.042967591                     62                    62
+    0.9332527 0.031880814                     62                    62
+    0.9358005 0.024093563                     62                    62
+    0.9046232 0.051956645                     62                    62
+    0.9238758 0.029237772                     62                    62
+    0.8791848 0.060626220                     62                    62
+    0.7765423 0.222593951                     62                    62
+    0.8927872 0.047827332                     62                    62
+    0.8661384 0.064149162                     62                    62
+    0.7753000 0.193169467                     62                    62
+    0.8509086 0.067155876                     62                    62
+    0.8400283 0.072638701                     62                    62
+    0.7538743 0.218805968                     62                    62
+    0.7270966 0.234214189                     62                    62
+    0.7234639 0.205357952                     62                    62
+    0.7013232 0.233729669                     62                    62
+    0.6188425 0.216648863                     62                    62
+ Total_Modules
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+            62
+
+Results saved to: results/nine_methods 
+Figures saved to: figures/nine_methods 
+
+Analysis completed successfully.

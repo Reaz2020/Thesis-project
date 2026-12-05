@@ -1,0 +1,2 @@
+"Method","Module","Cells","Original_signatures","LOGO_signatures","Minimum_signature_genes","Signature_gene_threshold","Signature_normalization","Signature_gene_importance","Random_seed","Scoring_seconds","Total_seconds"
+"VISION","Plasma_cell_differentiation_module",50063,1,4,3,0,"NULL",TRUE,123,7.12890100479126,14.6465380191803

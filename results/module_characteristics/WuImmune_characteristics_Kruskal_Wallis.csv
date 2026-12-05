@@ -1,0 +1,25 @@
+"Annotation_level","Characteristic","Statistic","P_value","Status","Adjusted_P_value"
+"celltype_major","Module_size",2.99879325802544,0.223264831037618,"Tested",0.314708370481052
+"celltype_major","Coverage_percentage",NA,NA,"Not tested: constant variable",NA
+"celltype_major","Mean_gene_detection_percentage",0.311095234125986,0.855946318308776,"Tested",0.855946318308776
+"celltype_major","Median_gene_detection_percentage",1.31377548676401,0.518462414224342,"Tested",0.604872816595066
+"celltype_major","Number_of_overlapping_modules",2.98516222719859,0.224791693200752,"Tested",0.314708370481052
+"celltype_major","Number_of_high_overlap_modules",9.38838073144817,0.00914827112418575,"Tested",0.0213459659564334
+"celltype_major","Maximum_Jaccard",13.5483299366219,0.0011429244797513,"Tested",0.00800047135825912
+"celltype_major","Mean_Jaccard",10.4613508358702,0.00534991065649023,"Tested",0.0187246872977158
+"celltype_minor","Module_size",4.37671251188476,0.112100862384318,"Tested",0.196176509172556
+"celltype_minor","Coverage_percentage",NA,NA,"Not tested: constant variable",NA
+"celltype_minor","Mean_gene_detection_percentage",5.53433154282052,0.0628398551027182,"Tested",0.196176509172556
+"celltype_minor","Median_gene_detection_percentage",4.45862217819082,0.107602533166131,"Tested",0.196176509172556
+"celltype_minor","Number_of_overlapping_modules",2.2747729139526,0.32065597582086,"Tested",0.37409863845767
+"celltype_minor","Number_of_high_overlap_modules",1.55231750509954,0.460170248493817,"Tested",0.460170248493817
+"celltype_minor","Maximum_Jaccard",5.30247810971915,0.0705637265430422,"Tested",0.196176509172556
+"celltype_minor","Mean_Jaccard",3.87536706451947,0.144037221198731,"Tested",0.201652109678223
+"celltype_subset","Module_size",0.705075516284813,0.702902029034746,"Tested",0.754744903260734
+"celltype_subset","Coverage_percentage",NA,NA,"Not tested: constant variable",NA
+"celltype_subset","Mean_gene_detection_percentage",6.74950918783935,0.0342265166764197,"Tested",0.119792808367469
+"celltype_subset","Median_gene_detection_percentage",9.21740119988213,0.00996475810631093,"Tested",0.0697533067441765
+"celltype_subset","Number_of_overlapping_modules",0.562750926604156,0.754744903260734,"Tested",0.754744903260734
+"celltype_subset","Number_of_high_overlap_modules",4.22749386717436,0.12078454582385,"Tested",0.253183755650336
+"celltype_subset","Maximum_Jaccard",3.42022396718146,0.18084553975024,"Tested",0.253183755650336
+"celltype_subset","Mean_Jaccard",3.71061182337977,0.156405089210714,"Tested",0.253183755650336

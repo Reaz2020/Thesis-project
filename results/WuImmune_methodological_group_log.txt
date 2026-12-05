@@ -1,0 +1,131 @@
+Correlation results loaded successfully.
+Total method-pair rows: 216 
+
+METHODOLOGICAL GROUPS
+         Method            Group
+ AddModuleScore Expression-based
+         VISION Expression-based
+       MeanExpr Expression-based
+          UCell       Rank-based
+         AUCell       Rank-based
+      singscore       Rank-based
+        JASMINE           Hybrid
+           GSVA Enrichment-based
+         ssGSEA Enrichment-based
+
+METHOD PAIR COUNTS
+
+Different groups       Same group 
+              29                7 
+
+WITHIN-GROUP VS BETWEEN-GROUP AGREEMENT
+    Population     Relationship Number_of_pairs Mean_Spearman Mean_Pearson
+     All_cells       Same group               7     0.8958290    0.9439851
+     All_cells Different groups              29     0.8412288    0.8633201
+       B_cells       Same group               7     0.8532961    0.9263720
+       B_cells Different groups              29     0.7989165    0.8425568
+       T_cells       Same group               7     0.8661026    0.9269215
+       T_cells Different groups              29     0.8039643    0.8398893
+   CD4_T_cells       Same group               7     0.8511722    0.9234229
+   CD4_T_cells Different groups              29     0.7892904    0.8367513
+ Myeloid_cells       Same group               7     0.8403100    0.8777952
+ Myeloid_cells Different groups              29     0.7631983    0.7934958
+      NK_cells       Same group               7     0.8770077    0.9283501
+      NK_cells Different groups              29     0.8010026    0.8351153
+ Average_SD_Spearman Average_SD_Pearson
+          0.07816144         0.02973388
+          0.11759249         0.09062152
+          0.13841023         0.05789377
+          0.16590746         0.12684676
+          0.13237175         0.05085401
+          0.15558212         0.11767197
+          0.14285618         0.05401442
+          0.16353192         0.11910519
+          0.13518739         0.07632359
+          0.14985046         0.10244204
+          0.12054874         0.04783587
+          0.15247495         0.11823637
+
+AGREEMENT DIFFERENCES
+    Population Same_group_Spearman Different_group_Spearman Spearman_difference
+     All_cells           0.8958290                0.8412288          0.05460017
+       B_cells           0.8532961                0.7989165          0.05437953
+       T_cells           0.8661026                0.8039643          0.06213831
+   CD4_T_cells           0.8511722                0.7892904          0.06188181
+ Myeloid_cells           0.8403100                0.7631983          0.07711176
+      NK_cells           0.8770077                0.8010026          0.07600516
+ Same_group_Pearson Different_group_Pearson Pearson_difference
+          0.9439851               0.8633201         0.08066507
+          0.9263720               0.8425568         0.08381520
+          0.9269215               0.8398893         0.08703219
+          0.9234229               0.8367513         0.08667166
+          0.8777952               0.7934958         0.08429945
+          0.9283501               0.8351153         0.09323476
+
+ Spearman clustering order:
+ Position         Method Literature_group
+        1        JASMINE           Hybrid
+        2         AUCell       Rank-based
+        3       MeanExpr Expression-based
+        4          UCell       Rank-based
+        5           GSVA Enrichment-based
+        6 AddModuleScore Expression-based
+        7         ssGSEA Enrichment-based
+        8         VISION Expression-based
+        9      singscore       Rank-based
+
+ Pearson clustering order:
+ Position         Method Literature_group
+        1        JASMINE           Hybrid
+        2           GSVA Enrichment-based
+        3      singscore       Rank-based
+        4         ssGSEA Enrichment-based
+        5          UCell       Rank-based
+        6         AUCell       Rank-based
+        7 AddModuleScore Expression-based
+        8         VISION Expression-based
+        9       MeanExpr Expression-based
+
+============================================
+METHODOLOGICAL GROUP COMPARISON COMPLETED
+============================================
+Methods: 9 
+Methodological groups: 4 
+Populations: 6 
+Unique method pairs per population: 36
+Same-group pairs per population: 7
+Different-group pairs per population: 29
+Total method-pair rows: 216 
+
+FINAL GROUP AGREEMENT SUMMARY
+    Population Same_group_Spearman Different_group_Spearman Spearman_difference
+     All_cells           0.8958290                0.8412288          0.05460017
+       B_cells           0.8532961                0.7989165          0.05437953
+       T_cells           0.8661026                0.8039643          0.06213831
+   CD4_T_cells           0.8511722                0.7892904          0.06188181
+ Myeloid_cells           0.8403100                0.7631983          0.07711176
+      NK_cells           0.8770077                0.8010026          0.07600516
+ Same_group_Pearson Different_group_Pearson Pearson_difference
+          0.9439851               0.8633201         0.08066507
+          0.9263720               0.8425568         0.08381520
+          0.9269215               0.8398893         0.08703219
+          0.9234229               0.8367513         0.08667166
+          0.8777952               0.7934958         0.08429945
+          0.9283501               0.8351153         0.09323476
+
+FULL DATASET STRONGEST AND WEAKEST PAIRS
+        Metric Agreement_type Method1   Method2     Relationship Mean_Spearman
+ Mean_Spearman      Strongest  VISION singscore Different groups     0.9889008
+ Mean_Spearman        Weakest JASMINE      GSVA Different groups     0.6084474
+  Mean_Pearson      Strongest  VISION  MeanExpr       Same group     0.9019757
+  Mean_Pearson        Weakest JASMINE      GSVA Different groups     0.6084474
+ Mean_Pearson
+    0.9523192
+    0.6188425
+    0.9895260
+    0.6188425
+
+Results saved to: results/methodological_groups 
+Figures saved to: figures/methodological_groups 
+
+Analysis completed successfully.

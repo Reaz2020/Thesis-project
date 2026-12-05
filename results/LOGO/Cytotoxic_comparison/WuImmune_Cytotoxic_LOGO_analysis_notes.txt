@@ -1,0 +1,18 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Module: Cytotoxic.
+Nine scoring methods.
+Eight leave-one-gene-out variants per method.
+72 gene removal experiments.
+No module scores recalculated.
+Primary metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Gene influence is ranked from highest to lowest ranking disruption.
+Method robustness is ranked from lowest to highest mean ranking disruption.
+The method ranking is preliminary and specific to the Cytotoxic module.
+Raw RMSE and absolute score changes are not averaged across methods because score scales differ.
+Standard deviations are descriptive and are not confidence intervals.
+Gene influence agreement compares eight gene-removal effects between methods.
+High robustness does not necessarily indicate biological correctness.
+Biological cell-type specificity must be evaluated before module refinement.
+Original score verification was performed in the preceding scoring scripts.

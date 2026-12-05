@@ -1,0 +1,107 @@
+R version 4.6.1 (2026-06-24)
+Platform: aarch64-apple-darwin23
+Running under: macOS Sonoma 14.4.1
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: Europe/Stockholm
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] Matrix_1.7-5       Seurat_5.5.1       SeuratObject_5.4.0 sp_2.2-3          
+
+loaded via a namespace (and not attached):
+  [1] RcppAnnoy_0.0.23            splines_4.6.1              
+  [3] later_1.4.8                 VISION_3.0.2               
+  [5] tibble_3.3.1                R.oo_1.27.1                
+  [7] polyclip_1.10-7             graph_1.90.0               
+  [9] XML_3.99-0.25               fastDummies_1.7.6          
+ [11] lifecycle_1.0.5             edgeR_4.10.7               
+ [13] pbmcapply_1.5.1             globals_0.19.1             
+ [15] lattice_0.22-9              MASS_7.3-65                
+ [17] magrittr_2.0.5              limma_3.68.5               
+ [19] plotly_4.12.1               httpuv_1.6.17              
+ [21] otel_0.2.0                  sctransform_0.4.3          
+ [23] spam_2.11-4                 spatstat.sparse_3.2-0      
+ [25] reticulate_1.46.0           cowplot_1.2.0              
+ [27] pbapply_1.7-4               DBI_1.3.0                  
+ [29] RColorBrewer_1.1-3          abind_1.4-8                
+ [31] wordspace_0.2-9             Rtsne_0.17                 
+ [33] quadprog_1.5-8              GenomicRanges_1.64.0       
+ [35] purrr_1.2.2                 R.utils_2.13.0             
+ [37] BiocGenerics_0.58.1         IRanges_2.46.0             
+ [39] S4Vectors_0.50.3            ggrepel_0.9.8              
+ [41] irlba_2.3.7                 listenv_1.0.0              
+ [43] spatstat.utils_3.2-4        GSVA_2.6.12                
+ [45] vegan_2.7-6                 goftest_1.2-3              
+ [47] RSpectra_0.16-2             spatstat.random_3.5-1      
+ [49] annotate_1.90.0             fitdistrplus_1.2-6         
+ [51] parallelly_1.48.0           permute_0.9-10             
+ [53] webutils_1.2.3              DelayedMatrixStats_1.34.0  
+ [55] codetools_0.2-20            DelayedArray_0.38.2        
+ [57] tidyselect_1.2.1            memuse_4.2-3               
+ [59] farver_2.1.2                UCell_2.16.0               
+ [61] matrixStats_1.5.0           stats4_4.6.1               
+ [63] spatstat.explore_3.8-2      Seqinfo_1.2.0              
+ [65] jsonlite_2.0.0              BiocNeighbors_2.6.0        
+ [67] progressr_1.0.0             ggridges_0.5.7             
+ [69] survival_3.8-6              tools_4.6.1                
+ [71] ica_1.0-3                   Rcpp_1.1.2                 
+ [73] glue_1.8.1                  gridExtra_2.3.1            
+ [75] SparseArray_1.12.3          mgcv_1.9-4                 
+ [77] MatrixGenerics_1.24.0       AUCell_1.34.0              
+ [79] HDF5Array_1.40.0            dplyr_1.2.1                
+ [81] fastmap_1.2.0               rhdf5filters_1.24.1        
+ [83] rsvd_1.0.6                  digest_0.6.39              
+ [85] R6_2.6.1                    mime_0.13                  
+ [87] scattermore_1.2             tensor_1.5.1               
+ [89] spatstat.data_3.1-9         RSQLite_3.53.3             
+ [91] h5mread_1.4.1               R.methodsS3_1.8.2          
+ [93] tidyr_1.3.2                 generics_0.1.4             
+ [95] data.table_1.18.6.1         httr_1.4.8                 
+ [97] htmlwidgets_1.6.4           S4Arrays_1.12.1            
+ [99] uwot_0.2.4                  pkgconfig_2.0.3            
+[101] gtable_0.3.6                iotools_0.4-0.1            
+[103] blob_1.3.0                  lmtest_0.9-40              
+[105] S7_0.2.2                    SingleCellExperiment_1.34.0
+[107] XVector_0.52.0              htmltools_0.5.9            
+[109] dotCall64_1.2               swagger_5.32.1             
+[111] GSEABase_1.74.0             scales_1.4.0               
+[113] Biobase_2.72.0              logging_0.10-111           
+[115] png_0.1-9                   SpatialExperiment_1.22.0   
+[117] spatstat.univar_3.2-0       plumber_1.3.3              
+[119] rjson_0.2.23                reshape2_1.4.5             
+[121] nlme_3.1-169                rhdf5_2.56.1               
+[123] zoo_1.9-0                   cachem_1.1.0               
+[125] stringr_1.6.0               KernSmooth_2.23-26         
+[127] parallel_4.6.1              miniUI_0.1.2               
+[129] AnnotationDbi_1.74.0        pillar_1.11.1              
+[131] grid_4.6.1                  fastICA_1.2-8              
+[133] vctrs_0.7.3                 RANN_2.6.3                 
+[135] promises_1.5.0              xtable_1.8-8               
+[137] cluster_2.1.8.2             singscore_1.32.0           
+[139] magick_2.9.1                locfit_1.5-9.12            
+[141] cli_3.6.6                   compiler_4.6.1             
+[143] rlang_1.3.0                 crayon_1.5.3               
+[145] future.apply_1.20.2         mclust_6.1.3               
+[147] plyr_1.8.9                  stringi_1.8.9              
+[149] viridisLite_0.4.3           deldir_2.0-4               
+[151] BiocParallel_1.46.0         Biostrings_2.80.2          
+[153] spatstat.geom_3.8-2         sparsesvd_0.2-3            
+[155] RcppHNSW_0.7.0              patchwork_1.3.2            
+[157] sparseMatrixStats_1.24.0    bit64_4.8.6                
+[159] future_1.75.0               Rhdf5lib_2.0.0             
+[161] ggplot2_4.0.3               statmod_1.5.2              
+[163] KEGGREST_1.52.2             shiny_1.14.0               
+[165] SummarizedExperiment_1.42.0 ROCR_1.0-12                
+[167] igraph_2.3.3                memoise_2.0.1              
+[169] phangorn_2.12.1             fastmatch_1.1-8            
+[171] bit_4.6.0                   ape_5.8-1                  

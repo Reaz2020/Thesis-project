@@ -783,3 +783,1041 @@ The highest method agreement was observed between **AddModuleScore and VISION** 
 These findings support method shortlisting rather than establishing a universally best scoring algorithm. AUROC measures agreement with existing annotations, and high inter-method correlation does not necessarily indicate biological accuracy. The custom JASMINE implementation requires further validation.
 
 The selected methods and their saved module scores can be forwarded for downstream analysis and validation.
+
+
+
+## Analysis Workflow and Findings
+
+Last updated: 2 December 2026
+
+### 1. Research Objective
+
+The objective of this analysis is to develop and evaluate an explainable gene module-based framework for single-cell immune profiling.
+
+The analysis investigates whether curated immune gene modules can capture:
+
+- Immune cell identity.
+- Functional cell states.
+- Shared biological programs.
+- Consistent biological signals across different gene module scoring methods.
+- Interpretable features for downstream machine learning applications.
+
+The workflow progressively evaluates dataset quality, scoring performance, methodological agreement, biological specificity, module composition, and gene-level contributions.
+
+---
+
+### 2. Initial Dataset and Gene Module Exploration
+
+**Scripts:** 01–06
+
+#### Analysis performed
+
+- Explored the initial single-cell datasets.
+- Examined the structure of the 62 curated immune gene modules.
+- Checked the availability of module genes in the expression dataset.
+- Investigated gene overlap between modules.
+- Examined available cell annotations and dataset metadata.
+
+#### Findings
+
+- The gene modules represent different aspects of immune cell identity and function.
+- Several modules share genes, indicating potential biological relationships and redundancy.
+- Overlapping genes were retained because the same gene can participate in multiple biological programs.
+
+#### Outcome
+
+The WuImmune dataset was selected for subsequent module scoring and methodological evaluation.
+
+---
+
+### 3. WuImmune Dataset Preparation and Reclustering
+
+**Script:** 07
+
+#### Analysis performed
+
+The WuImmune dataset was prepared using Seurat.
+
+The preprocessing workflow included:
+
+1. Loading the original dataset.
+2. Log-normalization of gene expression.
+3. Identification of 3,000 highly variable genes.
+4. Scaling of variable genes.
+5. Principal component analysis (PCA).
+6. Nearest-neighbor graph construction.
+7. Cell clustering.
+8. UMAP visualization.
+
+The original cell annotations and patient identifiers were preserved.
+
+#### Dataset characteristics
+
+| Characteristic | Value |
+|---|---:|
+| Total cells | 50,063 |
+| Total genes | 29,733 |
+| Patients | 26 |
+| Major cell types | 4 |
+| Minor cell types | 12 |
+| Detailed cell subsets | 28 |
+| Gene modules | 62 |
+
+The 3,000 highly variable genes were used for dimensionality reduction, not as the complete gene universe for module scoring.
+
+#### Outcome
+
+A common preprocessed dataset was established for evaluating the gene module scoring methods.
+
+**Main output:**
+
+`data/WuImmune_reclustered.rds`
+
+---
+
+### 4. Gene Module Preparation and Coverage
+
+**Scripts:** 08–10
+
+#### Analysis performed
+
+- Examined the original module structure.
+- Checked module gene availability in WuImmune.
+- Removed unavailable genes.
+- Prepared individual gene lists for all 62 modules.
+- Retained biologically meaningful gene overlap between modules.
+
+#### Findings
+
+- All 62 modules were retained.
+- Three unavailable genes were removed during module preparation.
+- The resulting module library contains 474 gene entries.
+- These entries represent 324 unique genes.
+
+#### Outcome
+
+A common gene module library was established for all scoring methods.
+
+**Main output:**
+
+`data/WuImmune_62_modules_available.rds`
+
+---
+
+### 5. Gene Module Scoring
+
+**Scripts:** 11–17 and 24–26
+
+#### Analysis performed
+
+Nine gene module scoring methods were successfully implemented and evaluated.
+
+| Method | Primary methodological group |
+|---|---|
+| AddModuleScore | Expression-based |
+| UCell | Rank-based |
+| AUCell | Rank-based |
+| JASMINE | Hybrid |
+| VISION | Expression-based |
+| GSVA | Enrichment-based |
+| singscore | Rank-based |
+| MeanExpr | Expression-based |
+| ssGSEA | Enrichment-based |
+
+All nine methods used the same log-normalized expression dataset as their common starting input.
+
+Method-specific ranking, enrichment, background correction, and other transformations were applied according to the implemented scoring procedures.
+
+The methodological groups represent the primary scoring principles used in this study. They are not necessarily mutually exclusive descriptions of the algorithms.
+
+#### Findings
+
+Each method generated:
+
+- 50,063 cell-level observations.
+- 62 module scores per cell.
+- 3,103,906 module scores per method.
+
+Across all nine methods, a total of 27,935,154 module scores were generated.
+
+VAM was attempted but was not included in the final nine-method comparison because its implementation was unsuccessful in the current workflow.
+
+#### Outcome
+
+Nine comparable cell-by-module score matrices were established.
+
+**Main output pattern:**
+
+`results/WuImmune_<METHOD>_scores.rds`
+
+`results/WuImmune_<METHOD>_scores.csv`
+
+---
+
+### 6. Computational Performance Evaluation
+
+**Script:** 19 and individual scoring scripts
+
+#### Analysis performed
+
+The computational runtime of the scoring methods was recorded during their implementation.
+
+#### Recorded runtimes
+
+| Method | Runtime (seconds) |
+|---|---:|
+| MeanExpr | 5.86 |
+| VISION | 10.09 |
+| AddModuleScore | 18.30 |
+| AUCell | 97.27 |
+| singscore | 165.52 |
+| ssGSEA | 179.80 |
+| UCell | 196.95 |
+| JASMINE | 3,195.19 |
+| GSVA | 9,965.57 |
+
+#### Findings
+
+- MeanExpr, VISION, and AddModuleScore had relatively short recorded runtimes.
+- JASMINE and GSVA required substantially longer computation.
+- Computational efficiency varied considerably between methods.
+
+These runtimes describe the implemented workflows and are not necessarily universal performance characteristics of the algorithms.
+
+#### Outcome
+
+Computational efficiency was identified as an additional criterion for selecting methods for downstream applications.
+
+---
+
+### 7. Initial Biological Performance Evaluation
+
+**Scripts:** 20–21
+
+#### Analysis performed
+
+An initial biological evaluation was conducted using six scoring methods and ten selected immune identity modules.
+
+The area under the receiver operating characteristic curve (AUROC) was used to evaluate how well module scores distinguished corresponding annotated cell populations from other cells.
+
+#### Findings
+
+| Method | Mean AUROC |
+|---|---:|
+| VISION | 0.8926 |
+| AddModuleScore | 0.8918 |
+| UCell | 0.8831 |
+| AUCell | 0.8824 |
+| GSVA | 0.8764 |
+| JASMINE | 0.8059 |
+
+- VISION and AddModuleScore showed the highest mean AUROC values in this initial evaluation.
+- Most evaluated methods demonstrated good discrimination for the selected identity modules.
+- JASMINE showed comparatively lower mean AUROC.
+
+#### Interpretation
+
+The results suggest that curated immune identity modules can capture information relevant to annotated immune cell populations.
+
+However, this evaluation used selected modules and six methods rather than all 62 modules and nine methods.
+
+The existing cell annotations were used as reference labels, so this does not constitute independent biological validation.
+
+#### Outcome
+
+The initial AUROC evaluation motivated a broader investigation of agreement between scoring methods.
+
+---
+
+### 8. Initial Method Agreement Analysis
+
+**Scripts:** 22–23
+
+#### Analysis performed
+
+Initial correlation analyses were conducted to investigate whether different scoring methods produced similar module activity patterns.
+
+The analyses included:
+
+- Spearman correlation across the full dataset.
+- Spearman and Pearson correlation within selected cell populations.
+- Investigation of module-specific differences between methods.
+
+#### Findings
+
+The initial analysis indicated that several scoring methods produced similar module activity patterns.
+
+However, agreement was not uniform across all modules and cell populations.
+
+#### Outcome
+
+The analysis was expanded from six methods to nine methods to provide a more comprehensive methodological comparison.
+
+---
+
+### 9. Validation of the Nine Scoring Matrices
+
+**Script:** 27
+
+#### Analysis performed
+
+All nine scoring matrices were checked for:
+
+- Correct number of cells.
+- Correct number of modules.
+- Consistent cell identifiers.
+- Consistent module identifiers.
+- Missing values.
+- Non-finite values.
+- Constant module scores.
+
+#### Findings
+
+All nine scoring matrices passed the structural validation checks.
+
+Each method contained scores for the same 50,063 cells and 62 modules.
+
+#### Outcome
+
+The nine scoring matrices were considered structurally suitable for comparative analysis.
+
+Structural validation does not establish biological accuracy or independently validate every scoring algorithm.
+
+---
+
+### 10. Comprehensive Nine-Method Correlation Analysis
+
+**Script:** 28
+
+#### Research question
+
+How consistently do different gene module scoring methods describe module activity across individual cells?
+
+#### Analysis performed
+
+For each of the 62 modules:
+
+1. Extracted the cell-level scores from all nine methods.
+2. Calculated pairwise Spearman correlations.
+3. Calculated pairwise Pearson correlations.
+4. Calculated the mean correlation across the 62 modules.
+5. Calculated the standard deviation of correlations across modules.
+
+Spearman correlation measures similarity in the ranking of cells according to their module scores.
+
+Pearson correlation measures linear association between the numerical module scores.
+
+The standard deviation measures how much the correlation between two methods varies across the 62 modules.
+
+#### Cell populations evaluated
+
+| Population | Number of cells |
+|---|---:|
+| All cells | 50,063 |
+| B cells | 3,128 |
+| T-cell annotation group | 34,749 |
+| CD4 T cells | 18,956 |
+| Myeloid cells | 9,142 |
+| NK cells | 1,835 |
+
+The broad T-cell annotation group follows the original dataset annotations and includes NK and NKT populations.
+
+Existing module scores were subsetted for population-specific analyses. Module scoring was not repeated separately within each population.
+
+#### Analysis scale
+
+- Nine scoring methods.
+- 36 unique method pairs.
+- 62 gene modules.
+- Six cell populations.
+- Two correlation metrics.
+- 26,784 individual correlation calculations.
+
+No undefined correlations were observed.
+
+#### Overall findings
+
+| Population | Mean Spearman | Mean Pearson |
+|---|---:|---:|
+| All cells | 0.8518 | 0.8790 |
+| B cells | 0.8095 | 0.8589 |
+| T-cell annotation group | 0.8160 | 0.8568 |
+| CD4 T cells | 0.8013 | 0.8536 |
+| Myeloid cells | 0.7782 | 0.8099 |
+| NK cells | 0.8158 | 0.8532 |
+
+#### Highest and lowest agreement across all cells
+
+| Metric | Method pair | Mean correlation |
+|---|---|---:|
+| Highest Spearman | VISION and singscore | 0.9889 |
+| Highest Pearson | VISION and MeanExpr | 0.9895 |
+| Lowest Spearman | JASMINE and GSVA | 0.6084 |
+| Lowest Pearson | JASMINE and GSVA | 0.6188 |
+
+#### Module-level variability
+
+| Population | Average Spearman SD | Average Pearson SD |
+|---|---:|---:|
+| All cells | 0.1099 | 0.0788 |
+| B cells | 0.1606 | 0.1134 |
+| T-cell annotation group | 0.1511 | 0.1047 |
+| CD4 T cells | 0.1595 | 0.1064 |
+| Myeloid cells | 0.1470 | 0.0974 |
+| NK cells | 0.1463 | 0.1045 |
+
+#### Main findings
+
+- Overall agreement between scoring methods was relatively high.
+- Pearson agreement was higher than Spearman agreement in all evaluated populations.
+- Agreement decreased when analyses were restricted to individual cell populations.
+- Myeloid cells showed the lowest overall mean agreement.
+- B cells showed the highest average variability in agreement across modules.
+- JASMINE showed comparatively variable agreement with several other methods.
+
+#### Interpretation
+
+Different scoring methods frequently capture similar biological patterns, but their agreement depends on the module and cell population being evaluated.
+
+Reduced variation within individual cell populations and differences in scoring principles may contribute to the observed patterns.
+
+These are possible explanations rather than experimentally established causes.
+
+#### Outcome
+
+The results motivated an investigation of whether methods with similar scoring principles agree more strongly.
+
+**Output directories:**
+
+- `results/nine_methods/`
+- `figures/nine_methods/`
+
+---
+
+### 11. Methodological Group Comparison
+
+**Script:** 29
+
+#### Research question
+
+Do scoring methods belonging to the same methodological group show stronger agreement than methods belonging to different groups?
+
+#### Analysis performed
+
+The nine methods were divided into four study-specific methodological groups:
+
+- Expression-based: AddModuleScore, VISION, MeanExpr.
+- Rank-based: UCell, AUCell, singscore.
+- Hybrid: JASMINE.
+- Enrichment-based: GSVA, ssGSEA.
+
+The 36 unique method pairs were divided into:
+
+- Seven same-group pairs.
+- 29 different-group pairs.
+
+Mean correlations and standard deviations were compared between these groups.
+
+Hierarchical clustering was also performed using correlation-based distances and average linkage.
+
+#### Findings across all cells
+
+| Comparison | Mean Spearman | Mean Pearson |
+|---|---:|---:|
+| Same methodological group | 0.8958 | 0.9440 |
+| Different methodological groups | 0.8412 | 0.8633 |
+
+#### Population-specific findings
+
+| Population | Same-group Spearman | Different-group Spearman | Same-group Pearson | Different-group Pearson |
+|---|---:|---:|---:|---:|
+| All cells | 0.8958 | 0.8412 | 0.9440 | 0.8633 |
+| B cells | 0.8533 | 0.7989 | 0.9264 | 0.8426 |
+| T-cell annotation group | 0.8661 | 0.8040 | 0.9269 | 0.8399 |
+| CD4 T cells | 0.8512 | 0.7893 | 0.9234 | 0.8368 |
+| Myeloid cells | 0.8403 | 0.7632 | 0.8778 | 0.7935 |
+| NK cells | 0.8770 | 0.8010 | 0.9284 | 0.8351 |
+
+#### Main findings
+
+- Same-group method pairs showed higher average agreement in all six populations.
+- Same-group pairs also showed lower average variability across modules.
+- Hierarchical clustering partially reflected the predefined methodological groups.
+- Some methods belonging to different groups nevertheless showed very strong agreement.
+- JASMINE remained comparatively distinct from several other methods.
+
+#### Interpretation
+
+The scoring principle appears to be associated with method agreement, but methodological grouping alone does not explain all observed similarities.
+
+The groups are study-specific, and JASMINE is the only member of its group. The comparison is therefore descriptive and should not be interpreted as a balanced statistical comparison of algorithm classes.
+
+#### Outcome
+
+The analysis established a methodological explanation for some agreement patterns and motivated further investigation of individual biological modules.
+
+**Output directories:**
+
+- `results/methodological_groups/`
+- `figures/methodological_groups/`
+
+---
+
+### 12. Dataset and Scoring Workflow Standardization
+
+**Script:** 30
+
+#### Analysis performed
+
+A standardized verification workflow was implemented to ensure consistency before further biological and machine learning analyses.
+
+The following were checked:
+
+- Dataset dimensions.
+- Normalized gene expression.
+- Cell identifiers.
+- Patient identifiers.
+- Cell annotations.
+- Module gene coverage.
+- Gene detection frequencies.
+- Nine scoring matrices.
+- Scoring script availability.
+- Current R package versions.
+
+Patient-specific cell counts and cell-type distributions were also recorded.
+
+#### Findings
+
+| Verification | Status |
+|---|---|
+| Dataset dimensions | PASS |
+| Normalized expression | PASS |
+| Patient identifiers and annotations | PASS |
+| Saved module gene coverage | PASS |
+| Nine scoring matrices | PASS |
+| Scoring script availability | PASS |
+| Cross-collaborator comparison | PENDING |
+| Shared workflow standardization | PENDING |
+
+All nine scoring methods passed the local verification procedure.
+
+All 26 patients and the three annotation levels were retained.
+
+#### Outcome
+
+A locally standardized dataset and scoring workflow were established for subsequent analyses.
+
+Gene detection and coverage results were saved for future investigation of module characteristics.
+
+The coverage check applies to the saved, filtered module library. It does not imply that every gene in the original unfiltered library was available.
+
+**Output directory:**
+
+`results/standardization/`
+
+---
+
+### 13. Quantitative Module Agreement Across Cell Types
+
+**Script:** 31
+
+#### Research question
+
+Do different scoring methods identify the same cell population as having the highest activity for a particular gene module?
+
+This analysis differs from the previous correlation analysis.
+
+The correlation analysis examined agreement in individual cell-level score patterns.
+
+The current analysis examines agreement in the highest-scoring cell population for each module.
+
+#### Analysis performed
+
+For each module, scoring method, and annotation level:
+
+1. Grouped cells according to their annotations.
+2. Calculated the mean module score within each cell population.
+3. Identified the cell population with the highest mean score.
+4. Compared the highest-scoring population across all nine methods.
+5. Counted how many methods agreed on the same population.
+
+The analysis was conducted independently at three annotation levels:
+
+- Major: 4 cell populations.
+- Minor: 12 cell populations.
+- Subset: 28 detailed cell populations.
+
+All three levels represent the same underlying dataset.
+
+#### Agreement categories
+
+| Category | Definition |
+|---|---|
+| High | All nine methods agree |
+| Intermediate | Seven or eight methods agree |
+| Lower | Six or fewer methods agree |
+
+#### Analysis scale
+
+- 24,552 cell-population mean module scores.
+- 1,674 method-specific highest-scoring population records.
+- 186 module-level agreement records across three annotation levels.
+
+#### Findings
+
+| Agreement category | Major | Minor | Subset |
+|---|---:|---:|---:|
+| High | 43 | 38 | 34 |
+| Intermediate | 10 | 13 | 17 |
+| Lower | 9 | 11 | 11 |
+| Total | 62 | 62 | 62 |
+
+#### Percentage of modules with complete agreement
+
+| Annotation level | Percentage |
+|---|---:|
+| Major | 69.35% |
+| Minor | 61.29% |
+| Subset | 54.84% |
+
+#### Percentage of modules with at least seven agreeing methods
+
+| Annotation level | Modules | Percentage |
+|---|---:|---:|
+| Major | 53/62 | 85.48% |
+| Minor | 51/62 | 82.26% |
+| Subset | 51/62 | 82.26% |
+
+#### Main findings
+
+- Complete agreement was highest at the major annotation level.
+- Complete agreement decreased as annotations became more detailed.
+- Most modules showed agreement among at least seven methods at all three annotation levels.
+- The minor annotation level was selected as the primary level for subsequent module characterization.
+
+#### Interpretation
+
+Distinguishing detailed cell subsets may be more challenging than distinguishing broad immune populations.
+
+However, the number of possible cell populations also increases with annotation resolution.
+
+Therefore, higher agreement at the major level does not necessarily indicate greater biological accuracy.
+
+The analysis uses cell-weighted population means rather than patient-balanced means.
+
+#### Outcome
+
+All 62 modules were classified into high, intermediate, and lower agreement categories.
+
+**Output directories:**
+
+- `results/module_agreement/`
+- `figures/module_agreement/`
+
+---
+
+### 14. Visualization of Cell-Type Agreement
+
+**Script:** 31b
+
+#### Analysis performed
+
+Three categorical heatmaps were generated using the existing Script 31 results.
+
+Each heatmap contains:
+
+- 62 rows representing gene modules.
+- Nine columns representing scoring methods.
+- Colors representing the highest-scoring cell population.
+- Agreement counts indicating how many methods selected the same population.
+
+Separate heatmaps were generated for major, minor, and subset annotations.
+
+No new module scoring or agreement calculations were required.
+
+#### Biologically consistent observations
+
+| Module | Highest-scoring minor population | Agreement |
+|---|---|---:|
+| CD4 identity | CD4 T cells | 9/9 |
+| Naive B cell | Naive B cells | 9/9 |
+| C1Q | Macrophages | 9/9 |
+| Tissue-resident macrophage | Macrophages | 9/9 |
+| Inflammatory monocyte core | Monocytes | 9/9 |
+| Proliferating | Cycling T cells | 9/9 |
+| Plasma-cell differentiation | Plasmablasts | 9/9 |
+| cDC1 identity | DCs | 9/9 |
+
+#### Observations requiring further investigation
+
+| Module | Highest-scoring minor population | Agreement |
+|---|---|---:|
+| Memory B cell | Plasmablasts | 9/9 |
+| Class switch | Plasmablasts | 9/9 |
+| Activated B cell | NK cells | 9/9 |
+| CD8 identity | NKT cells | 9/9 |
+| Cytotoxic | NKT cells | 9/9 |
+| Treg | Cycling T cells | 9/9 |
+| GC light zone | DCs | 7/9 |
+| IFN-responsive B | DCs | 4/9 |
+
+At the detailed subset level, all nine methods identified the FOXP3 Treg population as highest scoring for the Treg module.
+
+This illustrates how annotation resolution can influence biological interpretation.
+
+#### Main finding
+
+High agreement between scoring methods does not necessarily indicate cell-type specificity.
+
+Multiple methods may consistently identify the same unexpected population because of:
+
+- Shared biological programs.
+- Expression of individual highly influential genes.
+- Gene overlap between modules.
+- Differences in annotation resolution.
+- Method-specific scoring characteristics.
+
+These possible explanations require further investigation.
+
+#### Outcome
+
+The heatmaps identified specific modules for biological characterization and future gene-level contribution analysis.
+
+---
+
+### 15. Provisional Biological Classification of Gene Modules
+
+**Script:** 32
+
+#### Research question
+
+Does agreement between scoring methods depend on the biological function represented by a gene module?
+
+#### Analysis performed
+
+All 62 modules were provisionally assigned to one of three primary biological categories:
+
+1. Cell identity/subtype.
+2. Functional cell state.
+3. Shared biological program.
+
+The classification was combined with agreement results from all three annotation levels.
+
+#### Classification results
+
+| Biological category | Modules | Percentage |
+|---|---:|---:|
+| Cell identity/subtype | 17 | 27.42% |
+| Functional cell state | 24 | 38.71% |
+| Shared biological program | 21 | 33.87% |
+| Total | 62 | 100% |
+
+#### Minor-level agreement by biological category
+
+| Biological category | High | Intermediate | Lower | Total |
+|---|---:|---:|---:|---:|
+| Cell identity/subtype | 12 | 3 | 2 | 17 |
+| Functional cell state | 11 | 7 | 6 | 24 |
+| Shared biological program | 15 | 3 | 3 | 21 |
+| Total | 38 | 13 | 11 | 62 |
+
+#### Percentage agreement within each biological category
+
+| Biological category | High | Intermediate | Lower |
+|---|---:|---:|---:|
+| Cell identity/subtype | 70.59% | 17.65% | 11.76% |
+| Functional cell state | 45.83% | 29.17% | 25.00% |
+| Shared biological program | 71.43% | 14.29% | 14.29% |
+
+#### Main findings
+
+- Shared biological programs showed the highest proportion of complete agreement.
+- Cell-identity modules showed a very similar proportion of complete agreement.
+- Functional-state modules showed a lower proportion of complete agreement.
+- Twelve modules were flagged for priority biological investigation.
+
+#### Interpretation
+
+Functional-state modules may capture more heterogeneous or context-dependent biological activity than identity modules.
+
+However, the current classification is provisional, and no statistical significance testing has been performed.
+
+Some modules may represent both cell identity and functional state.
+
+The final biological classification requires manual gene-level assessment and literature support.
+
+#### Outcome
+
+An initial biological framework was established for investigating differences in module agreement.
+
+**Output directory:**
+
+`results/biological_classification/`
+
+---
+
+### 16. Module Size and Gene Composition
+
+**Script:** 32
+
+#### Analysis performed
+
+The number of genes in each module was calculated to investigate differences in module composition.
+
+#### Findings
+
+| Characteristic | Value |
+|---|---:|
+| Total modules | 62 |
+| Total gene entries | 474 |
+| Unique genes | 324 |
+| Minimum module size | 3 |
+| Maximum module size | 28 |
+| Mean module size | 7.65 |
+| Median module size | 6.5 |
+
+#### Interpretation
+
+The modules vary considerably in size.
+
+Smaller modules may be particularly sensitive to individual gene contributions because removing one gene represents a larger proportion of their composition.
+
+For example:
+
+- Removing one gene from a three-gene module removes 33.33% of its genes.
+- Removing one gene from a 28-gene module removes 3.57% of its genes.
+
+Whether smaller modules actually show lower agreement or greater score sensitivity remains to be evaluated.
+
+#### Outcome
+
+Module size was identified as an important characteristic for the upcoming robustness and leave-one-gene-out analyses.
+
+---
+
+### 17. Gene Overlap and Potential Module Redundancy
+
+**Script:** 32
+
+#### Research question
+
+Do different modules share genes that may contribute to similar or unexpected biological activity patterns?
+
+#### Analysis performed
+
+All unique module pairs were compared.
+
+Jaccard similarity was calculated as:
+
+Jaccard similarity = Number of shared genes / Number of unique genes in both modules
+
+A value of zero indicates no shared genes.
+
+A value of one indicates identical gene sets.
+
+An exploratory Jaccard threshold of 0.25 was used to identify module pairs for further review.
+
+#### Findings
+
+| Characteristic | Value |
+|---|---:|
+| Possible module pairs | 1,891 |
+| Pairs sharing at least one gene | 116 |
+| Pairs with Jaccard similarity >= 0.25 | 23 |
+
+#### Strongest module overlaps
+
+| Module 1 | Module 2 | Shared genes | Jaccard similarity |
+|---|---|---:|---:|
+| IFN high DC | IFN responsive B | 5 | 0.8333 |
+| pDC identity | pDC IFN producer | 5 | 0.8333 |
+| IFN high DC | IFN stimulated lymphocyte | 5 | 0.7143 |
+| Antigen cross-presentation | cDC1 identity | 4 | 0.5714 |
+| IFN responsive B | IFN stimulated lymphocyte | 4 | 0.5714 |
+| Activated migratory DC | LAMP3 DC | 5 | 0.5556 |
+
+#### Example: Interferon-related module overlap
+
+The IFN-high DC and IFN-responsive B modules share:
+
+- IFIT3
+- ISG15
+- MX1
+- IRF7
+- STAT1
+
+All five genes in the IFN-responsive B module are also present in the IFN-high DC module.
+
+This suggests that these modules may capture a shared interferon response rather than exclusively cell-type-specific activity.
+
+#### Example: pDC module overlap
+
+The pDC identity and pDC IFN producer modules share:
+
+- IL3RA
+- CLEC4C
+- TCF4
+- IRF7
+- GZMB
+
+This substantial overlap may contribute to similar activity patterns between the two modules.
+
+#### Interpretation
+
+Gene overlap provides a possible biological explanation for similarities between certain modules.
+
+However, gene overlap alone does not establish functional redundancy.
+
+The relationship between gene overlap, score correlation, cell-type specificity, and agreement requires further evaluation.
+
+#### Outcome
+
+Potentially redundant modules and shared biological programs were identified for subsequent analysis.
+
+---
+
+### 18. Overall Findings to Date
+
+The completed analyses provide the following preliminary findings:
+
+1. All nine scoring methods were successfully applied to a common dataset containing 50,063 cells and 62 immune gene modules.
+
+2. Most scoring methods showed relatively strong agreement in cell-level module activity patterns.
+
+3. VISION, singscore, MeanExpr, and AddModuleScore demonstrated strong agreement in several comparisons.
+
+4. JASMINE and GSVA showed comparatively lower agreement with each other.
+
+5. Methods belonging to the same methodological group generally showed stronger agreement than methods belonging to different groups.
+
+6. Method agreement varied between cell populations, with myeloid cells showing the lowest overall mean correlation.
+
+7. At the minor annotation level, 38 of the 62 modules showed complete agreement across all nine methods.
+
+8. At least seven methods agreed for 51 of the 62 modules at the minor annotation level.
+
+9. Complete agreement decreased as cell annotations became more detailed.
+
+10. High agreement did not always correspond to the expected biological cell population.
+
+11. Cell-identity modules and shared biological programs showed higher proportions of complete agreement than functional-state modules under the provisional classification.
+
+12. Several modules showed substantial gene overlap, particularly interferon-related and dendritic-cell-related modules.
+
+13. Individual gene contributions, gene detection frequency, and module composition may help explain unexpected module activity patterns.
+
+The final point remains a hypothesis requiring further analysis.
+
+---
+
+### 19. Current Analysis Status
+
+| Analysis | Script | Status |
+|---|---|---|
+| Dataset exploration | 01–06 | Completed |
+| Dataset preprocessing | 07 | Completed |
+| Module preparation | 08–10 | Completed |
+| Module scoring | 11–17, 24–26 | Nine methods completed |
+| Computational comparison | 19 | Initial analysis completed |
+| Biological AUROC evaluation | 20–21 | Initial six-method evaluation completed |
+| Initial correlation analysis | 22–23 | Completed |
+| Scoring matrix validation | 27 | Completed |
+| Nine-method correlation analysis | 28 | Completed |
+| Methodological group comparison | 29 | Completed |
+| Local workflow standardization | 30 | Completed |
+| Quantitative module agreement | 31 | Completed |
+| Cell-type agreement heatmaps | 31b | Completed |
+| Biological module classification | 32 | Provisional classification completed |
+| Module size characterization | 32 | Initial analysis completed |
+| Gene overlap analysis | 32 | Initial analysis completed |
+| Module characteristics versus agreement | 33 | Planned |
+| Leave-one-gene-out analysis | 34 | Planned |
+| Original versus refined modules | 35 | Planned |
+| Module-based PCA and UMAP comparison | Future | Planned |
+| Unsupervised clustering evaluation | Future | Planned |
+| Supervised machine learning | Future | Planned |
+| Explainable AI and feature importance | Future | Planned |
+| Independent dataset validation | Future | Planned |
+
+---
+
+### 20. Next Analysis Steps
+
+#### Script 33: Module Characteristics and Agreement
+
+Investigate whether agreement categories differ according to:
+
+- Module size.
+- Gene coverage.
+- Gene detection frequency.
+- Gene overlap.
+- Biological category.
+
+Previously calculated gene detection and coverage information will be reused.
+
+#### Script 34: Leave-One-Gene-Out Analysis
+
+Investigate whether individual genes disproportionately influence module scores.
+
+The planned procedure is:
+
+1. Retain the original module score as a reference.
+2. Remove one gene from a module.
+3. Recalculate the module score.
+4. Compare the original and modified scores.
+5. Evaluate changes in cell-type specificity and method agreement.
+6. Repeat for each gene in the selected modules.
+
+Initial priority modules include:
+
+- Cytotoxic.
+- Plasma-cell differentiation.
+- Memory B cell.
+- Class switch.
+- Interferon-related modules.
+
+Gene removal will not automatically be interpreted as an improvement. Biological justification and validation will be required.
+
+#### Script 35: Original Versus Refined Modules
+
+Evaluate whether biologically justified module refinements improve:
+
+- Cell-type specificity.
+- Robustness.
+- Agreement across methods.
+- Biological interpretability.
+- Downstream predictive performance.
+
+Original module definitions will be preserved for comparison.
+
+#### Downstream Analysis
+
+Subsequent work will investigate:
+
+- Module-based PCA and UMAP.
+- Unsupervised clustering.
+- Comparison against gene-expression representations.
+- Supervised cell-type classification.
+- Patient-independent training and testing.
+- Feature importance and explainable AI.
+- Independent biological validation using an external dataset.
+
+Feature selection and module refinement for predictive models should be performed within the training workflow to prevent information leakage.
+
+---
+
+### 21. Current Limitations
+
+- Biological module classifications remain provisional.
+- High agreement between scoring methods does not establish biological accuracy.
+- Existing cell annotations are reference labels rather than independent experimental validation.
+- Correlation and agreement comparisons are primarily descriptive.
+- Cell-population mean scores are not currently patient-balanced.
+- Methodological groups contain unequal numbers of methods.
+- Gene overlap does not necessarily imply functional redundancy.
+- The relationship between gene detection frequency and agreement has not yet been evaluated.
+- Individual gene contributions have not yet been experimentally assessed through leave-one-gene-out analysis.
+- Cross-collaborator workflow standardization remains pending.
+- Independent dataset validation and downstream machine learning evaluations remain pending.
+
+The current findings provide a foundation for developing and evaluating an explainable immune gene module-based framework, but further biological and computational validation is required.

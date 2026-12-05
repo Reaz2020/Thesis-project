@@ -1,0 +1,10 @@
+"Annotation_level","Agreement_category","Number_of_modules","Percentage"
+"celltype_major","High",43,69.3548387096774
+"celltype_major","Intermediate",10,16.1290322580645
+"celltype_major","Lower",9,14.5161290322581
+"celltype_minor","High",38,61.2903225806452
+"celltype_minor","Intermediate",13,20.9677419354839
+"celltype_minor","Lower",11,17.741935483871
+"celltype_subset","High",34,54.8387096774194
+"celltype_subset","Intermediate",17,27.4193548387097
+"celltype_subset","Lower",11,17.741935483871

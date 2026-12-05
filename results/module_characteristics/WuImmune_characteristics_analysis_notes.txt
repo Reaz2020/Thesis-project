@@ -1,0 +1,35 @@
+WuImmune module characteristics analysis
+
+Primary annotation level: celltype_minor
+Supplementary levels: major and subset
+Number of modules: 62
+
+Agreement is the maximum number of methods
+selecting the same highest-scoring cell population.
+
+Gene detection was calculated across all cells.
+Detection frequency may reflect cell population abundance.
+
+Mean Jaccard includes zero-overlap comparisons
+with all 61 other modules.
+
+The Jaccard threshold of 0.25 is exploratory.
+Biological categories are provisional.
+
+Constant variables are not statistically tested.
+
+BH correction is applied separately within each
+annotation level and numerical test family.
+Fisher tests are adjusted across annotation levels.
+
+Logistic regression compares complete agreement
+against incomplete agreement at the minor level.
+Numerical regression predictors are standardized.
+Regression p-values and Wald intervals are exploratory.
+
+Overlapping gene modules may not be independent.
+Statistical inference assumes independent observations.
+Results should therefore be interpreted cautiously.
+
+No causal relationships are established.
+No original data, scores or gene lists were modified.

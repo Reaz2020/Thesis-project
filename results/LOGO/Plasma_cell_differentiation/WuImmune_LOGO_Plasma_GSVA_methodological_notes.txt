@@ -1,0 +1,20 @@
+Method: GSVA.
+Dataset: WuImmune.
+Module: Plasma_cell_differentiation_module.
+Input: log-normalized RNA expression.
+kcdf: Gaussian.
+minSize: 1.
+maxSize: Inf.
+sparse: TRUE.
+Full dataset processed in one run.
+No cell batching.
+62 original modules retained.
+Four Plasma LOGO variants appended.
+All 62 original scores verified.
+Only Plasma LOGO variants evaluated in this run.
+Full expression matrix retained.
+Only gene-set membership modified.
+Original dataset and scores unchanged.
+Five relevant score vectors saved.
+Heatmap colours normalized within each metric.
+Biological cell population specificity requires separate evaluation.

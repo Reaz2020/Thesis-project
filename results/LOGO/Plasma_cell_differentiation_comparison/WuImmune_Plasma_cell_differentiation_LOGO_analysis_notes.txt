@@ -1,0 +1,18 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Module: Plasma_cell_differentiation.
+Nine scoring methods.
+Four leave-one-gene-out variants per method.
+36 gene removal experiments.
+No module scores recalculated.
+Primary metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Gene influence is ranked from highest to lowest ranking disruption.
+Method robustness is ranked from lowest to highest mean ranking disruption.
+The method ranking is preliminary and specific to the Plasma cell differentiation module.
+Raw RMSE and absolute score changes are not averaged across methods because score scales differ.
+Standard deviations are descriptive and are not confidence intervals.
+Gene influence agreement compares four gene-removal effects between methods.
+High robustness does not necessarily indicate biological correctness.
+Biological cell-type specificity must be evaluated before module refinement.
+Original score verification was performed in the preceding scoring scripts.
