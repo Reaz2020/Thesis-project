@@ -1,0 +1,33 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Module: Memory_B_cell_module
+Original genes: CD27, TNFRSF13B, BANK1, CD80, IGHG1, IGHA1
+Scoring methods: MeanExpr, AddModuleScore, UCell, AUCell, singscore, VISION, ssGSEA, JASMINE, GSVA
+Six individual gene removals per method.
+Nine scoring methods.
+54 LOGO experiments.
+50,063 cells per experiment.
+No expression data or scores recalculated.
+All original-score reproducibility checks passed.
+Primary robustness metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Linear disruption = 1 - Pearson.
+Within-method gene influence ranks are calculated from descending ranking disruption.
+Rank 1 indicates the most influential gene.
+Tied values receive average ranks.
+Overall gene influence rank is calculated from mean ranking disruption across nine methods.
+Preliminary method robustness rank is calculated from descending mean Spearman across six LOGO variants.
+Methods have equal weight in the overall gene influence summary.
+Genes have equal weight in the preliminary method robustness summary.
+Gene influence agreement compares the six gene influence values across methods.
+36 unique method pairs evaluated.
+Gene influence agreement does not measure agreement of individual cell-level module scores.
+Standard deviations describe variation across scoring methods or gene removals.
+Standard deviations are not confidence intervals.
+Raw score differences and RMSE are retained but not averaged across methods because their score scales differ.
+High robustness does not necessarily indicate high biological annotation accuracy.
+Large ranking disruption does not independently establish functional or causal gene importance.
+Low ranking disruption is not sufficient evidence for removing a gene from a module.
+Biological specificity must be evaluated before considering module refinement.
+Biological specificity will be evaluated in script 34d_11.
+All previous scoring results remain unchanged.

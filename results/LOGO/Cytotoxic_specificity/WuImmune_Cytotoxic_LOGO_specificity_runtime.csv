@@ -1,0 +1,2 @@
+"Module","Annotation","Total_cells","Evaluated_cells","NK_cells","CD8_cells","Target_cells","Other_cells","Methods","Original_evaluations","LOGO_evaluations","Total_evaluations","Runtime_seconds"
+"Cytotoxic_module","celltype_minor",50063,50063,1835,11357,13192,36871,9,9,72,81,11.2751951217651

@@ -1,0 +1,56 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Method: ssGSEA.
+GSVA version: 2.6.12
+Selected module: Memory_B_cell_module
+Original genes: CD27, TNFRSF13B, BANK1, CD80, IGHG1, IGHA1
+Original module size: 6.
+LOGO module size: 5.
+Six individual gene removal experiments.
+50,063 cells and 29,733 expression genes.
+Normalized RNA expression from assay RNA, layer data.
+All 62 original modules retained in original order.
+Six LOGO variants appended.
+Total scoring signatures: 68.
+Batch size: 500 cells.
+Number of batches: 101.
+Alpha: 0.25.
+Minimum gene-set size: 1.
+Maximum gene-set size: Inf.
+Internal ssGSEA normalization: FALSE.
+Parallel backend: BiocParallel::SerialParam().
+Random seed: 123.
+Full expression gene universe retained.
+No highly variable gene filtering.
+Batch equivalence tested on 100 cells.
+Maximum batch equivalence difference: 0
+Batch equivalence validation: PASS.
+Signature context tested using original 62 modules alone and with all six LOGO variants.
+Maximum signature context difference: 0
+Signature context validation: PASS.
+Global normalization factor derived exclusively from original 62 raw module scores across all 50,063 cells.
+Global normalization factor: 17306.2173766558
+Normalization formula: raw score / global range.
+Global minimum is not subtracted.
+LOGO variants excluded from normalization denominator.
+No independent normalization of batches or signatures.
+Same normalization factor applied to original and LOGO scores.
+Raw scoring checkpoint saved before normalization.
+All 62 original module scores compared against previously saved ssGSEA reference scores.
+Original score verification tolerance: 1e-10
+All 62 original module verification checks: PASS.
+Gene removal changes signature composition and signature size.
+Observed score changes reflect the complete ssGSEA scoring procedure after gene removal.
+Primary robustness metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Pearson measures linear score similarity.
+Signed change = modified score minus original score.
+Absolute change and RMSE measure score deviation.
+Raw score magnitudes should not be directly compared across scoring methods.
+Summary heatmap colours use independent min-max scaling within each impact metric.
+Raw numerical metrics remain unchanged.
+Ranking robustness alone does not establish biological discrimination or functional importance.
+Biological specificity will be evaluated in script 34d_11.
+Original score files remain unchanged.
+Previous Cytotoxic and Plasma results remain unchanged.
+Other Memory B cell scoring results remain unchanged.

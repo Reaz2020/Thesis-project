@@ -1,0 +1,2 @@
+"Method","Module","Cells","Expression_genes","Original_modules_available","Original_module_size","LOGO_module_size","LOGO_variants","Total_scoring_signatures","New_LOGO_scores","Original_score_verification","Scoring_runtime_seconds","Total_runtime_seconds"
+"MeanExpr","Memory_B_cell_module",50063,29733,62,6,5,6,7,300378,"PASS",0.595146894454956,7.82420301437378

@@ -1,0 +1,31 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Module: Cytotoxic_module.
+Reference annotation: celltype_minor
+NK populations: NK cells
+CD8 populations: T cells CD8+
+Comparator: all other cells with valid annotations.
+Nine scoring methods.
+Eight LOGO variants per method.
+Nine original module evaluations.
+72 modified module evaluations.
+81 total specificity evaluations.
+No module scores recalculated.
+Original module scores verified against previously saved reference scores.
+AUROC calculated using the Mann-Whitney rank statistic with average ranks for ties.
+Higher scores are expected in target cells. AUROC direction is not automatically reversed.
+Delta AUROC = modified AUROC minus original AUROC.
+Positive delta indicates improved discrimination.
+Negative delta indicates reduced discrimination.
+Mean absolute delta AUROC measures stability of biological discrimination.
+High specificity stability does not necessarily indicate high original AUROC.
+Rank-biserial correlation = 2 * AUROC - 1.
+Standard deviations are descriptive and are not confidence intervals.
+Raw scores from different methods are not directly comparable.
+Population median standardization is used only for visualization.
+NK and CD8 T-cell annotations are broad proxies for cytotoxic cell identity.
+Not all CD8 T cells are cytotoxic, and other populations can exhibit cytotoxicity.
+Pooled AUROC can be affected by the relative abundance of NK and CD8 cells.
+This analysis does not independently validate functional cytotoxicity.
+Results are descriptive within WuImmune. No patient-level independent validation or statistical significance testing performed.
+Gene removal should not be recommended solely on the basis of AUROC.

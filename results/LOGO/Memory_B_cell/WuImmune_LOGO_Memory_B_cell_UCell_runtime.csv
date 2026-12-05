@@ -1,0 +1,2 @@
+"Method","Module","UCell_version","Cells","Expression_genes","Original_modules_available","Original_module_size","LOGO_module_size","LOGO_variants","Total_scoring_signatures","New_LOGO_scores","Chunk_size","CPU_cores","Seed","Original_score_verification","Scoring_runtime_seconds","Total_runtime_seconds"
+"UCell","Memory_B_cell_module","2.16.0",50063,29733,62,6,5,6,7,300378,500,1,123,"PASS",125.226624011993,134.845928907394

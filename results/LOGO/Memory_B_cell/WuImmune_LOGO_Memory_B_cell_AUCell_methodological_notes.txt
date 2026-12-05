@@ -1,0 +1,46 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Method: AUCell.
+AUCell version: 1.34.0
+Selected module: Memory_B_cell_module
+Original genes: CD27, TNFRSF13B, BANK1, CD80, IGHG1, IGHA1
+Original module size: 6.
+LOGO module size: 5.
+Six individual gene removal experiments.
+50,063 cells and 29,733 expression genes.
+Normalized RNA expression from assay RNA, layer data.
+All 62 original modules retained in original order.
+Six LOGO variants appended.
+Total scoring signatures: 68.
+Batch size: 500 cells.
+Number of batches: 101.
+AUC ranking fraction: 0.05.
+AUC maximum rank: 1487.
+Normalized AUC: TRUE.
+Random seed: 123.
+Random seed initialized once before the batch scoring loop.
+Parallel backend: BiocParallel::SerialParam().
+CPU cores: 1.
+No highly variable gene filtering.
+Full expression gene universe retained.
+AUCell measures gene-set enrichment within the highest-ranked genes in each cell.
+The same gene rankings are used for original and modified signatures within each batch.
+AUCell randomly orders tied expression values during ranking, making reproducible random seed and batch configuration important.
+All 62 original module scores verified against previously saved AUCell reference scores.
+Original score reproducibility tolerance: 1e-10
+All 62 original module verification checks: PASS.
+Gene removal changes signature composition and signature size.
+Observed score changes reflect the complete normalized AUCell scoring procedure.
+Primary robustness metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Pearson measures linear score similarity.
+Signed change = modified score minus original score.
+Absolute change and RMSE measure score deviation.
+Raw score magnitudes should not be directly compared across scoring methods.
+Summary heatmap colours use independent min-max scaling within each impact metric.
+Raw numerical metrics remain unchanged.
+Ranking robustness alone does not establish biological discrimination or functional importance.
+Biological specificity will be evaluated in script 34d_11.
+Original score files remain unchanged.
+Previous Cytotoxic and Plasma results remain unchanged.
+Other Memory B cell scoring results remain unchanged.

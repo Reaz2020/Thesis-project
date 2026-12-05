@@ -1,0 +1,2 @@
+"Module","Methods","Original_module_size","LOGO_variants_per_method","Total_LOGO_experiments","Cells_per_experiment","Unique_method_pairs","Methods_original_scores_verified","Mean_gene_influence_agreement","Figures","PNG_files","PDF_files","Score_recalculation","Validation","Total_runtime_seconds"
+"Memory_B_cell_module",9,6,6,54,50063,36,9,0.968253968253968,9,9,9,FALSE,"PASS",2.25436496734619

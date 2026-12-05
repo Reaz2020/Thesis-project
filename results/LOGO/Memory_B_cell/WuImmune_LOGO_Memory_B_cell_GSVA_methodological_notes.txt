@@ -1,0 +1,38 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Scoring method: GSVA.
+GSVA version: 2.6.12
+Selected module: Memory_B_cell_module
+Original genes: CD27, TNFRSF13B, BANK1, CD80, IGHG1, IGHA1
+Original module size: 6.
+LOGO module size: 5.
+Six individual gene removal experiments.
+50,063 cells and 29,733 expression genes.
+Normalized RNA expression from assay RNA, layer data.
+All 62 original modules retained in their original order.
+Six LOGO variants appended to the original modules.
+Total scoring signatures: 68.
+GSVA kernel: Gaussian.
+Minimum gene-set size: 1.
+Maximum gene-set size: Inf.
+Sparse processing: TRUE.
+Parallel backend: BiocParallel::SerialParam().
+Full dataset scoring without manual cell batching.
+Raw GSVA checkpoint saved immediately after scoring.
+All 62 original modules compared against previously saved GSVA scores.
+Original score reproducibility tolerance: 1e-10
+Original score verification: PASS.
+Primary robustness metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Pearson measures linear score similarity.
+Signed change = modified score minus original score.
+Absolute change and RMSE measure score deviation.
+Raw score magnitudes should not be directly compared across methods with different scales.
+Summary heatmap colours use independent min-max scaling within each impact metric.
+Raw numerical metrics remain unchanged.
+Ranking robustness alone does not establish biological discrimination or functional importance.
+Biological specificity will be evaluated in script 34d_11.
+GSVA is executed before the other methods for computational convenience.
+Execution order does not alter scoring parameters.
+Original score files remain unchanged.
+Previous Cytotoxic and Plasma outputs remain unchanged.

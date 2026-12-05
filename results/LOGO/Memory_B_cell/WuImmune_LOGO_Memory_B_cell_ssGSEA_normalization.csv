@@ -1,0 +1,2 @@
+"Method","Module","Reference_modules","Reference_cells","Raw_minimum","Raw_maximum","Normalization_factor","LOGO_variants_in_denominator","Internal_normalization","Normalization"
+"ssGSEA","Memory_B_cell_module",62,50063,-2440.71747195817,14865.4999046976,17306.2173766558,FALSE,FALSE,"Raw_score_divided_by_original62_range"

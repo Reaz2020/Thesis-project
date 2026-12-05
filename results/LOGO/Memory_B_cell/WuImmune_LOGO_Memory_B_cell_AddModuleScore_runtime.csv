@@ -1,0 +1,2 @@
+"Method","Module","Seurat_version","Cells","Expression_genes","Original_modules","Original_module_size","LOGO_module_size","LOGO_variants","Total_scoring_signatures","Original_modules_verified","New_LOGO_scores","Seed","Original_score_verification","Scoring_runtime_seconds","Total_runtime_seconds"
+"AddModuleScore","Memory_B_cell_module","5.5.1",50063,29733,62,6,5,6,68,62,300378,123,"PASS",21.7297961711884,30.1073989868164

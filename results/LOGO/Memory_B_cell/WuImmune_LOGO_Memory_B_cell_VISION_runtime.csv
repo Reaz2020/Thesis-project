@@ -1,0 +1,2 @@
+"Method","Module","VISION_version","Cells","Expression_genes","Original_modules","Original_module_size","LOGO_module_size","LOGO_variants","Total_scoring_signatures","Original_modules_verified","New_LOGO_scores","Minimum_signature_genes","Signature_gene_threshold","Signature_normalization","Signature_gene_importance","Gene_weight","Seed","Original_score_verification","Scoring_runtime_seconds","Total_runtime_seconds"
+"VISION","Memory_B_cell_module","3.0.2",50063,29733,62,6,5,6,68,62,300378,3,0,"NULL",TRUE,1,123,"PASS",11.7077829837799,21.3171670436859

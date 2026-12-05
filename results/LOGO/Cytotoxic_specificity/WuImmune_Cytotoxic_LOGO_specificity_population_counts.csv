@@ -1,0 +1,13 @@
+"Population","Number_of_cells","Target"
+"B cells Memory",2503,FALSE
+"B cells Naive",625,FALSE
+"Cycling T-cells",1501,FALSE
+"Cycling_Myeloid",429,FALSE
+"DCs",940,FALSE
+"Macrophage",5510,FALSE
+"Monocyte",2263,FALSE
+"NK cells",1835,TRUE
+"NKT cells",1100,FALSE
+"Plasmablasts",3044,FALSE
+"T cells CD4+",18956,FALSE
+"T cells CD8+",11357,TRUE

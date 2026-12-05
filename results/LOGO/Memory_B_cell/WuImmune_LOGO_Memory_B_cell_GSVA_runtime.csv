@@ -1,0 +1,2 @@
+"Method","Module","GSVA_version","Cells","Expression_genes","Original_modules","Original_module_size","LOGO_module_size","LOGO_variants","Total_scoring_signatures","Original_modules_verified","New_LOGO_scores","Kernel","Sparse","Parallel_backend","Scoring_runtime_seconds","Scoring_runtime_minutes","Total_runtime_seconds","Total_runtime_minutes"
+"GSVA","Memory_B_cell_module","2.6.12",50063,29733,62,6,5,6,68,62,300378,"Gaussian",TRUE,"SerialParam",3208.73799085617,53.4789665142695,3221.24464702606,53.6874107837677

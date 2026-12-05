@@ -1,0 +1,3 @@
+"Method","Module","Test","Validation_cells","Maximum_absolute_difference","Tolerance","Validation"
+"ssGSEA","Memory_B_cell_module","Batch_equivalence",100,0,1e-10,"PASS"
+"ssGSEA","Memory_B_cell_module","Signature_context",100,0,1e-10,"PASS"

@@ -1,0 +1,757 @@
+"Method","Module","Variant","Removed_gene","Population","Group","Cells","Mean_score","Median_score","SD_score"
+"MeanExpr","Memory_B_cell_module","Original",NA,"B cells Memory","Target",2503,0.605154046024633,0.497707821232227,0.454629707977251
+"MeanExpr","Memory_B_cell_module","Original",NA,"B cells Naive","Other",625,0.308115290326926,0.375183621258088,0.301300880879644
+"MeanExpr","Memory_B_cell_module","Original",NA,"Cycling T-cells","Other",1501,0.263765642041547,0.263655888730188,0.276764822055268
+"MeanExpr","Memory_B_cell_module","Original",NA,"Cycling_Myeloid","Other",429,0.109591358181355,0,0.219499770775468
+"MeanExpr","Memory_B_cell_module","Original",NA,"DCs","Other",940,0.107851001430924,0,0.174339365433786
+"MeanExpr","Memory_B_cell_module","Original",NA,"Macrophage","Other",5510,0.0819476396158945,0,0.156260720094374
+"MeanExpr","Memory_B_cell_module","Original",NA,"Monocyte","Other",2263,0.0718642516867803,0,0.145711785422158
+"MeanExpr","Memory_B_cell_module","Original",NA,"NK cells","Other",1835,0.0758897764736583,0,0.163634197397928
+"MeanExpr","Memory_B_cell_module","Original",NA,"NKT cells","Other",1100,0.0445302640684725,0,0.132036203969191
+"MeanExpr","Memory_B_cell_module","Original",NA,"Plasmablasts","Other",3044,1.01328137349075,1.03988393503952,0.336054425702799
+"MeanExpr","Memory_B_cell_module","Original",NA,"T cells CD4+","Other",18956,0.175127980470781,0,0.235814771091807
+"MeanExpr","Memory_B_cell_module","Original",NA,"T cells CD8+","Other",11357,0.170871865811883,0,0.223486555667867
+"MeanExpr","Memory_B_cell_module","CD27","CD27","B cells Memory","Target",2503,0.628952225215812,0.549091476787817,0.48029699389508
+"MeanExpr","Memory_B_cell_module","CD27","CD27","B cells Naive","Other",625,0.356171260111565,0.447205461030043,0.34813047432544
+"MeanExpr","Memory_B_cell_module","CD27","CD27","Cycling T-cells","Other",1501,0.121779479133711,0,0.258679598645828
+"MeanExpr","Memory_B_cell_module","CD27","CD27","Cycling_Myeloid","Other",429,0.112427933430811,0,0.223333793872513
+"MeanExpr","Memory_B_cell_module","CD27","CD27","DCs","Other",940,0.121314619171515,0,0.199979585270076
+"MeanExpr","Memory_B_cell_module","CD27","CD27","Macrophage","Other",5510,0.094990574054638,0,0.182482846077907
+"MeanExpr","Memory_B_cell_module","CD27","CD27","Monocyte","Other",2263,0.083809233771574,0,0.171714723507485
+"MeanExpr","Memory_B_cell_module","CD27","CD27","NK cells","Other",1835,0.0650132658835137,0,0.165774908722056
+"MeanExpr","Memory_B_cell_module","CD27","CD27","NKT cells","Other",1100,0.0407538449467118,0,0.141986362594204
+"MeanExpr","Memory_B_cell_module","CD27","CD27","Plasmablasts","Other",3044,0.948565784167443,0.838527707707484,0.311444927521338
+"MeanExpr","Memory_B_cell_module","CD27","CD27","T cells CD4+","Other",18956,0.0566434846951245,0,0.162291707730132
+"MeanExpr","Memory_B_cell_module","CD27","CD27","T cells CD8+","Other",11357,0.04308309567913,0,0.142921839664734
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Memory","Target",2503,0.609544517331348,0.538004068450298,0.473954628007907
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Naive","Other",625,0.355913402468048,0.448159751158007,0.34497620857659
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling T-cells","Other",1501,0.306955422208247,0.31388818215485,0.311773409852004
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling_Myeloid","Other",429,0.125306626083106,0,0.243431050411929
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","DCs","Other",940,0.127945318574049,0,0.205854031766592
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Macrophage","Other",5510,0.0981040052027641,0,0.187199781454504
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Monocyte","Other",2263,0.0859874997154773,0,0.174490568941399
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NK cells","Other",1835,0.0907110660423513,0,0.19526750726537
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NKT cells","Other",1100,0.0526535345842484,0,0.157619037863572
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Plasmablasts","Other",3044,1.17674805698155,1.21235182954642,0.381688523512504
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD4+","Other",18956,0.204104434380316,0,0.273872577894719
+"MeanExpr","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD8+","Other",11357,0.204618291678823,0,0.26753584522965
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","B cells Memory","Target",2503,0.466610133776233,0.459382907555354,0.465140669439905
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","B cells Naive","Other",625,0.127718267919401,0,0.254914572893583
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","Cycling T-cells","Other",1501,0.313490071286468,0.314510289546362,0.327919939446369
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","Cycling_Myeloid","Other",429,0.116354589639175,0,0.233899588788935
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","DCs","Other",940,0.10503387119158,0,0.191781715821925
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","Macrophage","Other",5510,0.0952462140546221,0,0.184178719355155
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","Monocyte","Other",2263,0.0766200284202368,0,0.166488548104538
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","NK cells","Other",1835,0.0856446955780392,0,0.190662019813285
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","NKT cells","Other",1100,0.0530385202236465,0,0.156920504412654
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","Plasmablasts","Other",3044,1.20634273853232,1.23906788734962,0.398869529770845
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","T cells CD4+","Other",18956,0.209658742579427,0,0.282344018204313
+"MeanExpr","Memory_B_cell_module","BANK1","BANK1","T cells CD8+","Other",11357,0.204597204473024,0,0.267633619154268
+"MeanExpr","Memory_B_cell_module","CD80","CD80","B cells Memory","Target",2503,0.717233035689788,0.592720084319797,0.539985897712068
+"MeanExpr","Memory_B_cell_module","CD80","CD80","B cells Naive","Other",625,0.36916448984396,0.450220345509705,0.360514694430524
+"MeanExpr","Memory_B_cell_module","CD80","CD80","Cycling T-cells","Other",1501,0.305592488793503,0.308583705244402,0.327467012453217
+"MeanExpr","Memory_B_cell_module","CD80","CD80","Cycling_Myeloid","Other",429,0.109827740961586,0,0.25031577282186
+"MeanExpr","Memory_B_cell_module","CD80","CD80","DCs","Other",940,0.0950290324124169,0,0.185676200077051
+"MeanExpr","Memory_B_cell_module","CD80","CD80","Macrophage","Other",5510,0.061575777971181,0,0.157667426685222
+"MeanExpr","Memory_B_cell_module","CD80","CD80","Monocyte","Other",2263,0.059974664943678,0,0.154056592190704
+"MeanExpr","Memory_B_cell_module","CD80","CD80","NK cells","Other",1835,0.0904890823374193,0,0.195819493886776
+"MeanExpr","Memory_B_cell_module","CD80","CD80","NKT cells","Other",1100,0.0534363168821671,0,0.158443444763029
+"MeanExpr","Memory_B_cell_module","CD80","CD80","Plasmablasts","Other",3044,1.21496986909286,1.24786072204743,0.403503988687665
+"MeanExpr","Memory_B_cell_module","CD80","CD80","T cells CD4+","Other",18956,0.205102880123432,0,0.27643400666286
+"MeanExpr","Memory_B_cell_module","CD80","CD80","T cells CD8+","Other",11357,0.203667360852951,0,0.265981068344293
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","B cells Memory","Target",2503,0.613668053709946,0.536225776584626,0.485231020021474
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","B cells Naive","Other",625,0.323704082114002,0.436474213781607,0.327327001368131
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","Cycling T-cells","Other",1501,0.252383391956143,0.281002972507219,0.250072941498149
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","Cycling_Myeloid","Other",429,0.101733427362602,0,0.223588915517777
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","DCs","Other",940,0.0911295438324814,0,0.166430938851564
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","Macrophage","Other",5510,0.0666702458972442,0,0.144969079116566
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","Monocyte","Other",2263,0.0618885743099913,0,0.140975202404562
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","NK cells","Other",1835,0.069079311159393,0,0.167491084829562
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","NKT cells","Other",1100,0.0274151178450077,0,0.110626488489905
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","Plasmablasts","Other",3044,0.585513999462852,0.55285228822271,0.458341207546706
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","T cells CD4+","Other",18956,0.179950098290415,0,0.255543781675402
+"MeanExpr","Memory_B_cell_module","IGHG1","IGHG1","T cells CD8+","Other",11357,0.177981331780169,0,0.24361125525832
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","B cells Memory","Target",2503,0.594916310424673,0.530158470502459,0.472232878918644
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","B cells Naive","Other",625,0.316020239504581,0.432199560373023,0.324407996560117
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","Cycling T-cells","Other",1501,0.282392998871211,0.300120129085722,0.287462631726751
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","Cycling_Myeloid","Other",429,0.09189783161085,0,0.212293232140465
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","DCs","Other",940,0.106653623403503,0,0.183683051149381
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","Macrophage","Other",5510,0.0750990205149142,0,0.15295012488813
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","Monocyte","Other",2263,0.062905508959724,0,0.141142889555711
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","NK cells","Other",1835,0.0544012378412334,0,0.15604520184727
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","NKT cells","Other",1100,0.0398842499290545,0,0.137499580271659
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","Plasmablasts","Other",3044,0.94754779270745,0.87028712814773,0.340539699045027
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","T cells CD4+","Other",18956,0.195308242755988,0,0.268052892519397
+"MeanExpr","Memory_B_cell_module","IGHA1","IGHA1","T cells CD8+","Other",11357,0.191283910407185,0,0.253245142128669
+"AddModuleScore","Memory_B_cell_module","Original",NA,"B cells Memory","Target",2503,0.325383170710426,0.265210610213574,0.440168480246942
+"AddModuleScore","Memory_B_cell_module","Original",NA,"B cells Naive","Other",625,0.0504635699965614,0.0901875754005391,0.301555323150314
+"AddModuleScore","Memory_B_cell_module","Original",NA,"Cycling T-cells","Other",1501,-0.138208035171502,-0.187441913663142,0.284133116485352
+"AddModuleScore","Memory_B_cell_module","Original",NA,"Cycling_Myeloid","Other",429,-0.314881929181969,-0.395404706842605,0.254483154967599
+"AddModuleScore","Memory_B_cell_module","Original",NA,"DCs","Other",940,-0.276213855709327,-0.326861252342977,0.181276664110895
+"AddModuleScore","Memory_B_cell_module","Original",NA,"Macrophage","Other",5510,-0.302738857574509,-0.349655428753117,0.174144011270892
+"AddModuleScore","Memory_B_cell_module","Original",NA,"Monocyte","Other",2263,-0.302533262738704,-0.336028670247963,0.16323303010517
+"AddModuleScore","Memory_B_cell_module","Original",NA,"NK cells","Other",1835,-0.221344571811766,-0.265940199769482,0.16801846354704
+"AddModuleScore","Memory_B_cell_module","Original",NA,"NKT cells","Other",1100,-0.239580096504661,-0.272971898554554,0.143905288175123
+"AddModuleScore","Memory_B_cell_module","Original",NA,"Plasmablasts","Other",3044,0.742832938837086,0.750342128931811,0.327946583674162
+"AddModuleScore","Memory_B_cell_module","Original",NA,"T cells CD4+","Other",18956,-0.108185878600475,-0.211422065070179,0.226495708360463
+"AddModuleScore","Memory_B_cell_module","Original",NA,"T cells CD8+","Other",11357,-0.120711211289166,-0.214668816798732,0.216843773547539
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","B cells Memory","Target",2503,0.502945725476144,0.452216862414407,0.469393781290578
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","B cells Naive","Other",625,0.244917634072933,0.319229798003426,0.34852816850111
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","Cycling T-cells","Other",1501,-0.101542640399233,-0.190575467245806,0.268080952502046
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","Cycling_Myeloid","Other",429,-0.162208121850461,-0.236779804800169,0.254009513596233
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","DCs","Other",940,-0.0917028986757937,-0.156008074285245,0.205180153163454
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","Macrophage","Other",5510,-0.154908230132313,-0.209594527140735,0.196615120891544
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","Monocyte","Other",2263,-0.129946921112352,-0.170485227109123,0.18522460929282
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","NK cells","Other",1835,-0.0641084800451385,-0.110379996616327,0.166988067413847
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","NKT cells","Other",1100,-0.0829557456281284,-0.114618712451867,0.149683463339201
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","Plasmablasts","Other",3044,0.805618920777322,0.738243493565121,0.315104218524752
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","T cells CD4+","Other",18956,-0.0645888387602958,-0.103689832860285,0.163961081732454
+"AddModuleScore","Memory_B_cell_module","CD27","CD27","T cells CD8+","Other",11357,-0.0829481560280628,-0.112967007000702,0.150450457707558
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Memory","Target",2503,0.278623042173192,0.234820647563404,0.459630103323927
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Naive","Other",625,0.0422093575054872,0.0888967668620044,0.349276268836297
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling T-cells","Other",1501,-0.13316905480612,-0.184584797919498,0.313337664505661
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling_Myeloid","Other",429,-0.334655279976648,-0.421652059340281,0.280186877566467
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","DCs","Other",940,-0.30450595367443,-0.364273193862965,0.214475781470628
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Macrophage","Other",5510,-0.329933248325188,-0.389741344635363,0.207368815863597
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Monocyte","Other",2263,-0.321692129798591,-0.366574135142092,0.195185846643123
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NK cells","Other",1835,-0.237319273406969,-0.292860296535087,0.196277204225616
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NKT cells","Other",1100,-0.264651165526511,-0.303586189898822,0.169082224699224
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Plasmablasts","Other",3044,0.836963474760422,0.828116195352741,0.37437715478993
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD4+","Other",18956,-0.124804146482086,-0.24512779579421,0.262551291578662
+"AddModuleScore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD8+","Other",11357,-0.128104819503593,-0.243144562505632,0.258137117983186
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","B cells Memory","Target",2503,0.178032075067782,0.147644306583753,0.451000394332566
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","B cells Naive","Other",625,-0.143055167599229,-0.250656082212333,0.259219610940857
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","Cycling T-cells","Other",1501,-0.108197770898551,-0.170296625020047,0.332376872896727
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","Cycling_Myeloid","Other",429,-0.325562166935744,-0.413751330058114,0.273172545302041
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","DCs","Other",940,-0.303843453404632,-0.362908224214004,0.203722163450008
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","Macrophage","Other",5510,-0.311826189992356,-0.367451052745742,0.202707637337127
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","Monocyte","Other",2263,-0.316515711152422,-0.3572324133496,0.18812190945374
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","NK cells","Other",1835,-0.226691037311429,-0.278416054542553,0.196152950332336
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","NKT cells","Other",1100,-0.23604481553144,-0.275772745198363,0.171403808848183
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","Plasmablasts","Other",3044,0.890576608910697,0.889909320376918,0.387554423757755
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","T cells CD4+","Other",18956,-0.0921515963915291,-0.21433650941822,0.270072488223172
+"AddModuleScore","Memory_B_cell_module","BANK1","BANK1","T cells CD8+","Other",11357,-0.107331688261993,-0.218171139371156,0.258620933961484
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","B cells Memory","Target",2503,0.438704383189787,0.371052845000084,0.524599087944677
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","B cells Naive","Other",625,0.11195857673733,0.154717811569129,0.364006708863072
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","Cycling T-cells","Other",1501,-0.125138866963653,-0.188121649522889,0.337537790688413
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","Cycling_Myeloid","Other",429,-0.34032565513266,-0.443194034926642,0.294417905455496
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","DCs","Other",940,-0.30867794416776,-0.35715217870529,0.200892330402042
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","Macrophage","Other",5510,-0.346958412769876,-0.399497500876231,0.193968666723513
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","Monocyte","Other",2263,-0.332291601813012,-0.369482347358887,0.188944758106556
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","NK cells","Other",1835,-0.208140440885401,-0.255939322674122,0.199018350046555
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","NKT cells","Other",1100,-0.228711630754845,-0.267368808021267,0.174278270900909
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","Plasmablasts","Other",3044,0.936456647585632,0.946007144114404,0.392709957590684
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","T cells CD4+","Other",18956,-0.0823184753828757,-0.196784069219894,0.266745898300629
+"AddModuleScore","Memory_B_cell_module","CD80","CD80","T cells CD8+","Other",11357,-0.10129975202756,-0.207075449145936,0.25938650708884
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","B cells Memory","Target",2503,0.346909619371197,0.293848989784453,0.47207437829652
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","B cells Naive","Other",625,0.0721025467217328,0.138453283558258,0.330161582209885
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","Cycling T-cells","Other",1501,-0.123363781115033,-0.152495207579542,0.245044282814037
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","Cycling_Myeloid","Other",429,-0.291696807882897,-0.375497410840776,0.248309201819654
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","DCs","Other",940,-0.272719383876928,-0.319884349622347,0.169525117811662
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","Macrophage","Other",5510,-0.294123176157265,-0.338803204897175,0.161319324093115
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","Monocyte","Other",2263,-0.285458606379939,-0.322004885297998,0.15830406036789
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","NK cells","Other",1835,-0.201289387037516,-0.243952813228127,0.168868606497986
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","NKT cells","Other",1100,-0.231580057574079,-0.253298283363701,0.12199106905589
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","Plasmablasts","Other",3044,0.319340810871111,0.303900650744504,0.436901645309641
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","T cells CD4+","Other",18956,-0.0884210387289727,-0.202412404763527,0.241160418525701
+"AddModuleScore","Memory_B_cell_module","IGHG1","IGHG1","T cells CD8+","Other",11357,-0.0950867808344739,-0.204214660796675,0.232246223439026
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","B cells Memory","Target",2503,0.31372089052015,0.271004453942109,0.458619996506548
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","B cells Naive","Other",625,0.0517634482709713,0.116200796893333,0.327251240493071
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","Cycling T-cells","Other",1501,-0.10997986133981,-0.152246169962749,0.291093989969838
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","Cycling_Myeloid","Other",429,-0.315550954671777,-0.379270856234966,0.23881752402169
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","DCs","Other",940,-0.265218817941268,-0.320665112186213,0.192168711679413
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","Macrophage","Other",5510,-0.295508364494755,-0.34008378709755,0.170369066458925
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","Monocyte","Other",2263,-0.296347437437587,-0.331322691928898,0.158525152041548
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","NK cells","Other",1835,-0.237375494711396,-0.274100535236173,0.164502625333315
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","NKT cells","Other",1100,-0.233299034757863,-0.265793729472996,0.152219235117528
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","Plasmablasts","Other",3044,0.679917408395576,0.658997139114097,0.338462608383325
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","T cells CD4+","Other",18956,-0.0905992717847446,-0.21370089688808,0.259148399305389
+"AddModuleScore","Memory_B_cell_module","IGHA1","IGHA1","T cells CD8+","Other",11357,-0.0981378185704982,-0.213498845773846,0.24631494838062
+"UCell","Memory_B_cell_module","Original",NA,"B cells Memory","Target",2503,0.173853431790082,0.145673237554293,0.13617397642338
+"UCell","Memory_B_cell_module","Original",NA,"B cells Naive","Other",625,0.0872244125180978,0.100011137097672,0.0859065550858758
+"UCell","Memory_B_cell_module","Original",NA,"Cycling T-cells","Other",1501,0.0684115330470929,0.0266733489252701,0.0876058143036994
+"UCell","Memory_B_cell_module","Original",NA,"Cycling_Myeloid","Other",429,0.0204751257206988,0,0.0585030624498515
+"UCell","Memory_B_cell_module","Original",NA,"DCs","Other",940,0.0180591000751161,0,0.0419301125297501
+"UCell","Memory_B_cell_module","Original",NA,"Macrophage","Other",5510,0.0132968355887473,0,0.0379360223984018
+"UCell","Memory_B_cell_module","Original",NA,"Monocyte","Other",2263,0.0121109908488294,0,0.0344200026794665
+"UCell","Memory_B_cell_module","Original",NA,"NK cells","Other",1835,0.0194768416647624,0,0.0446901045993835
+"UCell","Memory_B_cell_module","Original",NA,"NKT cells","Other",1100,0.0114226123581286,0,0.035812471589378
+"UCell","Memory_B_cell_module","Original",NA,"Plasmablasts","Other",3044,0.282185498825629,0.29596837064261,0.104237681458639
+"UCell","Memory_B_cell_module","Original",NA,"T cells CD4+","Other",18956,0.0488515987257888,0,0.0679821225627372
+"UCell","Memory_B_cell_module","Original",NA,"T cells CD8+","Other",11357,0.0487030762974157,0,0.066026716387957
+"UCell","Memory_B_cell_module","CD27","CD27","B cells Memory","Target",2503,0.181368570140681,0.164595858383433,0.144605281451127
+"UCell","Memory_B_cell_module","CD27","CD27","B cells Naive","Other",625,0.100964488977956,0.117768871075484,0.0996127510353851
+"UCell","Memory_B_cell_module","CD27","CD27","Cycling T-cells","Other",1501,0.0261249124943201,0,0.0757124685716443
+"UCell","Memory_B_cell_module","CD27","CD27","Cycling_Myeloid","Other",429,0.0203983725025809,0,0.0606142461435484
+"UCell","Memory_B_cell_module","CD27","CD27","DCs","Other",940,0.0199108856009891,0,0.0474036443359388
+"UCell","Memory_B_cell_module","CD27","CD27","Macrophage","Other",5510,0.0154735605512297,0,0.0443951774490928
+"UCell","Memory_B_cell_module","CD27","CD27","Monocyte","Other",2263,0.0141087595724665,0,0.0404467666379759
+"UCell","Memory_B_cell_module","CD27","CD27","NK cells","Other",1835,0.0168186327241222,0,0.0459326246105355
+"UCell","Memory_B_cell_module","CD27","CD27","NKT cells","Other",1100,0.0103095888747192,0,0.0380704981745218
+"UCell","Memory_B_cell_module","CD27","CD27","Plasmablasts","Other",3044,0.254154059323202,0.200133600534402,0.0907632243203273
+"UCell","Memory_B_cell_module","CD27","CD27","T cells CD4+","Other",18956,0.013235051378695,0,0.041288424737303
+"UCell","Memory_B_cell_module","CD27","CD27","T cells CD8+","Other",11357,0.0104074781008115,0,0.03710468056014
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Memory","Target",2503,0.175963139489793,0.160521042084168,0.142976786261061
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Naive","Other",625,0.100869151636607,0.119038076152305,0.0983218183210678
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling T-cells","Other",1501,0.08065952023968,0.0306613226452905,0.101908913779966
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling_Myeloid","Other",429,0.0226255152106856,0,0.0630963661100694
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","DCs","Other",940,0.0214277491152518,0,0.049701346915764
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Macrophage","Other",5510,0.0159433810149034,0,0.0454757122385872
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Monocyte","Other",2263,0.0145177377881407,0,0.0412589778845264
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NK cells","Other",1835,0.0233208651635697,0,0.0535317453119141
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NKT cells","Other",1100,0.0135185522560272,0,0.0427826110674621
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Plasmablasts","Other",3044,0.329183728824271,0.350300601202405,0.119134886708624
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD4+","Other",18956,0.0573217758581103,0,0.0797188759437681
+"UCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD8+","Other",11357,0.0583464189980753,0,0.0791066153280438
+"UCell","Memory_B_cell_module","BANK1","BANK1","B cells Memory","Target",2503,0.131616515758912,0.124916499665999,0.136218764723503
+"UCell","Memory_B_cell_module","BANK1","BANK1","B cells Naive","Other",625,0.0348560587842351,0,0.070459175220084
+"UCell","Memory_B_cell_module","BANK1","BANK1","Cycling T-cells","Other",1501,0.0816438562223271,0.0285905143620574,0.104767155550312
+"UCell","Memory_B_cell_module","BANK1","BANK1","Cycling_Myeloid","Other",429,0.0221259924666739,0,0.0614686153418937
+"UCell","Memory_B_cell_module","BANK1","BANK1","DCs","Other",940,0.0193944626842337,0,0.0485037108166906
+"UCell","Memory_B_cell_module","BANK1","BANK1","Macrophage","Other",5510,0.015675379797708,0,0.0451942282270772
+"UCell","Memory_B_cell_module","BANK1","BANK1","Monocyte","Other",2263,0.0133874760863604,0,0.0399765907715789
+"UCell","Memory_B_cell_module","BANK1","BANK1","NK cells","Other",1835,0.0221673865442055,0,0.0522309160074094
+"UCell","Memory_B_cell_module","BANK1","BANK1","NKT cells","Other",1100,0.0135450901803607,0,0.0420476930356034
+"UCell","Memory_B_cell_module","BANK1","BANK1","Plasmablasts","Other",3044,0.336745742909384,0.354141616566466,0.124207595062233
+"UCell","Memory_B_cell_module","BANK1","BANK1","T cells CD4+","Other",18956,0.0584894308558025,0,0.0814302288758996
+"UCell","Memory_B_cell_module","BANK1","BANK1","T cells CD8+","Other",11357,0.0583094750447161,0,0.0790721899226097
+"UCell","Memory_B_cell_module","CD80","CD80","B cells Memory","Target",2503,0.206564627457072,0.173814295257181,0.16240487909666
+"UCell","Memory_B_cell_module","CD80","CD80","B cells Naive","Other",625,0.104522965931864,0.11997327989312,0.102795160768043
+"UCell","Memory_B_cell_module","CD80","CD80","Cycling T-cells","Other",1501,0.0811799036669831,0.0273213092852371,0.104932349958215
+"UCell","Memory_B_cell_module","CD80","CD80","Cycling_Myeloid","Other",429,0.0235814285914486,0,0.0700748419541202
+"UCell","Memory_B_cell_module","CD80","CD80","DCs","Other",940,0.0150579883170596,0,0.0428800136363708
+"UCell","Memory_B_cell_module","CD80","CD80","Macrophage","Other",5510,0.0116357942745745,0,0.0406468640472584
+"UCell","Memory_B_cell_module","CD80","CD80","Monocyte","Other",2263,0.0107408512709614,0,0.0368582777312241
+"UCell","Memory_B_cell_module","CD80","CD80","NK cells","Other",1835,0.0232145307872785,0,0.0534746160230672
+"UCell","Memory_B_cell_module","CD80","CD80","NKT cells","Other",1100,0.0137025566284083,0,0.0429606122112263
+"UCell","Memory_B_cell_module","CD80","CD80","Plasmablasts","Other",3044,0.338305783709337,0.355043420173681,0.125102254905875
+"UCell","Memory_B_cell_module","CD80","CD80","T cells CD4+","Other",18956,0.0575992422349071,0,0.0804089484516888
+"UCell","Memory_B_cell_module","CD80","CD80","T cells CD8+","Other",11357,0.0581786742749687,0,0.078856066020296
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","B cells Memory","Target",2503,0.176943793032863,0.159786239144957,0.145636459647689
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","B cells Naive","Other",625,0.0921395858383433,0.113293253173013,0.0942141461212758
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","Cycling T-cells","Other",1501,0.0661950594504577,0,0.0806788899052186
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","Cycling_Myeloid","Other",429,0.0193652261788534,0,0.0607390376641166
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","DCs","Other",940,0.0141964069983939,0,0.0394654348026103
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","Macrophage","Other",5510,0.009307410950152,0,0.0333891602557454
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","Monocyte","Other",2263,0.00986016811941749,0,0.0323698320180135
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","NK cells","Other",1835,0.0178365450246542,0,0.0460750169374941
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","NKT cells","Other",1100,0.0070858687071112,0,0.0301182924134939
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","Plasmablasts","Other",3044,0.172030811513522,0.170875083500334,0.138226384479864
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","T cells CD4+","Other",18956,0.0511379268348918,0,0.0754472874136946
+"UCell","Memory_B_cell_module","IGHG1","IGHG1","T cells CD8+","Other",11357,0.0516734740356234,0,0.0737758566645462
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","B cells Memory","Target",2503,0.170315541190251,0.156379425517702,0.141020317025253
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","B cells Naive","Other",625,0.0898194255177021,0.110688042752171,0.0929900761325809
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","Cycling T-cells","Other",1501,0.0745288489481739,0.0217768871075484,0.0914618569220631
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","Cycling_Myeloid","Other",429,0.0147131870578765,0,0.0536261261462287
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","DCs","Other",940,0.0183309171534558,0,0.0451059359167669
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","Macrophage","Other",5510,0.011718839978808,0,0.0369458301414003
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","Monocyte","Other",2263,0.0100266817328869,0,0.0330073101179864
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","NK cells","Other",1835,0.0134640579979214,0,0.0416080080132823
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","NKT cells","Other",1100,0.0103511264954151,0,0.0378566803628935
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","Plasmablasts","Other",3044,0.262127364672402,0.200267201068804,0.101228564708082
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","T cells CD4+","Other",18956,0.0552282661968811,0,0.0784620815820873
+"UCell","Memory_B_cell_module","IGHA1","IGHA1","T cells CD8+","Other",11357,0.0552053359749948,0,0.0761742303729161
+"AUCell","Memory_B_cell_module","Original",NA,"B cells Memory","Target",2503,0.177778217649886,0.150881923379396,0.136084271995065
+"AUCell","Memory_B_cell_module","Original",NA,"B cells Naive","Other",625,0.0914913829906752,0.0998764183799573,0.088713066003873
+"AUCell","Memory_B_cell_module","Original",NA,"Cycling T-cells","Other",1501,0.0705282723175749,0.0320188742837883,0.0885975449754383
+"AUCell","Memory_B_cell_module","Original",NA,"Cycling_Myeloid","Other",429,0.0222370970601507,0,0.0598909011815529
+"AUCell","Memory_B_cell_module","Original",NA,"DCs","Other",940,0.020596418762415,0,0.0452462431961934
+"AUCell","Memory_B_cell_module","Original",NA,"Macrophage","Other",5510,0.0152670094981069,0,0.039944017893161
+"AUCell","Memory_B_cell_module","Original",NA,"Monocyte","Other",2263,0.0147870003037786,0,0.0378368930477188
+"AUCell","Memory_B_cell_module","Original",NA,"NK cells","Other",1835,0.0240977118267641,0,0.0479959378893372
+"AUCell","Memory_B_cell_module","Original",NA,"NKT cells","Other",1100,0.016386207882669,0,0.0404564780473807
+"AUCell","Memory_B_cell_module","Original",NA,"Plasmablasts","Other",3044,0.286331202580111,0.298505785866757,0.104855659545866
+"AUCell","Memory_B_cell_module","Original",NA,"T cells CD4+","Other",18956,0.0539689307998177,0,0.0700088169830022
+"AUCell","Memory_B_cell_module","Original",NA,"T cells CD8+","Other",11357,0.0532873337114367,0,0.0677776612745518
+"AUCell","Memory_B_cell_module","CD27","CD27","B cells Memory","Target",2503,0.185387184973719,0.16900269541779,0.145113887737185
+"AUCell","Memory_B_cell_module","CD27","CD27","B cells Naive","Other",625,0.105260808625337,0.116307277628032,0.102161243963851
+"AUCell","Memory_B_cell_module","CD27","CD27","Cycling T-cells","Other",1501,0.0280901680999729,0,0.0774420101385824
+"AUCell","Memory_B_cell_module","CD27","CD27","Cycling_Myeloid","Other",429,0.0221432655394919,0,0.062229140652173
+"AUCell","Memory_B_cell_module","CD27","CD27","DCs","Other",940,0.0228320525319722,0,0.0515912147578573
+"AUCell","Memory_B_cell_module","CD27","CD27","Macrophage","Other",5510,0.0175804589548042,0,0.0466426586162646
+"AUCell","Memory_B_cell_module","CD27","CD27","Monocyte","Other",2263,0.0170135890506245,0,0.0446790196653535
+"AUCell","Memory_B_cell_module","CD27","CD27","NK cells","Other",1835,0.0219328422335979,0,0.0502621105660779
+"AUCell","Memory_B_cell_module","CD27","CD27","NKT cells","Other",1100,0.0146848811565793,0,0.0421631662177478
+"AUCell","Memory_B_cell_module","CD27","CD27","Plasmablasts","Other",3044,0.2583771796225,0.200134770889488,0.0925187565619884
+"AUCell","Memory_B_cell_module","CD27","CD27","T cells CD4+","Other",18956,0.0186018664872375,0,0.0463992645509358
+"AUCell","Memory_B_cell_module","CD27","CD27","T cells CD8+","Other",11357,0.0152008557364076,0,0.042542591141135
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Memory","Target",2503,0.179336063570077,0.166576819407008,0.143168367752596
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Naive","Other",625,0.104848948787062,0.116981132075472,0.101527425403377
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling T-cells","Other",1501,0.0828868804444835,0.0358490566037736,0.102945168358479
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling_Myeloid","Other",429,0.0245207622566113,0,0.0645931063565593
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","DCs","Other",940,0.0244186213224753,0,0.0538284951993026
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Macrophage","Other",5510,0.0180056598881721,0,0.0476224733370656
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Monocyte","Other",2263,0.0172766989886525,0,0.0447264874647819
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NK cells","Other",1835,0.0280308026763222,0,0.0568408053651978
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NKT cells","Other",1100,0.0184321244792943,0,0.0476241961739109
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Plasmablasts","Other",3044,0.332828975564143,0.352493261455526,0.119733416515193
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD4+","Other",18956,0.0622520787250821,0,0.0818915110476783
+"AUCell","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD8+","Other",11357,0.0629793136118715,0,0.0811083852969578
+"AUCell","Memory_B_cell_module","BANK1","BANK1","B cells Memory","Target",2503,0.135870055663662,0.128032345013477,0.136942595060287
+"AUCell","Memory_B_cell_module","BANK1","BANK1","B cells Naive","Other",625,0.0405367115902965,0,0.0756188192984964
+"AUCell","Memory_B_cell_module","BANK1","BANK1","Cycling T-cells","Other",1501,0.0841310644655584,0.0363881401617251,0.105957863624964
+"AUCell","Memory_B_cell_module","BANK1","BANK1","Cycling_Myeloid","Other",429,0.0237994709692823,0,0.062923819665473
+"AUCell","Memory_B_cell_module","BANK1","BANK1","DCs","Other",940,0.0216050639444859,0,0.0505971873461612
+"AUCell","Memory_B_cell_module","BANK1","BANK1","Macrophage","Other",5510,0.0177208310300799,0,0.0471946567062978
+"AUCell","Memory_B_cell_module","BANK1","BANK1","Monocyte","Other",2263,0.015958528918867,0,0.0436285066628086
+"AUCell","Memory_B_cell_module","BANK1","BANK1","NK cells","Other",1835,0.0267489001667193,0,0.0556063950839111
+"AUCell","Memory_B_cell_module","BANK1","BANK1","NKT cells","Other",1100,0.0185361431021808,0,0.0464364857850561
+"AUCell","Memory_B_cell_module","BANK1","BANK1","Plasmablasts","Other",3044,0.34059043286072,0.357277628032345,0.124861266727924
+"AUCell","Memory_B_cell_module","BANK1","BANK1","T cells CD4+","Other",18956,0.0635891302258209,0,0.0834995195483898
+"AUCell","Memory_B_cell_module","BANK1","BANK1","T cells CD8+","Other",11357,0.0628171067536868,0,0.0808983309293927
+"AUCell","Memory_B_cell_module","CD80","CD80","B cells Memory","Target",2503,0.210567749966886,0.179514824797844,0.162227618054794
+"AUCell","Memory_B_cell_module","CD80","CD80","B cells Naive","Other",625,0.108931752021563,0.119811320754717,0.105755821236334
+"AUCell","Memory_B_cell_module","CD80","CD80","Cycling T-cells","Other",1501,0.0835402633644058,0.0358490566037736,0.105742997839208
+"AUCell","Memory_B_cell_module","CD80","CD80","Cycling_Myeloid","Other",429,0.0253165073919791,0,0.0715464436012346
+"AUCell","Memory_B_cell_module","CD80","CD80","DCs","Other",940,0.0173908929288296,0,0.0469887734142111
+"AUCell","Memory_B_cell_module","CD80","CD80","Macrophage","Other",5510,0.0132006251803877,0,0.0422891722409602
+"AUCell","Memory_B_cell_module","CD80","CD80","Monocyte","Other",2263,0.0131814624815234,0,0.0401988012803982
+"AUCell","Memory_B_cell_module","CD80","CD80","NK cells","Other",1835,0.0273582702321584,0,0.0567652697567661
+"AUCell","Memory_B_cell_module","CD80","CD80","NKT cells","Other",1100,0.0188024993874051,0,0.04799093141471
+"AUCell","Memory_B_cell_module","CD80","CD80","Plasmablasts","Other",3044,0.342367026646029,0.357749326145553,0.12585506004888
+"AUCell","Memory_B_cell_module","CD80","CD80","T cells CD4+","Other",18956,0.0626499500332453,0,0.0825195174244429
+"AUCell","Memory_B_cell_module","CD80","CD80","T cells CD8+","Other",11357,0.0626863705654788,0,0.0807117178715608
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","B cells Memory","Target",2503,0.18079011385798,0.165633423180593,0.145991790249253
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","B cells Naive","Other",625,0.0959687331536388,0.103908355795148,0.0968444753518542
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","Cycling T-cells","Other",1501,0.0677379500817963,0.00579514824797844,0.0814204331082125
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","Cycling_Myeloid","Other",429,0.0212564165394354,0,0.06213668004185
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","DCs","Other",940,0.0169257899868097,0,0.0434066788157114
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","Macrophage","Other",5510,0.0113197274252644,0,0.0363016483659186
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","Monocyte","Other",2263,0.012495339893017,0,0.0357869328368365
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","NK cells","Other",1835,0.0226253516161489,0,0.0503070931599029
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","NKT cells","Other",1100,0.0122675814751286,0,0.0359429596779663
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","Plasmablasts","Other",3044,0.176765967959593,0.174595687331536,0.138963805733056
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","T cells CD4+","Other",18956,0.0563309258097482,0,0.0775865496418634
+"AUCell","Memory_B_cell_module","IGHG1","IGHG1","T cells CD8+","Other",11357,0.0560752751844268,0,0.0753477662366648
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","B cells Memory","Target",2503,0.174358747939131,0.163072776280323,0.141101627809719
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","B cells Naive","Other",625,0.0932163881401617,0.0979784366576819,0.0948424671327772
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","Cycling T-cells","Other",1501,0.0766407300793181,0.0285714285714286,0.092859120759746
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","Cycling_Myeloid","Other",429,0.0163412059638475,0,0.0555293638749614
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","DCs","Other",940,0.0203644548947641,0,0.0478328885399385
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","Macrophage","Other",5510,0.0137438912831853,0,0.0396097720492265
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","Monocyte","Other",2263,0.0127664896322297,0,0.0366563964244487
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","NK cells","Other",1835,0.017841388984775,0,0.0454442282229978
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","NKT cells","Other",1100,0.0155608919382504,0,0.0435937628509551
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","Plasmablasts","Other",3044,0.266478796164785,0.236455525606469,0.101451124002237
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","T cells CD4+","Other",18956,0.0602805319056357,0,0.0805654661482567
+"AUCell","Memory_B_cell_module","IGHA1","IGHA1","T cells CD8+","Other",11357,0.05985735669631,0,0.0779482440728835
+"singscore","Memory_B_cell_module","Original",NA,"B cells Memory","Target",2503,0.113531977950564,0.0748982406566421,0.0999004717417868
+"singscore","Memory_B_cell_module","Original",NA,"B cells Naive","Other",625,0.047612769536112,0.0661996389365448,0.0593034097557
+"singscore","Memory_B_cell_module","Original",NA,"Cycling T-cells","Other",1501,0.0392534141522857,0.0397450129511892,0.0714194760942409
+"singscore","Memory_B_cell_module","Original",NA,"Cycling_Myeloid","Other",429,-0.00729558563346029,-0.0285262555925589,0.0705574095086102
+"singscore","Memory_B_cell_module","Original",NA,"DCs","Other",940,0.00260854270313756,-0.0192417667440374,0.0517040418901539
+"singscore","Memory_B_cell_module","Original",NA,"Macrophage","Other",5510,-0.00719880515432929,-0.0235812560971507,0.0478566782019581
+"singscore","Memory_B_cell_module","Original",NA,"Monocyte","Other",2263,-0.0073877655645606,-0.0202004911360043,0.0418903646087968
+"singscore","Memory_B_cell_module","Original",NA,"NK cells","Other",1835,0.000845181310384701,-0.0124802368217445,0.0363248058292327
+"singscore","Memory_B_cell_module","Original",NA,"NKT cells","Other",1100,-0.00565174909861559,-0.0134641908029737,0.0272294002975537
+"singscore","Memory_B_cell_module","Original",NA,"Plasmablasts","Other",3044,0.156130824817417,0.153843027102185,0.0705834286401043
+"singscore","Memory_B_cell_module","Original",NA,"T cells CD4+","Other",18956,0.0226280662611037,-0.00864533925387695,0.0501511235828911
+"singscore","Memory_B_cell_module","Original",NA,"T cells CD8+","Other",11357,0.0207967353967448,-0.00891445487267467,0.0464767009996482
+"singscore","Memory_B_cell_module","CD27","CD27","B cells Memory","Target",2503,0.117658677724513,0.0891079117330463,0.103780955916841
+"singscore","Memory_B_cell_module","CD27","CD27","B cells Naive","Other",625,0.0571622389666308,0.0823634284176534,0.0686900365737913
+"singscore","Memory_B_cell_module","CD27","CD27","Cycling T-cells","Other",1501,-0.000756210068780851,-0.0255651237890204,0.0672182209599998
+"singscore","Memory_B_cell_module","CD27","CD27","Cycling_Myeloid","Other",429,-0.0054543243355138,-0.0287775834230355,0.0737790530389007
+"singscore","Memory_B_cell_module","CD27","CD27","DCs","Other",940,0.00705248150608067,-0.0198970667384284,0.0599995160634993
+"singscore","Memory_B_cell_module","CD27","CD27","Macrophage","Other",5510,-0.00296510930805915,-0.0238663885898816,0.0556558441072674
+"singscore","Memory_B_cell_module","CD27","CD27","Monocyte","Other",2263,-0.00368750912679139,-0.0203848223896663,0.0494126808748882
+"singscore","Memory_B_cell_module","CD27","CD27","NK cells","Other",1835,-0.00168621294468576,-0.0132871367061356,0.0367798952816504
+"singscore","Memory_B_cell_module","CD27","CD27","NKT cells","Other",1100,-0.00650791112144044,-0.0136571582346609,0.0294295800347076
+"singscore","Memory_B_cell_module","CD27","CD27","Plasmablasts","Other",3044,0.134586534646498,0.0946397335844995,0.0615210388522311
+"singscore","Memory_B_cell_module","CD27","CD27","T cells CD4+","Other",18956,-0.00291721132258919,-0.0132198600645856,0.0362037248041303
+"singscore","Memory_B_cell_module","CD27","CD27","T cells CD8+","Other",11357,-0.00697781099425788,-0.0143299246501615,0.0310170819121356
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Memory","Target",2503,0.113523080699286,0.0884385091496233,0.101677232468724
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Naive","Other",625,0.0569971905274489,0.0824307050592035,0.0676142405674093
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling T-cells","Other",1501,0.0505864385171278,0.0560414424111948,0.0787458337298569
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling_Myeloid","Other",429,-0.00226519197522965,-0.0285925726587729,0.0761194037518301
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","DCs","Other",940,0.00898169645924467,-0.0192747578040904,0.0609480377463188
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Macrophage","Other",5510,-0.00187309891595477,-0.0236141011840689,0.0573767462869299
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Monocyte","Other",2263,-0.003032565224154,-0.0202166307857912,0.0500702499320278
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NK cells","Other",1835,0.00422534705214656,-0.012479817007535,0.0433432517162911
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NKT cells","Other",1100,-0.00396002850083178,-0.0134721474703983,0.0324119935143717
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Plasmablasts","Other",3044,0.180417566488064,0.185876951022605,0.0766599892872164
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD4+","Other",18956,0.0287959262098325,-0.00869550592034446,0.0579129554847013
+"singscore","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD8+","Other",11357,0.028141471136905,-0.00891415500538212,0.0559647289689652
+"singscore","Memory_B_cell_module","BANK1","BANK1","B cells Memory","Target",2503,0.0852480656151262,0.0832817545748116,0.101776659852162
+"singscore","Memory_B_cell_module","BANK1","BANK1","B cells Naive","Other",625,0.0119656889128095,-0.0116388589881593,0.0509444871282624
+"singscore","Memory_B_cell_module","BANK1","BANK1","Cycling T-cells","Other",1501,0.0529726952752704,0.0562399085037676,0.0839874967033738
+"singscore","Memory_B_cell_module","BANK1","BANK1","Cycling_Myeloid","Other",429,-0.00584213732087791,-0.0305772335844995,0.0734114198866757
+"singscore","Memory_B_cell_module","BANK1","BANK1","DCs","Other",940,0.000913688363144983,-0.0224031216361679,0.0562795548033769
+"singscore","Memory_B_cell_module","BANK1","BANK1","Macrophage","Other",5510,-0.0029211389556907,-0.0240093514531755,0.0561540292898196
+"singscore","Memory_B_cell_module","BANK1","BANK1","Monocyte","Other",2263,-0.00616724200136324,-0.0213603336921421,0.0472487954124836
+"singscore","Memory_B_cell_module","BANK1","BANK1","NK cells","Other",1835,0.00298024339845664,-0.0126648277717976,0.0421927343984026
+"singscore","Memory_B_cell_module","BANK1","BANK1","NKT cells","Other",1100,-0.00387527216459536,-0.0134637378902045,0.0322152353858423
+"singscore","Memory_B_cell_module","BANK1","BANK1","Plasmablasts","Other",3044,0.188317111720952,0.187399085037675,0.0830949108185715
+"singscore","Memory_B_cell_module","BANK1","BANK1","T cells CD4+","Other",18956,0.0302282390231892,-0.0086450484391819,0.0605045907397716
+"singscore","Memory_B_cell_module","BANK1","BANK1","T cells CD8+","Other",11357,0.0281486664853825,-0.00891415500538212,0.0559837602061996
+"singscore","Memory_B_cell_module","CD80","CD80","B cells Memory","Target",2503,0.137341406673671,0.0914222282023681,0.118617806856335
+"singscore","Memory_B_cell_module","CD80","CD80","B cells Naive","Other",625,0.0597118837459634,0.0828040904198062,0.0708480858933625
+"singscore","Memory_B_cell_module","CD80","CD80","Cycling T-cells","Other",1501,0.0498341704740793,0.0547530947255114,0.0832402796494218
+"singscore","Memory_B_cell_module","CD80","CD80","Cycling_Myeloid","Other",429,-0.00949951667457049,-0.0348829386437029,0.076985977173914
+"singscore","Memory_B_cell_module","CD80","CD80","DCs","Other",940,-0.00141744010947485,-0.0227983719052745,0.0551428987580473
+"singscore","Memory_B_cell_module","CD80","CD80","Macrophage","Other",5510,-0.014923247242024,-0.0287187163616792,0.0468934587572495
+"singscore","Memory_B_cell_module","CD80","CD80","Monocyte","Other",2263,-0.0116251777197363,-0.023092707212056,0.0439597689905934
+"singscore","Memory_B_cell_module","CD80","CD80","NK cells","Other",1835,0.00422389336340677,-0.012479817007535,0.0436705722620772
+"singscore","Memory_B_cell_module","CD80","CD80","NKT cells","Other",1100,-0.00378022250220179,-0.0134637378902045,0.0326002161498956
+"singscore","Memory_B_cell_module","CD80","CD80","Plasmablasts","Other",3044,0.190842909793428,0.187883476856835,0.0854965250519286
+"singscore","Memory_B_cell_module","CD80","CD80","T cells CD4+","Other",18956,0.0290233110368786,-0.008712325080732,0.0585440916340856
+"singscore","Memory_B_cell_module","CD80","CD80","T cells CD8+","Other",11357,0.0278902023291828,-0.00891415500538212,0.0554819272505441
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","B cells Memory","Target",2503,0.115467372952242,0.0881626749192681,0.105618099111851
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","B cells Naive","Other",625,0.0506377610333692,0.08126345532831,0.0642387198496178
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","Cycling T-cells","Other",1501,0.0387184019408661,0.0504978471474704,0.0694762525851098
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","Cycling_Myeloid","Other",429,-0.00971600161589398,-0.0309977125941873,0.0717270483713628
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","DCs","Other",940,-0.00218709562444174,-0.0224031216361679,0.0497227727692654
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","Macrophage","Other",5510,-0.0115614865769059,-0.025926735737352,0.0452521949450604
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","Monocyte","Other",2263,-0.0101745663852483,-0.021881727664155,0.041091626131042
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","NK cells","Other",1835,-0.000603308324265357,-0.0130012109795479,0.0373078292999569
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","NKT cells","Other",1100,-0.00902677304530776,-0.0136823869752422,0.0234786457270368
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","Plasmablasts","Other",3044,0.101658256497102,0.0883140473627556,0.0894562898416892
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","T cells CD4+","Other",18956,0.023860923161302,-0.00916644241119485,0.0543652533943525
+"singscore","Memory_B_cell_module","IGHG1","IGHG1","T cells CD8+","Other",11357,0.0224493477441633,-0.00943554897739507,0.0504851293301941
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","B cells Memory","Target",2503,0.111930349887992,0.0878397470398278,0.10412432155809
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","B cells Naive","Other",625,0.0491922443487621,0.0809237082884823,0.0637298088088166
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","Cycling T-cells","Other",1501,0.0441570662615307,0.0532124596340151,0.0734332381973046
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","Cycling_Myeloid","Other",429,-0.0109948694111773,-0.0308463401506997,0.0702931599151466
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","DCs","Other",940,0.00230739914229437,-0.0211500941872982,0.0551474449417441
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","Macrophage","Other",5510,-0.00894729699303937,-0.0250100914962325,0.0472327053089684
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","Monocyte","Other",2263,-0.00963804185790319,-0.0216294402583423,0.041373927472661
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","NK cells","Other",1835,-0.00406904526563091,-0.0137412540365985,0.0349167876638951
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","NKT cells","Other",1100,-0.00675914656522164,-0.0136571582346609,0.0278324372621031
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","Plasmablasts","Other",3044,0.140931057885848,0.168544806243272,0.065718350996857
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","T cells CD4+","Other",18956,0.0267726424371004,-0.00893097416576966,0.0564909191040838
+"singscore","Memory_B_cell_module","IGHA1","IGHA1","T cells CD8+","Other",11357,0.025124338275555,-0.00918326157158234,0.0524301461169775
+"VISION","Memory_B_cell_module","Original",NA,"B cells Memory","Target",2503,1.26858289926055,1.13326627302768,1.06556643192634
+"VISION","Memory_B_cell_module","Original",NA,"B cells Naive","Other",625,0.586704337695745,0.717647471985405,0.742041142673516
+"VISION","Memory_B_cell_module","Original",NA,"Cycling T-cells","Other",1501,0.33722284951726,0.305417344751737,0.609100591663014
+"VISION","Memory_B_cell_module","Original",NA,"Cycling_Myeloid","Other",429,-0.0239880255686166,-0.245084525620653,0.54713146218637
+"VISION","Memory_B_cell_module","Original",NA,"DCs","Other",940,0.00995827814805231,-0.199511989084855,0.414785122533945
+"VISION","Memory_B_cell_module","Original",NA,"Macrophage","Other",5510,-0.0600778920718845,-0.221623351886738,0.377642769086966
+"VISION","Memory_B_cell_module","Original",NA,"Monocyte","Other",2263,-0.0649626465188667,-0.204453694521219,0.358669058601417
+"VISION","Memory_B_cell_module","Original",NA,"NK cells","Other",1835,0.00131544472755413,-0.159770794145139,0.389606284049059
+"VISION","Memory_B_cell_module","Original",NA,"NKT cells","Other",1100,-0.0633947930015348,-0.166183890846992,0.325830842348268
+"VISION","Memory_B_cell_module","Original",NA,"Plasmablasts","Other",3044,1.99238722272321,1.96452240023135,0.75783873538796
+"VISION","Memory_B_cell_module","Original",NA,"T cells CD4+","Other",18956,0.239481317506023,-0.132514505198484,0.554086455364612
+"VISION","Memory_B_cell_module","Original",NA,"T cells CD8+","Other",11357,0.222452054762432,-0.134608981207336,0.524279476727347
+"VISION","Memory_B_cell_module","CD27","CD27","B cells Memory","Target",2503,1.3257269107291,1.20236574933595,1.13283963227943
+"VISION","Memory_B_cell_module","CD27","CD27","B cells Naive","Other",625,0.703302263015714,0.886540152411113,0.854176433530456
+"VISION","Memory_B_cell_module","CD27","CD27","Cycling T-cells","Other",1501,0.0156703589206469,-0.231379542745143,0.571935253775365
+"VISION","Memory_B_cell_module","CD27","CD27","Cycling_Myeloid","Other",429,-0.0162596901842864,-0.246170076300027,0.553189702191208
+"VISION","Memory_B_cell_module","CD27","CD27","DCs","Other",940,0.0432086801597953,-0.202992919739658,0.477294607805253
+"VISION","Memory_B_cell_module","CD27","CD27","Macrophage","Other",5510,-0.0281566770482836,-0.223196712021993,0.441199464731282
+"VISION","Memory_B_cell_module","CD27","CD27","Monocyte","Other",2263,-0.0355815432606848,-0.205505741136516,0.422155692993793
+"VISION","Memory_B_cell_module","CD27","CD27","NK cells","Other",1835,-0.0252259160017777,-0.165016619828322,0.394209999111052
+"VISION","Memory_B_cell_module","CD27","CD27","NKT cells","Other",1100,-0.0724694800333834,-0.167405789440958,0.350558484482177
+"VISION","Memory_B_cell_module","CD27","CD27","Plasmablasts","Other",3044,1.81115149518755,1.70760481121672,0.736558601122532
+"VISION","Memory_B_cell_module","CD27","CD27","T cells CD4+","Other",18956,-0.038550978453369,-0.164523364887287,0.396531762808685
+"VISION","Memory_B_cell_module","CD27","CD27","T cells CD8+","Other",11357,-0.0750517493926143,-0.171507499193259,0.35352060846931
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Memory","Target",2503,1.2782549831073,1.14847259743322,1.11823970232106
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Naive","Other",625,0.703260673707288,0.887301102237419,0.849875703274944
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling T-cells","Other",1501,0.434145571287987,0.422939620130083,0.685794924599172
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling_Myeloid","Other",429,0.015705523537658,-0.245528384467905,0.611567279561111
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","DCs","Other",940,0.0588496753878536,-0.199723554431667,0.490066340336296
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Macrophage","Other",5510,-0.0205149064350495,-0.22190104162578,0.451722552040125
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Monocyte","Other",2263,-0.0302533208837134,-0.204666029931389,0.428633483761143
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NK cells","Other",1835,0.0368762408994713,-0.159770794145139,0.465794063497743
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NKT cells","Other",1100,-0.0434846227363036,-0.166235864441149,0.388642665413903
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Plasmablasts","Other",3044,2.33215255766056,2.24402748652009,0.867205579448597
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD4+","Other",18956,0.308424104221916,-0.132949864878517,0.646864606808094
+"VISION","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD8+","Other",11357,0.302033937164268,-0.134618176655536,0.628992831216009
+"VISION","Memory_B_cell_module","BANK1","BANK1","B cells Memory","Target",2503,0.937648059662608,0.910544118325858,1.09505622308088
+"VISION","Memory_B_cell_module","BANK1","BANK1","B cells Naive","Other",625,0.149417614815946,-0.154207313029721,0.632901878482877
+"VISION","Memory_B_cell_module","BANK1","BANK1","Cycling T-cells","Other",1501,0.44996125973147,0.424261697864428,0.721175735280562
+"VISION","Memory_B_cell_module","BANK1","BANK1","Cycling_Myeloid","Other",429,-0.00787896386841585,-0.254125979729173,0.584437572160656
+"VISION","Memory_B_cell_module","BANK1","BANK1","DCs","Other",940,0.00167881988419348,-0.215824304957144,0.457018289143571
+"VISION","Memory_B_cell_module","BANK1","BANK1","Macrophage","Other",5510,-0.0276901343023948,-0.22381609971273,0.444408841063425
+"VISION","Memory_B_cell_module","BANK1","BANK1","Monocyte","Other",2263,-0.0536070424606265,-0.210654789453418,0.409427188133695
+"VISION","Memory_B_cell_module","BANK1","BANK1","NK cells","Other",1835,0.0246236627565338,-0.16102779968984,0.455242566092582
+"VISION","Memory_B_cell_module","BANK1","BANK1","NKT cells","Other",1100,-0.0424503075370658,-0.166183890846992,0.387873743260818
+"VISION","Memory_B_cell_module","BANK1","BANK1","Plasmablasts","Other",3044,2.40474026519283,2.36277424698475,0.900784567792018
+"VISION","Memory_B_cell_module","BANK1","BANK1","T cells CD4+","Other",18956,0.321617656149199,-0.132575390274121,0.665115992648185
+"VISION","Memory_B_cell_module","BANK1","BANK1","T cells CD8+","Other",11357,0.301983430058962,-0.134634758425536,0.629182323803445
+"VISION","Memory_B_cell_module","CD80","CD80","B cells Memory","Target",2503,1.53583311924617,1.37010415880449,1.2674533439558
+"VISION","Memory_B_cell_module","CD80","CD80","B cells Naive","Other",625,0.735853668613138,0.899144962908625,0.888141392749144
+"VISION","Memory_B_cell_module","CD80","CD80","Cycling T-cells","Other",1501,0.430111358180808,0.399736878667019,0.719679646553064
+"VISION","Memory_B_cell_module","CD80","CD80","Cycling_Myeloid","Other",429,-0.0253731383209473,-0.271909441336905,0.623741954433366
+"VISION","Memory_B_cell_module","CD80","CD80","DCs","Other",940,-0.0207328057536338,-0.217773179498184,0.444812871381101
+"VISION","Memory_B_cell_module","CD80","CD80","Macrophage","Other",5510,-0.110492539498919,-0.245810020399887,0.386128124357173
+"VISION","Memory_B_cell_module","CD80","CD80","Monocyte","Other",2263,-0.093992070463279,-0.218980461634598,0.384408580303946
+"VISION","Memory_B_cell_module","CD80","CD80","NK cells","Other",1835,0.0362485976411863,-0.159818825964953,0.466490173306887
+"VISION","Memory_B_cell_module","CD80","CD80","NKT cells","Other",1100,-0.0416013001381637,-0.166183890846992,0.390479083734324
+"VISION","Memory_B_cell_module","CD80","CD80","Plasmablasts","Other",3044,2.42631088928301,2.39934177164506,0.909806708540314
+"VISION","Memory_B_cell_module","CD80","CD80","T cells CD4+","Other",18956,0.310656551312357,-0.133013856460952,0.652077040115757
+"VISION","Memory_B_cell_module","CD80","CD80","T cells CD8+","Other",11357,0.29976189097752,-0.134634758425536,0.625577744919629
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","B cells Memory","Target",2503,1.28912848351235,1.13824096250868,1.14250644530365
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","B cells Naive","Other",625,0.623489171481301,0.847840599079766,0.804473097002351
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","Cycling T-cells","Other",1501,0.316422039300376,0.354676285768632,0.563500926488903
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","Cycling_Myeloid","Other",429,-0.0447489715309722,-0.255712609572827,0.548621387977969
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","DCs","Other",940,-0.0298275346630565,-0.215824304957144,0.396124488437323
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","Macrophage","Other",5510,-0.0965510877679945,-0.232856242640029,0.35071613831575
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","Monocyte","Other",2263,-0.089058178548184,-0.213267362536238,0.346293702869622
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","NK cells","Other",1835,-0.015779288886416,-0.163203653630335,0.396565449924966
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","NKT cells","Other",1100,-0.105867502259866,-0.167568079919367,0.270404053688389
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","Plasmablasts","Other",3044,1.14859596407523,1.14427981846567,0.99858160591365
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","T cells CD4+","Other",18956,0.248170347966627,-0.13650024352159,0.595142851021882
+"VISION","Memory_B_cell_module","IGHG1","IGHG1","T cells CD8+","Other",11357,0.236560546376086,-0.13858949975059,0.566067558543029
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","B cells Memory","Target",2503,1.24490583930575,1.1233577260385,1.11051675991799
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","B cells Naive","Other",625,0.604902634541082,0.837319097763509,0.797831729465214
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","Cycling T-cells","Other",1501,0.37702650968227,0.3841733620486,0.634067066905326
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","Cycling_Myeloid","Other",429,-0.0653729130447357,-0.25533579830559,0.528460828125335
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","DCs","Other",940,0.00657283387316154,-0.209495694770112,0.435916399705563
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","Macrophage","Other",5510,-0.0770620073786658,-0.228549207898385,0.366782279865741
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","Monocyte","Other",2263,-0.0872837234967124,-0.211787634105362,0.341830912142784
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","NK cells","Other",1835,-0.048850628043673,-0.167889022028109,0.378247374610796
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","NKT cells","Other",1100,-0.0744955453044265,-0.167353405445314,0.34202262857467
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","Plasmablasts","Other",3044,1.83137216494008,1.79979326992145,0.752375809560828
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","T cells CD4+","Other",18956,0.286570223839406,-0.134738299631866,0.63088756394539
+"VISION","Memory_B_cell_module","IGHA1","IGHA1","T cells CD8+","Other",11357,0.269424273390373,-0.136644118539788,0.59309396583334
+"ssGSEA","Memory_B_cell_module","Original",NA,"B cells Memory","Target",2503,0.356051667606153,0.33898043333331,0.154412508597197
+"ssGSEA","Memory_B_cell_module","Original",NA,"B cells Naive","Other",625,0.245152785017678,0.239334754980708,0.08439703738456
+"ssGSEA","Memory_B_cell_module","Original",NA,"Cycling T-cells","Other",1501,0.26093627072748,0.263429389284517,0.116757040525472
+"ssGSEA","Memory_B_cell_module","Original",NA,"Cycling_Myeloid","Other",429,0.177779038795813,0.148155853622593,0.105309910949555
+"ssGSEA","Memory_B_cell_module","Original",NA,"DCs","Other",940,0.190275754113315,0.163389484888709,0.0760190033408753
+"ssGSEA","Memory_B_cell_module","Original",NA,"Macrophage","Other",5510,0.176951273637346,0.155881033689254,0.0717036037937368
+"ssGSEA","Memory_B_cell_module","Original",NA,"Monocyte","Other",2263,0.177556695618491,0.161169218049101,0.0636998575696975
+"ssGSEA","Memory_B_cell_module","Original",NA,"NK cells","Other",1835,0.19768000501601,0.173806919105784,0.0635330991018965
+"ssGSEA","Memory_B_cell_module","Original",NA,"NKT cells","Other",1100,0.186735067438164,0.172015293803541,0.0494370424275582
+"ssGSEA","Memory_B_cell_module","Original",NA,"Plasmablasts","Other",3044,0.470727315308424,0.467324707140051,0.114322690321656
+"ssGSEA","Memory_B_cell_module","Original",NA,"T cells CD4+","Other",18956,0.233290852086972,0.179933121752164,0.0843620097588715
+"ssGSEA","Memory_B_cell_module","Original",NA,"T cells CD8+","Other",11357,0.230521312433731,0.179528561200044,0.0787156911831177
+"ssGSEA","Memory_B_cell_module","CD27","CD27","B cells Memory","Target",2503,0.371926504979738,0.372015264465316,0.15979132648085
+"ssGSEA","Memory_B_cell_module","CD27","CD27","B cells Naive","Other",625,0.268534506297724,0.266136302403875,0.0951731193242764
+"ssGSEA","Memory_B_cell_module","CD27","CD27","Cycling T-cells","Other",1501,0.208875747078468,0.167077887616684,0.113529833377022
+"ssGSEA","Memory_B_cell_module","CD27","CD27","Cycling_Myeloid","Other",429,0.192065167829978,0.16103280043415,0.108403306700474
+"ssGSEA","Memory_B_cell_module","CD27","CD27","DCs","Other",940,0.208340169845071,0.176243765505306,0.0861899415486484
+"ssGSEA","Memory_B_cell_module","CD27","CD27","Macrophage","Other",5510,0.195188177069018,0.169273999595042,0.0817849521136925
+"ssGSEA","Memory_B_cell_module","CD27","CD27","Monocyte","Other",2263,0.195463363606946,0.174775838025035,0.0738684548428088
+"ssGSEA","Memory_B_cell_module","CD27","CD27","NK cells","Other",1835,0.207617879819196,0.186507699383107,0.0653975919789012
+"ssGSEA","Memory_B_cell_module","CD27","CD27","NKT cells","Other",1100,0.199518340562496,0.185837307305503,0.0540607440419031
+"ssGSEA","Memory_B_cell_module","CD27","CD27","Plasmablasts","Other",3044,0.457422511041243,0.389308576946887,0.105044405146328
+"ssGSEA","Memory_B_cell_module","CD27","CD27","T cells CD4+","Other",18956,0.205272331679171,0.186819778453716,0.0638824183287477
+"ssGSEA","Memory_B_cell_module","CD27","CD27","T cells CD8+","Other",11357,0.198656340486885,0.184901070093677,0.0559549744030395
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Memory","Target",2503,0.399756398427299,0.395215460498508,0.144152408682788
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Naive","Other",625,0.313074437407439,0.311449836423787,0.0901694523073444
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling T-cells","Other",1501,0.333427664043804,0.34278884330008,0.123605431711206
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling_Myeloid","Other",429,0.238964788051885,0.206330499608815,0.11082284142698
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","DCs","Other",940,0.255355321579141,0.223795369078812,0.0864398607688978
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Macrophage","Other",5510,0.240765483486325,0.215311441751891,0.0835896800139243
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Monocyte","Other",2263,0.241154857384962,0.221310294998039,0.074195685381217
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NK cells","Other",1835,0.263572360457743,0.235307619239049,0.0740869670227781
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NKT cells","Other",1100,0.25041858902827,0.233261767553947,0.0576665440219766
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Plasmablasts","Other",3044,0.564267618701687,0.572634755801383,0.117003120223644
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD4+","Other",18956,0.302518023084202,0.2419768645628,0.093927728914919
+"ssGSEA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD8+","Other",11357,0.302110975619093,0.241583876103515,0.0921841403290674
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","B cells Memory","Target",2503,0.280941737090417,0.285162863985603,0.179627577572913
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","B cells Naive","Other",625,0.148664008335305,0.103483108117065,0.0949197875217695
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","Cycling T-cells","Other",1501,0.21821437436128,0.229632945776189,0.139934916777869
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","Cycling_Myeloid","Other",429,0.118593391663676,0.0787941860866783,0.117012882297583
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","DCs","Other",940,0.125025811637031,0.0892314972259287,0.0891925835779232
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","Macrophage","Other",5510,0.116868421285146,0.0865557081575604,0.0855563911118252
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","Monocyte","Other",2263,0.113252276764712,0.0902833192787214,0.074871593988732
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","NK cells","Other",1835,0.132217432105264,0.102084531541373,0.0765521594776205
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","NKT cells","Other",1100,0.11926384019486,0.10076108511231,0.0593961153233403
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","Plasmablasts","Other",3044,0.459955849157378,0.45537572371041,0.136772578375963
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","T cells CD4+","Other",18956,0.176030094675375,0.107725071780525,0.102953396865003
+"ssGSEA","Memory_B_cell_module","BANK1","BANK1","T cells CD8+","Other",11357,0.173022777327872,0.107355200289433,0.0960073762227296
+"ssGSEA","Memory_B_cell_module","CD80","CD80","B cells Memory","Target",2503,0.312615936975381,0.290242241859911,0.185480771001381
+"ssGSEA","Memory_B_cell_module","CD80","CD80","B cells Naive","Other",625,0.1797736833612,0.1754653277088,0.101796050174673
+"ssGSEA","Memory_B_cell_module","CD80","CD80","Cycling T-cells","Other",1501,0.206562990122423,0.218165667326266,0.140345003614862
+"ssGSEA","Memory_B_cell_module","CD80","CD80","Cycling_Myeloid","Other",429,0.10652064024327,0.0620112671783818,0.121322060269789
+"ssGSEA","Memory_B_cell_module","CD80","CD80","DCs","Other",940,0.114203138438189,0.0789733425901759,0.0894588427736967
+"ssGSEA","Memory_B_cell_module","CD80","CD80","Macrophage","Other",5510,0.0974795224209289,0.0704200643586749,0.082149541598576
+"ssGSEA","Memory_B_cell_module","CD80","CD80","Monocyte","Other",2263,0.09930033545616,0.0779388582635282,0.0746411962659737
+"ssGSEA","Memory_B_cell_module","CD80","CD80","NK cells","Other",1835,0.123316887904238,0.0921557937023743,0.077420092996071
+"ssGSEA","Memory_B_cell_module","CD80","CD80","NKT cells","Other",1100,0.109264066062165,0.0905665021390887,0.0597952040833932
+"ssGSEA","Memory_B_cell_module","CD80","CD80","Plasmablasts","Other",3044,0.452435611448932,0.446843565956697,0.138151179460123
+"ssGSEA","Memory_B_cell_module","CD80","CD80","T cells CD4+","Other",18956,0.165227016510183,0.0973571115458546,0.102307060560239
+"ssGSEA","Memory_B_cell_module","CD80","CD80","T cells CD8+","Other",11357,0.162918884820713,0.0970450324752457,0.0960327148457645
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","B cells Memory","Target",2503,0.386324105422099,0.371814577582778,0.157036731534193
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","B cells Naive","Other",625,0.280110168147793,0.287651394258401,0.0832763698961907
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","Cycling T-cells","Other",1501,0.292714908559463,0.312955271679679,0.109266036987393
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","Cycling_Myeloid","Other",429,0.20571790927924,0.180740015818892,0.101527874647277
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","DCs","Other",940,0.214406381918246,0.196303514654995,0.0632442419225768
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","Macrophage","Other",5510,0.202589158972895,0.189674724025581,0.0593822591057143
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","Monocyte","Other",2263,0.206973038040615,0.196517346610782,0.0551559930298428
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","NK cells","Other",1835,0.232442506855682,0.211531817452295,0.0630960699350871
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","NKT cells","Other",1100,0.218598586146899,0.210254604959619,0.0411636522515011
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","Plasmablasts","Other",3044,0.405852729508318,0.387892948649556,0.150112865594455
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","T cells CD4+","Other",18956,0.271689756753081,0.218201062776047,0.0881757975663699
+"ssGSEA","Memory_B_cell_module","IGHG1","IGHG1","T cells CD8+","Other",11357,0.269764828019488,0.217565346150733,0.082685435376493
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","B cells Memory","Target",2503,0.380120342238238,0.356304258089154,0.153767138159932
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","B cells Naive","Other",625,0.277425467702664,0.287095719521834,0.0816987369305343
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","Cycling T-cells","Other",1501,0.302372235314214,0.318419913094565,0.116705843165675
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","Cycling_Myeloid","Other",429,0.203170594490139,0.180728457334795,0.0983634631886858
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","DCs","Other",940,0.222456320355926,0.197609623357913,0.0741384049609619
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","Macrophage","Other",5510,0.207349797296265,0.191298691041157,0.0639911731778679
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","Monocyte","Other",2263,0.207950399328468,0.196979685974647,0.0558625958934204
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","NK cells","Other",1835,0.225971902452258,0.210341293590343,0.0574543716032728
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","NKT cells","Other",1100,0.222819544621768,0.21031817662215,0.0493855165793197
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","Plasmablasts","Other",3044,0.478760039030989,0.51539534257559,0.10424417406154
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","T cells CD4+","Other",18956,0.277015708160581,0.218617168203525,0.0925776018754876
+"ssGSEA","Memory_B_cell_module","IGHA1","IGHA1","T cells CD8+","Other",11357,0.27464703103534,0.218062360966887,0.0865594507411767
+"JASMINE","Memory_B_cell_module","Original",NA,"B cells Memory","Target",2503,0.249026407834888,0.236072856751456,0.159394806135193
+"JASMINE","Memory_B_cell_module","Original",NA,"B cells Naive","Other",625,0.16349788447703,0.201491698321194,0.15316165963745
+"JASMINE","Memory_B_cell_module","Original",NA,"Cycling T-cells","Other",1501,0.1969837680493,0.177229377359977,0.178665566017303
+"JASMINE","Memory_B_cell_module","Original",NA,"Cycling_Myeloid","Other",429,0.0705190174053302,0,0.122859299621502
+"JASMINE","Memory_B_cell_module","Original",NA,"DCs","Other",940,0.074685511317961,0,0.11696169522392
+"JASMINE","Memory_B_cell_module","Original",NA,"Macrophage","Other",5510,0.0595693442952506,0,0.111840994854749
+"JASMINE","Memory_B_cell_module","Original",NA,"Monocyte","Other",2263,0.0490309529311692,0,0.0982204690429657
+"JASMINE","Memory_B_cell_module","Original",NA,"NK cells","Other",1835,0.0469077425277135,0,0.10525802787729
+"JASMINE","Memory_B_cell_module","Original",NA,"NKT cells","Other",1100,0.0259546783642508,0,0.0801042926931238
+"JASMINE","Memory_B_cell_module","Original",NA,"Plasmablasts","Other",3044,0.460313826896087,0.483582355482499,0.0820448283764312
+"JASMINE","Memory_B_cell_module","Original",NA,"T cells CD4+","Other",18956,0.112025454505059,0,0.154800871951463
+"JASMINE","Memory_B_cell_module","Original",NA,"T cells CD8+","Other",11357,0.119257297171755,0,0.162496267140579
+"JASMINE","Memory_B_cell_module","CD27","CD27","B cells Memory","Target",2503,0.2485239186522,0.234963793036158,0.169626644680578
+"JASMINE","Memory_B_cell_module","CD27","CD27","B cells Naive","Other",625,0.16475780001788,0.2049833445146,0.157375959051358
+"JASMINE","Memory_B_cell_module","CD27","CD27","Cycling T-cells","Other",1501,0.0651390547838914,0,0.12876750689274
+"JASMINE","Memory_B_cell_module","CD27","CD27","Cycling_Myeloid","Other",429,0.0669815704034415,0,0.122127871035678
+"JASMINE","Memory_B_cell_module","CD27","CD27","DCs","Other",940,0.0715464157515434,0,0.115863947567951
+"JASMINE","Memory_B_cell_module","CD27","CD27","Macrophage","Other",5510,0.0593780919572292,0,0.112935120409326
+"JASMINE","Memory_B_cell_module","CD27","CD27","Monocyte","Other",2263,0.0486163128409143,0,0.0987756234284851
+"JASMINE","Memory_B_cell_module","CD27","CD27","NK cells","Other",1835,0.036038756614852,0,0.0966736759962315
+"JASMINE","Memory_B_cell_module","CD27","CD27","NKT cells","Other",1100,0.0194173259455086,0,0.070070861633352
+"JASMINE","Memory_B_cell_module","CD27","CD27","Plasmablasts","Other",3044,0.471097380980602,0.511635049846383,0.0996121293216988
+"JASMINE","Memory_B_cell_module","CD27","CD27","T cells CD4+","Other",18956,0.027401604608362,0,0.0796693030895768
+"JASMINE","Memory_B_cell_module","CD27","CD27","T cells CD8+","Other",11357,0.0212312556279946,0,0.0721544007276124
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Memory","Target",2503,0.242887148414479,0.229597124189615,0.168945962033254
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Naive","Other",625,0.165728251296466,0.204450591100193,0.156602500739057
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling T-cells","Other",1501,0.200265935975952,0.17847740477432,0.181800767639492
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling_Myeloid","Other",429,0.0706339567014996,0,0.123134615453693
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","DCs","Other",940,0.0753672908579008,0,0.118118874674447
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Macrophage","Other",5510,0.0602572145776005,0,0.113136518357439
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Monocyte","Other",2263,0.0496820098572985,0,0.0995669488044262
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NK cells","Other",1835,0.0477161584706467,0,0.106823739250285
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NKT cells","Other",1100,0.0260965241212723,0,0.0812086354988705
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Plasmablasts","Other",3044,0.479107378022658,0.504460320134595,0.083615078384748
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD4+","Other",18956,0.113755013466043,0,0.157823704894441
+"JASMINE","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD8+","Other",11357,0.121044532970116,0,0.164469774493468
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","B cells Memory","Target",2503,0.183466108876657,0.201351966260706,0.167803975927373
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","B cells Naive","Other",625,0.0537004537233042,0,0.105034426751774
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","Cycling T-cells","Other",1501,0.197899902157979,0.176937491970995,0.180427693715782
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","Cycling_Myeloid","Other",429,0.0652065416333645,0,0.119842871873571
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","DCs","Other",940,0.0642096370706843,0,0.115996311285048
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","Macrophage","Other",5510,0.058893237348908,0,0.112480084848887
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","Monocyte","Other",2263,0.0449178463260913,0,0.0964553752046034
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","NK cells","Other",1835,0.0449186284340996,0,0.104216241776385
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","NKT cells","Other",1100,0.0260671713763931,0,0.0803883841312198
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","Plasmablasts","Other",3044,0.471070735896513,0.496392451396857,0.0834234352915326
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","T cells CD4+","Other",18956,0.112607588009334,0,0.155611738139345
+"JASMINE","Memory_B_cell_module","BANK1","BANK1","T cells CD8+","Other",11357,0.119675973613242,0,0.16306919868693
+"JASMINE","Memory_B_cell_module","CD80","CD80","B cells Memory","Target",2503,0.257293260643237,0.23971704118336,0.168633547213388
+"JASMINE","Memory_B_cell_module","CD80","CD80","B cells Naive","Other",625,0.16543607526954,0.202345852263431,0.155368746497409
+"JASMINE","Memory_B_cell_module","CD80","CD80","Cycling T-cells","Other",1501,0.198984163750068,0.17627926715787,0.182554834562774
+"JASMINE","Memory_B_cell_module","CD80","CD80","Cycling_Myeloid","Other",429,0.0598884492152723,0,0.121023924827667
+"JASMINE","Memory_B_cell_module","CD80","CD80","DCs","Other",940,0.0548727365818286,0,0.103265053090347
+"JASMINE","Memory_B_cell_module","CD80","CD80","Macrophage","Other",5510,0.0391848928330618,0,0.0997475210326147
+"JASMINE","Memory_B_cell_module","CD80","CD80","Monocyte","Other",2263,0.0337119718616676,0,0.0853026315127411
+"JASMINE","Memory_B_cell_module","CD80","CD80","NK cells","Other",1835,0.0468965325847756,0,0.105544510105348
+"JASMINE","Memory_B_cell_module","CD80","CD80","NKT cells","Other",1100,0.0260823444553242,0,0.0804704431268629
+"JASMINE","Memory_B_cell_module","CD80","CD80","Plasmablasts","Other",3044,0.47078255928312,0.495168743892253,0.0835726905243573
+"JASMINE","Memory_B_cell_module","CD80","CD80","T cells CD4+","Other",18956,0.112198013781524,0,0.156095677903543
+"JASMINE","Memory_B_cell_module","CD80","CD80","T cells CD8+","Other",11357,0.119850644712494,0,0.163381814259333
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","B cells Memory","Target",2503,0.24599150607779,0.234970571009026,0.173006404268845
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","B cells Naive","Other",625,0.160042712894292,0.204750627716017,0.161172969895039
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","Cycling T-cells","Other",1501,0.185141283710564,0.169365143065521,0.181681335379699
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","Cycling_Myeloid","Other",429,0.0611811322424755,0,0.119691731560665
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","DCs","Other",940,0.0582700390946715,0,0.107454944786268
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","Macrophage","Other",5510,0.0442200547293774,0,0.09687005593555
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","Monocyte","Other",2263,0.0377694171607082,0,0.0869611994862174
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","NK cells","Other",1835,0.0386242691371133,0,0.0984422694838019
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","NKT cells","Other",1100,0.0146941166752321,0,0.0616701984516739
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","Plasmablasts","Other",3044,0.276862010739185,0.326943832509606,0.192638817724341
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","T cells CD4+","Other",18956,0.105758623621527,0,0.156866436682702
+"JASMINE","Memory_B_cell_module","IGHG1","IGHG1","T cells CD8+","Other",11357,0.112924587388874,0,0.16399273584336
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","B cells Memory","Target",2503,0.247513804620756,0.239596139310666,0.177104094846183
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","B cells Naive","Other",625,0.157802779916464,0.207972359107323,0.161493895187126
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","Cycling T-cells","Other",1501,0.197711376585591,0.177942937549626,0.184932041311446
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","Cycling_Myeloid","Other",429,0.0532466370630123,0,0.108158720614613
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","DCs","Other",940,0.0679308401137416,0,0.117161045839578
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","Macrophage","Other",5510,0.0516379697162737,0,0.106466622251594
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","Monocyte","Other",2263,0.0405949380337794,0,0.0927439994651841
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","NK cells","Other",1835,0.028106877945918,0,0.0824232134136463
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","NKT cells","Other",1100,0.0212536480336666,0,0.0769220881628249
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","Plasmablasts","Other",3044,0.463715258536316,0.509595789603738,0.120882374471831
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","T cells CD4+","Other",18956,0.113355641576371,0,0.160651362382719
+"JASMINE","Memory_B_cell_module","IGHA1","IGHA1","T cells CD8+","Other",11357,0.120526566179784,0,0.167844469562568
+"GSVA","Memory_B_cell_module","Original",NA,"B cells Memory","Target",2503,0.157915337757824,0.112945497347875,0.180400256051526
+"GSVA","Memory_B_cell_module","Original",NA,"B cells Naive","Other",625,0.0560817532978973,0.040542784008663,0.0991922776359556
+"GSVA","Memory_B_cell_module","Original",NA,"Cycling T-cells","Other",1501,0.0229899157574068,-0.00621707747171338,0.12279089939922
+"GSVA","Memory_B_cell_module","Original",NA,"Cycling_Myeloid","Other",429,-0.0530008831985664,-0.0825198164372132,0.133714987443234
+"GSVA","Memory_B_cell_module","Original",NA,"DCs","Other",940,-0.0240541269869253,-0.0504797663746349,0.0898989056144933
+"GSVA","Memory_B_cell_module","Original",NA,"Macrophage","Other",5510,-0.0469463865190013,-0.0640592407175636,0.077559034702975
+"GSVA","Memory_B_cell_module","Original",NA,"Monocyte","Other",2263,-0.0394194293810176,-0.0528577388402169,0.0717066113925397
+"GSVA","Memory_B_cell_module","Original",NA,"NK cells","Other",1835,-0.0147237059899456,-0.0312473925740509,0.0582959305587445
+"GSVA","Memory_B_cell_module","Original",NA,"NKT cells","Other",1100,-0.0226103817779063,-0.0334167709637046,0.0447510856663476
+"GSVA","Memory_B_cell_module","Original",NA,"Plasmablasts","Other",3044,0.220974346983104,0.217243189609287,0.131952632191117
+"GSVA","Memory_B_cell_module","Original",NA,"T cells CD4+","Other",18956,0.0169303513262026,-0.022319566124322,0.0786858881970704
+"GSVA","Memory_B_cell_module","Original",NA,"T cells CD8+","Other",11357,0.0119119083197295,-0.0231956612432207,0.0723197909729713
+"GSVA","Memory_B_cell_module","CD27","CD27","B cells Memory","Target",2503,0.168103042682086,0.136442504462422,0.202276606846455
+"GSVA","Memory_B_cell_module","CD27","CD27","B cells Naive","Other",625,0.0713925646403618,0.0398543820336029,0.116413277307306
+"GSVA","Memory_B_cell_module","CD27","CD27","Cycling T-cells","Other",1501,-0.0331204290987362,-0.0655375245087814,0.116066860127373
+"GSVA","Memory_B_cell_module","CD27","CD27","Cycling_Myeloid","Other",429,-0.0513482962557933,-0.0835593008218263,0.136638468920328
+"GSVA","Memory_B_cell_module","CD27","CD27","DCs","Other",940,-0.016354019181801,-0.051395436152017,0.104510240851976
+"GSVA","Memory_B_cell_module","CD27","CD27","Macrophage","Other",5510,-0.0407996106484947,-0.063472529306245,0.0895511567547738
+"GSVA","Memory_B_cell_module","CD27","CD27","Monocyte","Other",2263,-0.0334955563655229,-0.0528972508447707,0.0836932444701038
+"GSVA","Memory_B_cell_module","CD27","CD27","NK cells","Other",1835,-0.0187706978822879,-0.0331233573901797,0.0585904166028281
+"GSVA","Memory_B_cell_module","CD27","CD27","NKT cells","Other",1100,-0.0232023964595574,-0.0338742647365566,0.050038943606659
+"GSVA","Memory_B_cell_module","CD27","CD27","Plasmablasts","Other",3044,0.183095472675589,0.150189727354439,0.11670421330256
+"GSVA","Memory_B_cell_module","CD27","CD27","T cells CD4+","Other",18956,-0.0180533897443442,-0.0328313378665887,0.0618875944897139
+"GSVA","Memory_B_cell_module","CD27","CD27","T cells CD8+","Other",11357,-0.0247565435368464,-0.0355846648033039,0.054466362309019
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Memory","Target",2503,0.166903703936051,0.136245202009667,0.193069621156796
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","B cells Naive","Other",625,0.072191215564756,0.0531851116568553,0.115979307690705
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling T-cells","Other",1501,0.0411481772803897,0.0188685985357553,0.138541276500358
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Cycling_Myeloid","Other",429,-0.0447217095991869,-0.0831004129990404,0.146984212939706
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","DCs","Other",940,-0.013155998645885,-0.0499144799966626,0.105803374392091
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Macrophage","Other",5510,-0.0384891467009082,-0.0627424804972675,0.0936976563036064
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Monocyte","Other",2263,-0.0322792164051516,-0.0523966459471861,0.0848892948053037
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NK cells","Other",1835,-0.00932249573221832,-0.0312460890242376,0.0699822016388821
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","NKT cells","Other",1100,-0.0196589147596544,-0.0334362354511701,0.0534265276120291
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","Plasmablasts","Other",3044,0.266149706573092,0.269200964727,0.153880956033978
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD4+","Other",18956,0.0270704576764226,-0.0222769179425138,0.0936536691825162
+"GSVA","Memory_B_cell_module","TNFRSF13B","TNFRSF13B","T cells CD8+","Other",11357,0.0230612476476041,-0.022986108214092,0.0885107230195254
+"GSVA","Memory_B_cell_module","BANK1","BANK1","B cells Memory","Target",2503,0.119065225679609,0.0777885573224211,0.189615657831751
+"GSVA","Memory_B_cell_module","BANK1","BANK1","B cells Naive","Other",625,0.00778307199895851,-0.0288682157607108,0.0858175565108233
+"GSVA","Memory_B_cell_module","BANK1","BANK1","Cycling T-cells","Other",1501,0.0487581843943437,0.0197849867591255,0.161383493574042
+"GSVA","Memory_B_cell_module","BANK1","BANK1","Cycling_Myeloid","Other",429,-0.0500723620898169,-0.0852697008885736,0.14235717661028
+"GSVA","Memory_B_cell_module","BANK1","BANK1","DCs","Other",940,-0.0272571208562613,-0.0569438071002461,0.0965575851277229
+"GSVA","Memory_B_cell_module","BANK1","BANK1","Macrophage","Other",5510,-0.0405367057938216,-0.0637436902924366,0.0910087800872973
+"GSVA","Memory_B_cell_module","BANK1","BANK1","Monocyte","Other",2263,-0.0378637830532364,-0.0543573484627257,0.0797887201848789
+"GSVA","Memory_B_cell_module","BANK1","BANK1","NK cells","Other",1835,-0.0113525046288006,-0.0317049768470234,0.0681344315735889
+"GSVA","Memory_B_cell_module","BANK1","BANK1","NKT cells","Other",1100,-0.0196017576041901,-0.0334153769137708,0.053381574339817
+"GSVA","Memory_B_cell_module","BANK1","BANK1","Plasmablasts","Other",3044,0.285910473539126,0.275920729264776,0.184195914034312
+"GSVA","Memory_B_cell_module","BANK1","BANK1","T cells CD4+","Other",18956,0.0290943744101187,-0.0221517667181177,0.098240207344279
+"GSVA","Memory_B_cell_module","BANK1","BANK1","T cells CD8+","Other",11357,0.0230301598812272,-0.022986108214092,0.0885048183620581
+"GSVA","Memory_B_cell_module","CD80","CD80","B cells Memory","Target",2503,0.213086241285938,0.142916828422579,0.249286558698981
+"GSVA","Memory_B_cell_module","CD80","CD80","B cells Naive","Other",625,0.0755877167263977,0.0557641003906889,0.123142360992075
+"GSVA","Memory_B_cell_module","CD80","CD80","Cycling T-cells","Other",1501,0.0443849336403856,0.0159150407358666,0.16185602296406
+"GSVA","Memory_B_cell_module","CD80","CD80","Cycling_Myeloid","Other",429,-0.0503854984471533,-0.0896499937424387,0.154734182331291
+"GSVA","Memory_B_cell_module","CD80","CD80","DCs","Other",940,-0.029737308455848,-0.0577155729840223,0.0955857084866708
+"GSVA","Memory_B_cell_module","CD80","CD80","Macrophage","Other",5510,-0.0568883051078133,-0.0728380125985565,0.0775233791189717
+"GSVA","Memory_B_cell_module","CD80","CD80","Monocyte","Other",2263,-0.0449904154142088,-0.0580701681198114,0.0761771242818742
+"GSVA","Memory_B_cell_module","CD80","CD80","NK cells","Other",1835,-0.00934045034574076,-0.0312878060990363,0.0704536621642924
+"GSVA","Memory_B_cell_module","CD80","CD80","NKT cells","Other",1100,-0.0195503300831026,-0.0334153769137708,0.0534388978477907
+"GSVA","Memory_B_cell_module","CD80","CD80","Plasmablasts","Other",3044,0.292819664154261,0.278103523872065,0.193098322960288
+"GSVA","Memory_B_cell_module","CD80","CD80","T cells CD4+","Other",18956,0.0263742732279143,-0.0223186350173125,0.0927650674476663
+"GSVA","Memory_B_cell_module","CD80","CD80","T cells CD8+","Other",11357,0.0224377616039925,-0.022986108214092,0.087150285856088
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","B cells Memory","Target",2503,0.159739666300701,0.128744176854573,0.203758694694225
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","B cells Naive","Other",625,0.0571654261187567,0.0223435573309125,0.106729204514013
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","Cycling T-cells","Other",1501,0.0191247723638456,-0.0165199616202911,0.116984402428707
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","Cycling_Myeloid","Other",429,-0.0585237755073612,-0.0891493888448541,0.130952270937141
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","DCs","Other",940,-0.0315994660753769,-0.0567977973384506,0.087518730093958
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","Macrophage","Other",5510,-0.0530052477527099,-0.0676650953235159,0.0751243214355013
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","Monocyte","Other",2263,-0.0441153061896144,-0.0552751241082975,0.0697510132443304
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","NK cells","Other",1835,-0.018053721622477,-0.032497601268199,0.0574075060069962
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","NKT cells","Other",1100,-0.0291237157322025,-0.0340828501105502,0.0351352312219091
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","Plasmablasts","Other",3044,0.134720956808294,0.121446388839702,0.154675545501982
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","T cells CD4+","Other",18956,0.0167390906986032,-0.0233966381362853,0.08297410235254
+"GSVA","Memory_B_cell_module","IGHG1","IGHG1","T cells CD8+","Other",11357,0.0122412691046024,-0.0242376204580534,0.0753733460849059
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","B cells Memory","Target",2503,0.159963849233651,0.132196049947351,0.201390319604617
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","B cells Naive","Other",625,0.057214927166884,0.00788003159103656,0.105294306995234
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","Cycling T-cells","Other",1501,0.030776083748112,-0.000467118549995121,0.129394566447051
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","Cycling_Myeloid","Other",429,-0.0569522123464594,-0.0888156522464644,0.138351404345455
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","DCs","Other",940,-0.0241084954398741,-0.0556297192440866,0.0959777277596254
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","Macrophage","Other",5510,-0.0494110993256236,-0.0665178757665512,0.0782135977097282
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","Monocyte","Other",2263,-0.0422127479698752,-0.054607650911518,0.0725829219382585
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","NK cells","Other",1835,-0.0203137471099385,-0.0340828501105502,0.0596994129467566
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","NKT cells","Other",1100,-0.0239583930441829,-0.0338742647365566,0.0475004467453613
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","Plasmablasts","Other",3044,0.195515845020082,0.174247548003861,0.124164968337026
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","T cells CD4+","Other",18956,0.0233564618777739,-0.0228192399148971,0.0905134945750867
+"GSVA","Memory_B_cell_module","IGHA1","IGHA1","T cells CD8+","Other",11357,0.0180581286343084,-0.023570147261274,0.0820595665945709

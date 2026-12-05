@@ -1,0 +1,56 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Module: Memory_B_cell_module
+Reference annotation: celltype_minor
+Target population: B cells Memory
+Target cells: 2503
+Other annotated cells: 47560
+Total evaluated cells: 50063
+Excluded cells: 0
+Original module size: 6.
+LOGO module size: 5.
+Nine scoring methods.
+Nine original module evaluations.
+54 LOGO evaluations.
+63 total biological specificity evaluations.
+No expression data or module scores recalculated.
+Cell identifiers explicitly matched across datasets and score files.
+Original module scores independently verified for all nine methods.
+Original score verification tolerance: 1e-10
+One-versus-rest biological discrimination evaluation.
+Positive class: B cells Memory.
+Negative class: all other annotated cells.
+Primary biological specificity metric: AUROC.
+AUROC calculated using the Mann-Whitney U statistic.
+Tied scores assigned average ranks.
+AUROC direction fixed so higher scores indicate the target class.
+AUROC below 0.5 is retained and not automatically reversed.
+Rank-biserial correlation = 2 * AUROC - 1.
+Delta AUROC = LOGO AUROC - original AUROC.
+Positive Delta AUROC indicates improved discrimination.
+Negative Delta AUROC indicates reduced discrimination.
+Changes within the numerical tolerance are classified as unchanged.
+Overall gene specificity is summarized using mean Delta AUROC across nine methods.
+Specificity importance rank is based on ascending mean Delta AUROC.
+Method specificity stability is summarized using mean absolute Delta AUROC.
+Smaller mean absolute Delta AUROC indicates greater stability of discrimination.
+Original AUROC and specificity stability are separate metrics.
+Ranking disruption = 1 - Spearman.
+AUROC loss = original AUROC - LOGO AUROC.
+Ranking robustness results were imported from Script 34d_10.
+Population median scores are standardized within each method and variant for visualization only.
+Original AUROC values are not affected by visualization scaling.
+Raw score magnitudes are not averaged across different methods.
+Standard deviations are descriptive and not confidence intervals.
+Reference cell annotations are used as a proxy for biological cell identity.
+The analysis evaluates discrimination of annotated memory B cells, not independent functional validation.
+The primary comparison includes all other annotated immune cell populations.
+One-versus-rest AUROC does not independently establish discrimination between memory and naive B cells.
+The composition of the heterogeneous negative population can influence pooled AUROC values.
+Cell-level pooled AUROC is descriptive. Patient-level independence and external validation are not established by this analysis.
+No statistical significance or causal inference is claimed.
+An improvement after gene removal is not sufficient evidence for permanently removing a gene.
+Gene removal changes signature composition, size and potentially method-specific normalization.
+Biological specificity, ranking stability and independent biological evidence should be considered jointly before module refinement.
+Original scoring files remain unchanged.
+Previous Cytotoxic and Plasma results remain unchanged.

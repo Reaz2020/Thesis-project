@@ -1,0 +1,36 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Method: AddModuleScore.
+Seurat version: 5.5.1
+Selected module: Memory_B_cell_module
+Original genes: CD27, TNFRSF13B, BANK1, CD80, IGHG1, IGHA1
+Original module size: 6.
+LOGO module size: 5.
+Six individual gene removal experiments.
+50,063 cells and 29,733 expression genes.
+Normalized RNA expression from assay RNA, layer data.
+All 62 original modules retained in their original order.
+Six LOGO variants appended.
+Total scoring signatures: 68.
+Random seed: 123.
+Default AddModuleScore expression bins and controls.
+Original scores verified against previously saved AddModuleScore reference scores.
+Original score reproducibility tolerance: 1e-10
+All 62 original module verification checks: PASS.
+AddModuleScore subtracts the average expression of sampled background control genes from the average expression of module genes.
+Modified modules may have different sampled background control gene sets.
+Consequently, LOGO score changes reflect both gene removal and changes in background controls.
+This limitation should be considered when interpreting AddModuleScore gene influence.
+Primary robustness metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Pearson measures linear score similarity.
+Signed change = modified score minus original score.
+Absolute change and RMSE measure score deviation.
+Raw score magnitudes should not be directly compared across scoring methods.
+Summary heatmap colours use independent min-max scaling within each impact metric.
+Raw numerical metrics remain unchanged.
+Ranking robustness alone does not establish biological discrimination or functional importance.
+Biological specificity will be evaluated in script 34d_11.
+Original score files remain unchanged.
+Previous Cytotoxic and Plasma results remain unchanged.
+Other Memory B cell scoring results remain unchanged.

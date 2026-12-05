@@ -1,0 +1,2 @@
+"Module","Annotation","Target_population","Total_cells","Target_cells","Other_cells","Excluded_cells","Methods","Original_evaluations","LOGO_evaluations","Total_evaluations","Original_methods_verified","Mean_original_AUROC","Mean_LOGO_AUROC","LOGO_improved","LOGO_reduced","LOGO_unchanged","Ranking_specificity_integration","Score_recalculation","Figures","PNG_files","PDF_files","Total_runtime_seconds"
+"Memory_B_cell_module","celltype_minor","B cells Memory",50063,2503,47560,0,9,9,54,63,9,0.769437139874726,0.753149784878275,24,30,0,"PASS",FALSE,9,9,9,11.6711139678955

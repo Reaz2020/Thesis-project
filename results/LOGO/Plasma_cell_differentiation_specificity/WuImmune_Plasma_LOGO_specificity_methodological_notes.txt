@@ -1,0 +1,28 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Module: Plasma_cell_differentiation_module.
+Reference annotation: celltype_major.
+Target population: Plasmablasts.
+Comparator: all other cells with valid annotations.
+Nine scoring methods.
+Four LOGO variants per method.
+Nine original module evaluations.
+36 modified module evaluations.
+45 total specificity evaluations.
+No module scores recalculated.
+Original module scores verified against previously saved reference scores.
+AUROC calculated using the Mann-Whitney rank statistic with average ranks for ties.
+Higher scores are expected in the target population. AUROC direction is not automatically reversed.
+Delta AUROC = modified AUROC minus original AUROC.
+Positive delta indicates improved discrimination.
+Negative delta indicates reduced discrimination.
+Mean absolute delta AUROC measures stability of biological discrimination.
+High specificity stability does not necessarily indicate high original AUROC.
+Rank-biserial correlation = 2 * AUROC - 1.
+Standard deviations are descriptive and are not confidence intervals.
+Raw scores from different methods are not directly comparable.
+Population median standardization is used only for visualization.
+Plasmablast annotations are a proxy for plasma cell differentiation.
+This analysis does not independently validate functional differentiation states.
+Results are descriptive within this dataset. No patient-level independent validation or statistical significance testing performed.
+Gene removal should not be recommended solely on the basis of AUROC.
