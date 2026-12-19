@@ -1,0 +1,16 @@
+"module","group","annotation","target","expected_target"
+"B_cell_identity_module","Identity","celltype_major","B-cells",3128
+"Naive_B_cell_module","Identity","celltype_minor","B cells Naive",625
+"Memory_B_cell_module","Identity","celltype_minor","B cells Memory",2503
+"CD4_identity_module","Identity","celltype_minor","T cells CD4+",18956
+"CD8_identity_module","Identity","celltype_minor","T cells CD8+",11357
+"Treg_module","Identity","celltype_subset","T_cells_c2_CD4+_T-regs_FOXP3",4202
+"cDC1_identity_module","Identity","celltype_subset","Myeloid_c3_cDC1_CLEC9A",155
+"cDC2_identity_module","Identity","celltype_subset","Myeloid_c11_cDC2_CD1C",333
+"pDC_identity_module","Identity","celltype_subset","Myeloid_c4_DCs_pDC_IRF7",329
+"LAMP3_DC_module","Identity","celltype_subset","Myeloid_c0_DC_LAMP3",123
+"Activated_migratory_DC_module","State/shared","celltype_subset","Myeloid_c0_DC_LAMP3",123
+"Terminal_exhaustion_module","State/shared","celltype_subset","T_cells_c8_CD8+_LAG3",1944
+"Plasma_cell_differentiation_module","State/shared","celltype_major","Plasmablasts",3044
+"Proliferating_module","State/shared","celltype_subset","T_cells_c11_MKI67",1501
+"IFN_stimulated_lymphocyte_module","State/shared","celltype_subset","T_cells_c6_IFIT1",1010

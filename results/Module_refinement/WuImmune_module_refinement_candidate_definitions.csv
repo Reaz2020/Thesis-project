@@ -1,0 +1,7 @@
+"Module","Original_module","Candidate_module","Removed_gene","Original_genes","Candidate_genes","Original_size","Candidate_size","Biological_justification","Independent_validation","Approved_for_replacement"
+"Memory_B_cell","Memory_B_cell_module","Memory_B_cell_module__LOGO__CD27","CD27","BANK1; CD27; CD80; IGHA1; IGHG1; TNFRSF13B","BANK1; CD80; IGHA1; IGHG1; TNFRSF13B",6,5,"Pending","Pending","NO"
+"Memory_B_cell","Memory_B_cell_module","Memory_B_cell_module__LOGO__IGHG1","IGHG1","BANK1; CD27; CD80; IGHA1; IGHG1; TNFRSF13B","BANK1; CD27; CD80; IGHA1; TNFRSF13B",6,5,"Pending","Pending","NO"
+"Memory_B_cell","Memory_B_cell_module","Memory_B_cell_module__LOGO__CD80","CD80","BANK1; CD27; CD80; IGHA1; IGHG1; TNFRSF13B","BANK1; CD27; IGHA1; IGHG1; TNFRSF13B",6,5,"Pending","Pending","NO"
+"Plasma_cell_differentiation","Plasma_cell_differentiation_module","Plasma_cell_differentiation_module__LOGO__PRDM1","PRDM1","JCHAIN; MZB1; PRDM1; XBP1","JCHAIN; MZB1; XBP1",4,3,"Pending","Pending","NO"
+"B_cell_identity","B_cell_identity_module","B_cell_identity_module__LOGO__IGHM","IGHM","CD19; CD22; CD79A; IGHM; MS4A1; PAX5; TNFRSF13C","CD19; CD22; CD79A; MS4A1; PAX5; TNFRSF13C",7,6,"Pending","Pending","NO"
+"Cytotoxic","Cytotoxic_module","Cytotoxic_module__LOGO__FGFBP2","FGFBP2","CTSW; FGFBP2; GNLY; GZMB; GZMH; KLRD1; NKG7; PRF1","CTSW; GNLY; GZMB; GZMH; KLRD1; NKG7; PRF1",8,7,"Pending","Pending","NO"

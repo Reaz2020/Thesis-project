@@ -1,0 +1,38 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Method: JASMINE.
+Selected module: B_cell_identity_module
+Genes: CD79A, MS4A1, CD19, CD22, PAX5, IGHM, TNFRSF13C
+Original module size: 7.
+LOGO module size: 6.
+Seven individual gene removal experiments.
+50,063 cells and 29,733 expression genes.
+Normalized RNA expression: RNA assay, data layer.
+All expression genes retained.
+Original RankCalculation and ORCalculation used.
+Enrichment component: odds ratio.
+Batch size: 500.
+Number of batches: 101.
+Random seed: 123.
+JASMINE source: external/JASMINE/JASMINE_V1_11October2021.r
+Source MD5: 13fa3ee79e14fa69eb554c7256856c04
+Global min-max normalization per signature.
+Rank and odds ratio normalized separately.
+No independent batch normalization.
+Constant raw components assigned zero.
+Final score = (normalized rank + normalized odds ratio) / 2.
+Original score verification: PASS.
+Maximum original difference: 0
+Saved score vectors verified against raw checkpoint.
+Initial script stopped after scoring due to an indexing syntax error.
+Recovery script reused validated scores without expression rescoring.
+Primary robustness metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Pearson measures linear score similarity.
+Signed change = modified score minus original score.
+Absolute change and RMSE measure numerical deviations.
+LOGO effects include changes in signature-specific normalization.
+Raw score magnitudes should not be directly compared across methods.
+Heatmap impact colours independently scaled within metrics.
+Biological specificity is evaluated separately in Script 34e_11.
+Original scores and previous module results remain unchanged.

@@ -1,0 +1,5 @@
+"Population","Cells","Annotation_column","Evaluation_group"
+"B-cells",3128,"celltype_major","Target"
+"Myeloid",9142,"celltype_major","Other"
+"Plasmablasts",3044,"celltype_major","Other"
+"T-cells",34749,"celltype_major","Other"

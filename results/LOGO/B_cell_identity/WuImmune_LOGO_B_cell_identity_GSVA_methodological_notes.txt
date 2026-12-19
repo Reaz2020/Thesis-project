@@ -1,0 +1,47 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Method: GSVA.
+GSVA version: 2.6.12
+Selected module: B_cell_identity_module
+Original genes: CD79A, MS4A1, CD19, CD22, PAX5, IGHM, TNFRSF13C
+Original module size: 7.
+LOGO module size: 6.
+Seven individual gene removal experiments.
+50,063 cells and 29,733 expression genes.
+Normalized RNA expression from assay RNA, layer data.
+All 62 original modules retained in original order.
+Seven LOGO variants appended.
+Total scoring signatures: 69.
+GSVA::gsvaParam used.
+Kernel: Gaussian.
+Sparse processing: TRUE.
+Minimum gene-set size: 1.
+Maximum gene-set size: Inf.
+Parallel backend: BiocParallel::SerialParam().
+Random seed: 123.
+Full expression dataset supplied to GSVA.
+No highly variable gene filtering before GSVA.
+Method-specific internal GSVA filtering retained.
+No independent cell batching.
+GSVA's internal computational chunking is managed by the package.
+Full original and modified signatures evaluated in the same GSVA scoring procedure.
+Raw GSVA checkpoint saved before original-score verification.
+All 62 original module scores compared against previously saved GSVA reference scores.
+Original score verification tolerance: 1e-10
+All 62 original module verification checks: PASS.
+Gene removal changes signature composition and signature size.
+Observed score changes reflect the complete GSVA scoring procedure after individual gene removal.
+Primary robustness metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Pearson measures linear score similarity.
+Signed change = modified score minus original score.
+Absolute change and RMSE measure score deviation.
+Raw score magnitudes should not be directly compared across scoring methods.
+Summary heatmap colours use independent min-max scaling within each impact metric.
+Raw numerical metrics remain unchanged.
+Ranking robustness alone does not establish biological discrimination or functional importance.
+Biological specificity will be evaluated in script 34e_11.
+Original score files remain unchanged.
+Previous Cytotoxic results remain unchanged.
+Previous Plasma-cell differentiation results remain unchanged.
+Previous Memory B cell results remain unchanged.

@@ -1,0 +1,63 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Method: VISION.
+Script version: Corrected.
+VISION version: 3.0.2
+Seurat version: 5.5.1
+Matrix version: 1.7.5
+Selected module: B_cell_identity_module
+Original genes: CD79A, MS4A1, CD19, CD22, PAX5, IGHM, TNFRSF13C
+Original module size: 7.
+LOGO module size: 6.
+Seven individual gene removal experiments.
+50,063 cells and 29,733 expression genes.
+Normalized RNA expression from assay RNA, layer data.
+Actual VISION package implementation used.
+VISION::Vision used to construct the scoring object.
+VISION::createGeneSignature used for each signature.
+VISION::addSignatures used to add the signatures.
+VISION::calcSignatureScores used for scoring.
+VISION::getSignatureScores used for score extraction.
+VISION API compatibility validation: PASS.
+sig_gene_importance supplied to calcSignatureScores rather than Vision.
+Signature filtering parameters explicitly supplied to addSignatures.
+All original 62 modules retained in original order.
+Seven LOGO variants appended.
+Total scoring signatures: 69.
+All 69 signatures retained and verified.
+All expected signature genes and weights verified.
+Eight relevant score vectors saved.
+All gene signature input weights set to 1.
+Minimum signature genes: 3
+Signature gene threshold: 0
+Signature normalization override: NULL.
+Effective signature normalization: znorm_columns
+Signature gene importance: TRUE
+Cell pooling: FALSE.
+Independent cell batching: FALSE.
+No highly variable gene filtering before scoring.
+No new clustering analysis performed.
+No new UMAP calculated.
+No complete VISION analysis pipeline executed.
+Signature scoring performed on the complete cell population.
+VISION scores are not restricted to the interval 0 to 1.
+Random seed: 123
+Full 69-signature scoring checkpoint saved.
+All 62 original module scores compared against previously saved VISION reference scores.
+Original score verification tolerance: 1e-10
+All 62 original module verification checks: PASS.
+Maximum original target-module score difference: 0
+Gene removal changes signature composition and signature size.
+Observed score differences reflect the complete VISION scoring procedure after individual gene removal.
+Primary robustness metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Pearson measures linear score similarity.
+Signed change = modified score minus original score.
+Absolute change and RMSE measure numerical deviations.
+Raw score magnitudes should not be directly compared across scoring methods.
+Summary heatmap colours use independent min-max scaling within each impact metric.
+Ranking robustness alone does not establish biological discrimination or causal gene importance.
+Biological specificity will be evaluated in Script 34e_11.
+Original score files remain unchanged.
+Previous module results remain unchanged.
+Other B cell identity scoring results remain unchanged.

@@ -1,0 +1,2 @@
+"Method","Module","Reference_modules","Reference_cells","Minimum_original_raw_score","Maximum_original_raw_score","Global_normalization_factor","Original_normalized_range","Historical_rounded_factor","Internal_normalization","LOGO_signatures_in_reference","Validation"
+"ssGSEA","B_cell_identity_module",62,50063,-2440.71747195817,14865.4999046976,17306.2173766558,1,17306.22,FALSE,FALSE,"PASS"

@@ -1,0 +1,5 @@
+"Module","Genes_evaluated","LOGO_experiments","Positive_mean_improvement","Shortlisted_candidates","Unanimous_candidates","Largest_mean_delta_gene","Largest_mean_delta_AUROC"
+"Cytotoxic",8,72,1,1,0,"FGFBP2",0.000544483635419578
+"Plasma_cell_differentiation",4,36,1,1,1,"PRDM1",0.00307430673957581
+"Memory_B_cell",6,54,3,3,2,"CD27",0.0569533268796256
+"B_cell_identity",7,63,1,1,0,"IGHM",0.000592391308131933

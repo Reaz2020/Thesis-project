@@ -1,0 +1,39 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Module: B_cell_identity_module.
+Original genes: CD79A, MS4A1, CD19, CD22, PAX5, IGHM, TNFRSF13C
+Seven original module genes.
+Six genes per modified LOGO signature.
+Nine scoring methods.
+Methods: MeanExpr, AddModuleScore, UCell, AUCell, singscore, VISION, ssGSEA, JASMINE, GSVA
+Seven leave-one-gene-out variants per method.
+63 gene removal experiments.
+50,063 cells per experiment.
+No module scores recalculated.
+All nine original score verification checks passed.
+Original score verification tolerance: 1e-10
+Primary robustness metric: Spearman correlation.
+Ranking disruption = 1 - Spearman.
+Linear disruption = 1 - Pearson.
+Gene influence is ranked from highest to lowest ranking disruption.
+Rank 1 represents the most influential removed gene within a scoring method.
+Tied gene influence ranks use average ranking.
+Overall gene influence is summarized using mean ranking disruption across nine methods.
+Method robustness is ranked from lowest to highest mean ranking disruption.
+This is mathematically equivalent to ranking methods by descending mean Spearman correlation.
+The method ranking is preliminary and specific to the B cell identity module.
+Raw RMSE, signed score changes and absolute score changes are not averaged across methods because score scales differ.
+Standard deviations are descriptive and are not confidence intervals.
+Gene influence agreement compares seven gene-removal effects between methods.
+Gene influence agreement is calculated using Spearman correlation.
+36 unique pairwise method comparisons.
+Gene influence correlations are calculated across removed genes, not across individual cells.
+High ranking robustness does not necessarily indicate biological correctness.
+Ranking sensitivity should not be interpreted as causal biological gene importance.
+Biological cell-type specificity must be evaluated before module refinement.
+Biological specificity will be evaluated in Script 34e_11.
+Nine standard visualizations generated.
+All figures saved in PNG and PDF formats.
+PNG resolution: 300 DPI.
+Original scoring results remain unchanged.
+Previous module results remain unchanged.

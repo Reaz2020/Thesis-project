@@ -1,0 +1,59 @@
+Branch B: Biological robustness.
+Dataset: WuImmune.
+Module: B_cell_identity_module.
+Original genes: CD79A, MS4A1, CD19, CD22, PAX5, IGHM, TNFRSF13C
+Seven original module genes.
+Six genes per modified LOGO signature.
+Nine scoring methods.
+Nine original module evaluations.
+63 leave-one-gene-out evaluations.
+72 total AUROC evaluations.
+50,063 cells evaluated.
+Annotation column: celltype_major
+Target population: B-cells
+Target cells: 3128
+Other cells: 46935
+Excluded cells: 0.
+Major cell annotations were selected because the B cell identity module represents broad B cell identity rather than a specific subtype.
+Plasmablasts remain in the comparison population under the original major annotation definition.
+Existing annotations were used without modification.
+No new cell clustering or annotation performed.
+No module scores recalculated.
+Cell identifiers explicitly matched across score tables.
+Previous original-score verification checked.
+Independent original-score verification performed.
+Original-score verification: PASS for all nine methods.
+Original-score verification tolerance: 1e-10
+Primary biological specificity metric: AUROC.
+AUROC calculated using the Mann-Whitney rank statistic.
+Tied scores receive average ranks.
+Higher scores are expected in the target population.
+AUROC direction remains fixed for all evaluations.
+No automatic reversal of AUROC direction.
+AUROC implementation validated using synthetic examples.
+Perfect discrimination: AUROC = 1.
+Identical scores: AUROC = 0.5.
+Reversed discrimination: AUROC = 0.
+Rank-biserial correlation = 2 * AUROC - 1.
+Delta AUROC = modified AUROC minus original AUROC.
+Negative Delta AUROC indicates reduced specificity.
+Positive Delta AUROC indicates improved specificity.
+Absolute Delta AUROC measures specificity change magnitude.
+Gene specificity importance is ranked using ascending mean Delta AUROC.
+Method specificity stability is ranked using ascending mean absolute Delta AUROC.
+Specificity stability and original AUROC are distinct evaluation properties.
+Ranking disruption and specificity results were integrated using Method and Removed_gene.
+Ranking disruption = 1 - Spearman correlation between original and modified cell scores.
+High ranking disruption does not necessarily indicate reduced biological specificity.
+Population-level raw means, medians and standard deviations were retained.
+Population visualization uses standardized scores within each method and signature.
+Raw scores are not directly comparable across scoring methods with different scales.
+Standard deviations across methods and genes are descriptive, not confidence intervals.
+AUROC evaluations describe discrimination within the WuImmune dataset.
+These results are not independent external validation or causal gene importance estimates.
+Module refinement decisions require both ranking robustness and biological specificity.
+Nine standard visualizations generated.
+Figures saved in PNG and PDF formats.
+PNG resolution: 300 DPI.
+Original scoring results remain unchanged.
+Previous module results remain unchanged.

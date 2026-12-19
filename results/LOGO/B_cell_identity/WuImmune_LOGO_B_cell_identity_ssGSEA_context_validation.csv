@@ -1,0 +1,2 @@
+"Method","Module","Validation_cells","Original_signatures","Expanded_signatures","Global_normalization_factor","Maximum_absolute_difference","Tolerance","Validation"
+"ssGSEA","B_cell_identity_module",500,62,69,17306.2173766558,0,1e-10,"PASS"

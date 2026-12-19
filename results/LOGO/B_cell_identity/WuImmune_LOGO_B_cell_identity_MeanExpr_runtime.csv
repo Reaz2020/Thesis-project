@@ -1,0 +1,2 @@
+"Method","Module","Matrix_version","Seurat_version","Cells","Expression_genes","Original_modules_available","Original_module_size","LOGO_module_size","LOGO_variants","Total_scoring_signatures","New_LOGO_scores","Seed","Original_score_verification","Maximum_original_score_difference","Scoring_runtime_seconds","Total_runtime_seconds"
+"MeanExpr","B_cell_identity_module","1.7.5","5.5.1",50063,29733,62,7,6,7,8,350441,123,"PASS",0,0.707190990447998,7.86745405197144

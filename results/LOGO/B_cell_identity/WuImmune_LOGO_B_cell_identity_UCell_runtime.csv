@@ -1,0 +1,2 @@
+"Method","Module","UCell_version","Seurat_version","Cells","Expression_genes","Original_modules_available","Original_module_size","LOGO_module_size","LOGO_variants","Total_scoring_signatures","Relevant_signatures_saved","New_LOGO_scores","Chunk_size","CPU_cores","Seed","Original_score_verification","Maximum_original_score_difference","Scoring_runtime_seconds","Total_runtime_seconds"
+"UCell","B_cell_identity_module","2.16.0","5.5.1",50063,29733,62,7,6,7,8,8,350441,500,1,123,"PASS",0,132.532228946686,143.005858898163

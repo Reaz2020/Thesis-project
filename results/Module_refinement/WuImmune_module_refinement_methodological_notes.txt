@@ -1,0 +1,37 @@
+WuImmune module refinement candidate analysis
+
+Purpose:
+Identify potential single-gene refinements from existing LOGO results.
+
+Input:
+Four selected modules.
+Nine scoring methods.
+25 module-specific gene removals.
+225 LOGO experiments.
+
+Screening criteria:
+Positive mean Delta AUROC greater than 1e-10
+Improvement in at least 5 of nine methods for shortlisting.
+Unanimous improvement requires all nine methods.
+
+Interpretation:
+The magnitude of improvement and ranking disruption are retained for interpretation.
+No minimum biologically meaningful effect size has been established.
+Small positive changes may have limited biological relevance.
+The scoring methods use the same dataset and are not independent biological replicates.
+Standard deviations across methods are descriptive, not confidence intervals.
+AUROC evaluates discrimination against the selected WuImmune annotation labels.
+Ranking disruption does not independently establish biological correctness.
+
+Limitations:
+Candidate selection and evaluation use the same WuImmune dataset.
+Observed AUROC improvements may therefore be optimistic.
+Each candidate represents one individual gene removal.
+Effects of multiple simultaneous gene removals have not been evaluated.
+Candidate gene lists are reconstructed from the verified LOGO removals and stored as separate exploratory definitions.
+Biological justification and independent validation remain necessary.
+For downstream machine learning, data-driven refinement must be restricted to training data.
+
+Original modules remain unchanged.
+No module scores were recalculated.
+No candidate is approved for permanent replacement.
