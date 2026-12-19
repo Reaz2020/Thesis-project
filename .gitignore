@@ -37,3 +37,6 @@
 
 # Keep thesis datasets private
 /data/
+# PBMCpedia dataset files
+/PBMCpedia/data/*.h5ad
+/PBMCpedia/data/*.h5

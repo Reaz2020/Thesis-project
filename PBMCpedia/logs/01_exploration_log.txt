@@ -1,0 +1,399 @@
+
+============================================
+COMPLETE PBMCPEDIA DATASET EXPLORATION
+============================================
+
+===== FILE SIZE =====
+Size: 21.768 GiB
+
+===== HDF5 STRUCTURE =====
+                  group                         name       otype  dclass
+0                     /                            X H5I_DATASET   FLOAT
+1                     /                       layers   H5I_GROUP        
+2               /layers                       counts H5I_DATASET   FLOAT
+3                     /                          obs   H5I_GROUP        
+4                  /obs                      AIFI_L0   H5I_GROUP        
+5          /obs/AIFI_L0                   categories H5I_DATASET  STRING
+6          /obs/AIFI_L0                        codes H5I_DATASET INTEGER
+7                  /obs                 AIFI_L1_name   H5I_GROUP        
+8     /obs/AIFI_L1_name                   categories H5I_DATASET  STRING
+9     /obs/AIFI_L1_name                        codes H5I_DATASET INTEGER
+10                 /obs                 AIFI_L2_name   H5I_GROUP        
+11    /obs/AIFI_L2_name                   categories H5I_DATASET  STRING
+12    /obs/AIFI_L2_name                        codes H5I_DATASET INTEGER
+13                 /obs                   BioProject   H5I_GROUP        
+14      /obs/BioProject                   categories H5I_DATASET  STRING
+15      /obs/BioProject                        codes H5I_DATASET INTEGER
+16                 /obs                    BioSample   H5I_GROUP        
+17       /obs/BioSample                   categories H5I_DATASET  STRING
+18       /obs/BioSample                        codes H5I_DATASET INTEGER
+19                 /obs                        Notes   H5I_GROUP        
+20           /obs/Notes                   categories H5I_DATASET  STRING
+21           /obs/Notes                        codes H5I_DATASET INTEGER
+22                 /obs                          Run   H5I_GROUP        
+23             /obs/Run                   categories H5I_DATASET  STRING
+24             /obs/Run                        codes H5I_DATASET INTEGER
+25                 /obs                    SRA Study   H5I_GROUP        
+26       /obs/SRA Study                   categories H5I_DATASET  STRING
+27       /obs/SRA Study                        codes H5I_DATASET INTEGER
+28                 /obs                          age   H5I_GROUP        
+29             /obs/age                   categories H5I_DATASET  STRING
+30             /obs/age                        codes H5I_DATASET INTEGER
+31                 /obs                    age_group   H5I_GROUP        
+32       /obs/age_group                   categories H5I_DATASET  STRING
+33       /obs/age_group                        codes H5I_DATASET INTEGER
+34                 /obs                      barcode   H5I_GROUP        
+35         /obs/barcode                   categories H5I_DATASET  STRING
+36         /obs/barcode                        codes H5I_DATASET INTEGER
+37                 /obs                barcode_clean   H5I_GROUP        
+38   /obs/barcode_clean                   categories H5I_DATASET  STRING
+39   /obs/barcode_clean                        codes H5I_DATASET INTEGER
+40                 /obs               barcode_sample H5I_DATASET  STRING
+41                 /obs                        batch   H5I_GROUP        
+42           /obs/batch                   categories H5I_DATASET  STRING
+43           /obs/batch                        codes H5I_DATASET INTEGER
+44                 /obs                comorbidities   H5I_GROUP        
+45   /obs/comorbidities                   categories H5I_DATASET  STRING
+46   /obs/comorbidities                        codes H5I_DATASET INTEGER
+47                 /obs                      disease   H5I_GROUP        
+48         /obs/disease                   categories H5I_DATASET  STRING
+49         /obs/disease                        codes H5I_DATASET INTEGER
+50                 /obs                     donor_id   H5I_GROUP        
+51        /obs/donor_id                   categories H5I_DATASET  STRING
+52        /obs/donor_id                        codes H5I_DATASET INTEGER
+53                 /obs                donor_project   H5I_GROUP        
+54   /obs/donor_project                   categories H5I_DATASET  STRING
+55   /obs/donor_project                        codes H5I_DATASET INTEGER
+56                 /obs               leiden_res_0.5   H5I_GROUP        
+57  /obs/leiden_res_0.5                   categories H5I_DATASET  STRING
+58  /obs/leiden_res_0.5                        codes H5I_DATASET INTEGER
+59                 /obs               leiden_res_1.0   H5I_GROUP        
+60  /obs/leiden_res_1.0                   categories H5I_DATASET  STRING
+61  /obs/leiden_res_1.0                        codes H5I_DATASET INTEGER
+62                 /obs               leiden_res_2.0   H5I_GROUP        
+63  /obs/leiden_res_2.0                   categories H5I_DATASET  STRING
+64  /obs/leiden_res_2.0                        codes H5I_DATASET INTEGER
+65                 /obs                 library_type   H5I_GROUP        
+66    /obs/library_type                   categories H5I_DATASET  STRING
+67    /obs/library_type                        codes H5I_DATASET INTEGER
+68                 /obs number_of_pooled_individuals H5I_DATASET   FLOAT
+69                 /obs                      pool_id H5I_DATASET   FLOAT
+70                 /obs                      project   H5I_GROUP        
+71         /obs/project                   categories H5I_DATASET  STRING
+72         /obs/project                        codes H5I_DATASET INTEGER
+73                 /obs                    sample_id   H5I_GROUP        
+74       /obs/sample_id                   categories H5I_DATASET  STRING
+75       /obs/sample_id                        codes H5I_DATASET INTEGER
+76                 /obs                          sex   H5I_GROUP        
+77             /obs/sex                   categories H5I_DATASET  STRING
+78             /obs/sex                        codes H5I_DATASET INTEGER
+79                 /obs                    sex_group   H5I_GROUP        
+80       /obs/sex_group                   categories H5I_DATASET  STRING
+81       /obs/sex_group                        codes H5I_DATASET INTEGER
+82                    /                         obsm   H5I_GROUP        
+83                /obsm                        X_pca H5I_DATASET   FLOAT
+84                /obsm                X_pca_harmony H5I_DATASET   FLOAT
+85                /obsm                       X_umap H5I_DATASET   FLOAT
+86                    /                         obsp   H5I_GROUP        
+87                    /                          raw   H5I_GROUP        
+88                 /raw                            X   H5I_GROUP        
+89               /raw/X                         data H5I_DATASET   FLOAT
+90               /raw/X                      indices H5I_DATASET INTEGER
+91               /raw/X                       indptr H5I_DATASET INTEGER
+92                 /raw                          var   H5I_GROUP        
+93             /raw/var                 gene_symbols H5I_DATASET  STRING
+94                 /raw                         varm   H5I_GROUP        
+95                    /                          uns   H5I_GROUP        
+96                 /uns                    neighbors   H5I_GROUP        
+97       /uns/neighbors           connectivities_key H5I_DATASET  STRING
+98       /uns/neighbors                distances_key H5I_DATASET  STRING
+99       /uns/neighbors                       params   H5I_GROUP        
+100                /uns                         umap   H5I_GROUP        
+101           /uns/umap                       params   H5I_GROUP        
+102                   /                          var   H5I_GROUP        
+103                /var                  dispersions H5I_DATASET   FLOAT
+104                /var             dispersions_norm H5I_DATASET   FLOAT
+105                /var                 gene_symbols H5I_DATASET  STRING
+106                /var              highly_variable H5I_DATASET    ENUM
+107                /var                         mean H5I_DATASET   FLOAT
+108                /var                        means H5I_DATASET   FLOAT
+109                /var                          std H5I_DATASET   FLOAT
+110                   /                         varm   H5I_GROUP        
+111                   /                         varp   H5I_GROUP        
+               dim
+0   2000 x 4293193
+1                 
+2   2000 x 4293193
+3                 
+4                 
+5                2
+6          4293193
+7                 
+8                9
+9          4293193
+10                
+11              29
+12         4293193
+13                
+14              40
+15         4293193
+16                
+17             519
+18         4293193
+19                
+20              62
+21         4293193
+22                
+23             519
+24         4293193
+25                
+26              40
+27         4293193
+28                
+29             119
+30         4293193
+31                
+32               4
+33         4293193
+34                
+35          936747
+36         4293193
+37                
+38          936747
+39         4293193
+40         4293193
+41                
+42             519
+43         4293193
+44                
+45              12
+46         4293193
+47                
+48              17
+49         4293193
+50                
+51             553
+52         4293193
+53                
+54            2328
+55         4293193
+56                
+57              18
+58         4293193
+59                
+60              28
+61         4293193
+62                
+63              52
+64         4293193
+65                
+66               6
+67         4293193
+68         4293193
+69         4293193
+70                
+71              25
+72         4293193
+73                
+74             519
+75         4293193
+76                
+77               7
+78         4293193
+79                
+80               3
+81         4293193
+82                
+83    15 x 4293193
+84    15 x 4293193
+85     2 x 4293193
+86                
+87                
+88                
+89      5566919912
+90      5566919912
+91         4293194
+92                
+93           33861
+94                
+95                
+96                
+97           ( 0 )
+98           ( 0 )
+99                
+100               
+101               
+102               
+103           2000
+104           2000
+105           2000
+106           2000
+107           2000
+108           2000
+109           2000
+110               
+111               
+
+===== PROCESSED EXPRESSION MATRIX =====
+  group name       otype dclass            dim
+0     /    X H5I_DATASET  FLOAT 2000 x 4293193
+$`encoding-type`
+[1] "array"
+
+$`encoding-version`
+[1] "0.2.0"
+
+[1] group  name   otype  dclass dim   
+<0 rows> (or 0-length row.names)
+
+===== RAW EXPRESSION MATRIX =====
+Raw group available: TRUE 
+      group         name       otype  dclass        dim
+88     /raw            X   H5I_GROUP                   
+89   /raw/X         data H5I_DATASET   FLOAT 5566919912
+90   /raw/X      indices H5I_DATASET INTEGER 5566919912
+91   /raw/X       indptr H5I_DATASET INTEGER    4293194
+92     /raw          var   H5I_GROUP                   
+93 /raw/var gene_symbols H5I_DATASET  STRING      33861
+94     /raw         varm   H5I_GROUP                   
+
+Raw expression matrix attributes:
+$`encoding-type`
+[1] "csr_matrix"
+
+$`encoding-version`
+[1] "0.1.0"
+
+$shape
+[1] 4293193   33861
+
+
+===== PROCESSED GENE IDENTIFIERS =====
+$`_index`
+[1] "gene_symbols"
+
+$`column-order`
+[1] "highly_variable"  "means"            "dispersions"      "dispersions_norm"
+[5] "mean"             "std"             
+
+$`encoding-type`
+[1] "dataframe"
+
+$`encoding-version`
+[1] "0.2.0"
+
+Number of genes: 2000 
+Unique identifiers: 2000 
+
+First 20 gene identifiers:
+ [1] "ENSG00000002745" "ENSG00000004660" "ENSG00000004799" "ENSG00000004939"
+ [5] "ENSG00000005102" "ENSG00000005249" "ENSG00000005381" "ENSG00000005961"
+ [9] "ENSG00000006118" "ENSG00000007516" "ENSG00000008118" "ENSG00000008516"
+[13] "ENSG00000011304" "ENSG00000012223" "ENSG00000013016" "ENSG00000013288"
+[17] "ENSG00000019505" "ENSG00000019582" "ENSG00000025772" "ENSG00000030304"
+
+===== RAW GENE IDENTIFIERS =====
+$`_index`
+[1] "gene_symbols"
+
+$`column-order`
+numeric(0)
+
+$`encoding-type`
+[1] "dataframe"
+
+$`encoding-version`
+[1] "0.2.0"
+
+Number of genes: 33861 
+Unique identifiers: 33861 
+
+First 20 gene identifiers:
+ [1] "ENSG00000000003" "ENSG00000000005" "ENSG00000000419" "ENSG00000000457"
+ [5] "ENSG00000000460" "ENSG00000000938" "ENSG00000000971" "ENSG00000001036"
+ [9] "ENSG00000001084" "ENSG00000001167" "ENSG00000001460" "ENSG00000001461"
+[13] "ENSG00000001497" "ENSG00000001561" "ENSG00000001617" "ENSG00000001626"
+[17] "ENSG00000001629" "ENSG00000001630" "ENSG00000001631" "ENSG00000002016"
+
+===== CELL METADATA =====
+   group                         name       otype dclass     dim
+4   /obs                      AIFI_L0   H5I_GROUP               
+7   /obs                 AIFI_L1_name   H5I_GROUP               
+10  /obs                 AIFI_L2_name   H5I_GROUP               
+13  /obs                   BioProject   H5I_GROUP               
+16  /obs                    BioSample   H5I_GROUP               
+19  /obs                        Notes   H5I_GROUP               
+22  /obs                          Run   H5I_GROUP               
+25  /obs                    SRA Study   H5I_GROUP               
+28  /obs                          age   H5I_GROUP               
+31  /obs                    age_group   H5I_GROUP               
+34  /obs                      barcode   H5I_GROUP               
+37  /obs                barcode_clean   H5I_GROUP               
+40  /obs               barcode_sample H5I_DATASET STRING 4293193
+41  /obs                        batch   H5I_GROUP               
+44  /obs                comorbidities   H5I_GROUP               
+47  /obs                      disease   H5I_GROUP               
+50  /obs                     donor_id   H5I_GROUP               
+53  /obs                donor_project   H5I_GROUP               
+56  /obs               leiden_res_0.5   H5I_GROUP               
+59  /obs               leiden_res_1.0   H5I_GROUP               
+62  /obs               leiden_res_2.0   H5I_GROUP               
+65  /obs                 library_type   H5I_GROUP               
+68  /obs number_of_pooled_individuals H5I_DATASET  FLOAT 4293193
+69  /obs                      pool_id H5I_DATASET  FLOAT 4293193
+70  /obs                      project   H5I_GROUP               
+73  /obs                    sample_id   H5I_GROUP               
+76  /obs                          sex   H5I_GROUP               
+79  /obs                    sex_group   H5I_GROUP               
+
+Cell metadata attributes:
+$`_index`
+[1] "barcode_sample"
+
+$`column-order`
+ [1] "sample_id"                    "barcode_clean"               
+ [3] "donor_id"                     "sex"                         
+ [5] "age"                          "disease"                     
+ [7] "batch"                        "project"                     
+ [9] "library_type"                 "Run"                         
+[11] "BioProject"                   "BioSample"                   
+[13] "SRA Study"                    "comorbidities"               
+[15] "Notes"                        "number_of_pooled_individuals"
+[17] "pool_id"                      "barcode"                     
+[19] "barcode_sample"               "donor_project"               
+[21] "leiden_res_0.5"               "leiden_res_1.0"              
+[23] "leiden_res_2.0"               "AIFI_L0"                     
+[25] "AIFI_L1_name"                 "AIFI_L2_name"                
+[27] "age_group"                    "sex_group"                   
+
+$`encoding-type`
+[1] "dataframe"
+
+$`encoding-version`
+[1] "0.2.0"
+
+
+===== EXPRESSION LAYERS =====
+    group   name       otype dclass            dim
+2 /layers counts H5I_DATASET  FLOAT 2000 x 4293193
+
+===== DIMENSIONALITY REDUCTIONS =====
+   group          name       otype dclass          dim
+83 /obsm         X_pca H5I_DATASET  FLOAT 15 x 4293193
+84 /obsm X_pca_harmony H5I_DATASET  FLOAT 15 x 4293193
+85 /obsm        X_umap H5I_DATASET  FLOAT  2 x 4293193
+
+===== GENE FEATURE COMPARISON =====
+Processed genes: 2000 
+Raw genes: 33861 
+Shared gene identifiers: 2000 
+Additional raw gene identifiers: 31861 
+             Dataset File_size_GiB Processed_genes Raw_genes
+1 PBMCpedia_complete        21.768            2000     33861
+  Raw_group_available
+1                TRUE
+
+============================================
+DATASET EXPLORATION COMPLETED
+============================================
+Results saved in: PBMCpedia/results 

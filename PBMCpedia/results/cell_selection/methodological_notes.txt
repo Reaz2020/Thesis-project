@@ -1,0 +1,12 @@
+Balanced stratified random sampling
+Random seed: 42
+Eight comparable immune populations
+1250 cells per population
+Total selected cells: 10000
+Sampling without replacement
+High mitochondrial flagged cells excluded
+Original cell identifiers preserved
+Cell indices use R 1-based indexing
+No expression features removed
+No donor-level analysis performed
+No expression matrix loaded

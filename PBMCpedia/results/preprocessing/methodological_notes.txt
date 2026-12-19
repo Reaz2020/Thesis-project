@@ -1,0 +1,11 @@
+Selected cells: 10000
+Original gene features retained: 33861
+Gene identifiers: Ensembl
+Normalization: LogNormalize
+Scale factor: 10000
+No highly variable gene selection
+No scaling
+No PCA
+No clustering
+No UMAP
+Mapped and detected module libraries saved separately

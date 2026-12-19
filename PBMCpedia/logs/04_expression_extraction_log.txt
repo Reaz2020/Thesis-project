@@ -1,0 +1,28 @@
+Extracted cells: 1000
+Extracted cells: 2000
+Extracted cells: 3000
+Extracted cells: 4000
+Extracted cells: 5000
+Extracted cells: 6000
+Extracted cells: 7000
+Extracted cells: 8000
+Extracted cells: 9000
+Extracted cells: 10000
+
+===== REDUCED DATASET SUMMARY =====
+Cells: 10000
+Gene features: 33861
+Detected gene features: 28042
+Original module genes: 327
+Detected module genes: 325
+Detected module gene coverage: 99.39 %
+
+===== UNAVAILABLE MODULE GENES =====
+{'Gene': 'CCL19', 'Ensembl_ID': 'ENSG00000172724', 'Expressing_cells': 0, 'Status': 'Zero_expression'}
+{'Gene': 'RUNX1', 'Ensembl_ID': None, 'Expressing_cells': None, 'Status': 'Mapping_unavailable'}
+
+Reduced dataset saved: PBMCpedia/data/PBMCpedia_10000_cells.h5
+Negative expression values: 0
+Non-integer expression values: 0
+
+EXTRACTION COMPLETED

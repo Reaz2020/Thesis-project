@@ -1,0 +1,18 @@
+"Var1","Freq"
+"CD14 monocyte",983
+"CD16 monocyte",236
+"CD56bright NK cell",85
+"CD56dim NK cell",1146
+"cDC1",238
+"cDC2",812
+"Intermediate monocyte",31
+"Memory B cell",1250
+"Memory CD4 T cell",539
+"Memory CD8 T cell",875
+"Naive B cell",1250
+"Naive CD4 T cell",573
+"Naive CD8 T cell",375
+"pDC",200
+"Proliferating NK cell",19
+"Proliferating T cell",1250
+"Treg",138

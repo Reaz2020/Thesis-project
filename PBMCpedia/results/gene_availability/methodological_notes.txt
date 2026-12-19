@@ -1,0 +1,15 @@
+Complete PBMCpedia gene availability assessment
+Date: 2026-12-19
+Dataset: PBMCpedia/data/pbmcpedia-v20250925-complete.h5ad
+Gene source: /raw/var/gene_symbols
+Original modules: 62
+Original module genes: 327
+Available module genes: 326
+Unavailable module genes: 1
+Annotation database version: 3.23.1
+Ambiguous and duplicate symbol mappings excluded.
+Unavailable genes may include mapping-related exclusions.
+All original module definitions preserved.
+No expression matrix loaded.
+No cells removed.
+No normalization or scoring performed.

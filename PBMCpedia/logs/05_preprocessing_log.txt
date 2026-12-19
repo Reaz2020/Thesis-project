@@ -1,0 +1,42 @@
+
+===== PBMCPEDIA PREPROCESSING =====
+
+===== EXPRESSION MATRIX =====
+Genes: 33861 
+Cells: 10000 
+Nonzero entries: 14748588 
+           used  (Mb) gc trigger  (Mb) limit (Mb) max used  (Mb)
+Ncells  3580789 191.3    6539915 349.3         NA  5138102 274.5
+Vcells 28358248 216.4   77663266 592.6      16384 72633738 554.2
+
+===== MODULE COVERAGE =====
+Mapped unique module genes: 326 
+Detected unique module genes: 325 
+Empty detected modules: 0 
+
+Modules affected by zero expression:
+                         Module Mapped_genes Detected_genes
+LAMP3_DC_module LAMP3_DC_module            9              8
+                Zero_expression_genes
+LAMP3_DC_module                     1
+
+===== NORMALIZATION =====
+Normalizing layer: counts
+Performing log-normalization
+0%   10   20   30   40   50   60   70   80   90   100%
+[----|----|----|----|----|----|----|----|----|----|
+**************************************************|
+
+===== NORMALIZED MATRIX =====
+Genes: 33861 
+Cells: 10000 
+Minimum stored value: 0.01056445 
+Maximum stored value: 9.088479 
+
+============================================
+PREPROCESSING COMPLETED
+============================================
+An object of class Seurat 
+33861 features across 10000 samples within 1 assay 
+Active assay: RNA (33861 features, 0 variable features)
+ 2 layers present: counts, data

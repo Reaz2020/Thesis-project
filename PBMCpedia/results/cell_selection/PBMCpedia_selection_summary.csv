@@ -1,0 +1,9 @@
+"Population","Eligible_cells","Selected_cells"
+"CD4_T_cells",1224319,1250
+"CD8_T_cells",486957,1250
+"Memory_B_cells",176928,1250
+"Naive_B_cells",128603,1250
+"Monocytes",410111,1250
+"NK_cells",561940,1250
+"Cycling_T_cells",6304,1250
+"Dendritic_cells",156733,1250

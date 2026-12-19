@@ -1,0 +1,184 @@
+
+============================================
+COMPLETE PBMCPEDIA GENE AVAILABILITY
+============================================
+
+===== ORIGINAL MODULE LIBRARY =====
+Modules: 62 
+Unique module genes: 327 
+
+===== PBMCPEDIA GENE FEATURES =====
+Total gene features: 33861 
+'select()' returned 1:many mapping between keys and columns
+
+===== MAPPING SUMMARY =====
+
+       Ambiguous Duplicate_symbol           Mapped         Unmapped 
+             429               12            22999            10421 
+Usable gene symbols: 22999 
+
+===== GENE AVAILABILITY =====
+Original module genes: 327 
+Available: 326 
+Unavailable: 1 
+Coverage: 99.69 %
+
+Unavailable module genes:
+[1] "RUNX1"
+
+===== MODULE COVERAGE =====
+                              Module Original_genes WuImmune_available
+             Activated_B_cell_module              5                  5
+       Activated_migratory_DC_module              5                  5
+    Adhesion_retention_egress_module              6                  6
+ Adhesion_stromal_interaction_module             30                 28
+             Age_associated_B_module              4                  4
+   Antigen_cross_presentation_module              6                  6
+          Autophagy_lysosomal_module             13                 13
+              B_cell_identity_module              7                  7
+                          C1Q_module              3                  3
+                 CD39_IL18R_T_module              7                  7
+                          CD3_module              7                  7
+                 CD4_identity_module              4                  4
+                 CD8_identity_module              4                  4
+                cDC1_identity_module              5                  5
+                cDC2_identity_module              7                  7
+                cDC3_identity_module              7                  7
+              Chemokines_IFNG_module              6                  6
+                 Class_switch_module              6                  6
+           Cycling_centrosome_module              7                  6
+                    Cytotoxic_module              8                  8
+            Early_dysfunction_module              7                  7
+     ECM_remodeling_migration_module              9                  9
+          Effector_activation_module              4                  4
+             Endocytic_uptake_module             12                 12
+                 GC_dark_zone_module              5                  5
+                GC_light_zone_module              4                  4
+      HOBIT_tissue_adaptation_module              9                  9
+                  IFN_high_DC_module              6                  6
+             IFN_responsive_B_module              5                  5
+    IFN_stimulated_lymphocyte_module              6                  6
+               IFN_stimulated_module             21                 21
+   IL1B_inflammasome_effector_module             17                 17
+     Immediate_early_response_module              8                  8
+            Inflammatory_cDC3_module              5                  5
+   Inflammatory_monocyte_core_module             17                 17
+             Innate_NK_like_T_module             10                 10
+    Innate_sensing_regulation_module             10                 10
+                     LAMP3_DC_module              9                  9
+            Lipid_handling_DC_module              4                  4
+                  MAIT_like_T_module              7                  7
+                Memory_B_cell_module              6                  6
+           Metabolic_rewiring_module              7                  7
+   MHCII_antigen_presentation_module              8                  8
+                 Naive_B_cell_module              7                  7
+                 Naive_memory_module             10                 10
+            NFkB_activated_DC_module              5                  5
+       NFkB_feedback_response_module              7                  7
+                 pDC_identity_module              6                  6
+             pDC_IFN_producer_module              5                  5
+  Plasma_cell_differentiation_module              4                  4
+                Proliferating_module              9                  9
+                 Regulatory_B_module              4                  4
+                      S_phase_module              6                  6
+          TCR_NFkB_activation_module             10                 10
+          Terminal_exhaustion_module              6                  6
+                 Th1_effector_module              4                  4
+                          Th2_module              4                  4
+   Tissue_resident_macrophage_module             15                 15
+               Tolerogenic_DC_module              4                  4
+                Tpex_stemlike_module             11                 11
+                   Tph_B_help_module             10                 10
+                         Treg_module              7                  7
+ PBMCpedia_available PBMCpedia_missing PBMCpedia_coverage   Status
+                   5                 0             100.00 Complete
+                   5                 0             100.00 Complete
+                   6                 0             100.00 Complete
+                  29                 1              96.67  Partial
+                   4                 0             100.00 Complete
+                   6                 0             100.00 Complete
+                  13                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                   3                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                   4                 0             100.00 Complete
+                   4                 0             100.00 Complete
+                   5                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                   6                 0             100.00 Complete
+                   6                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                   8                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                   9                 0             100.00 Complete
+                   4                 0             100.00 Complete
+                  12                 0             100.00 Complete
+                   5                 0             100.00 Complete
+                   4                 0             100.00 Complete
+                   9                 0             100.00 Complete
+                   6                 0             100.00 Complete
+                   5                 0             100.00 Complete
+                   6                 0             100.00 Complete
+                  21                 0             100.00 Complete
+                  17                 0             100.00 Complete
+                   8                 0             100.00 Complete
+                   5                 0             100.00 Complete
+                  17                 0             100.00 Complete
+                  10                 0             100.00 Complete
+                  10                 0             100.00 Complete
+                   9                 0             100.00 Complete
+                   4                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                   6                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                   8                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                  10                 0             100.00 Complete
+                   5                 0             100.00 Complete
+                   7                 0             100.00 Complete
+                   6                 0             100.00 Complete
+                   5                 0             100.00 Complete
+                   4                 0             100.00 Complete
+                   9                 0             100.00 Complete
+                   4                 0             100.00 Complete
+                   6                 0             100.00 Complete
+                  10                 0             100.00 Complete
+                   6                 0             100.00 Complete
+                   4                 0             100.00 Complete
+                   4                 0             100.00 Complete
+                  15                 0             100.00 Complete
+                   4                 0             100.00 Complete
+                  11                 0             100.00 Complete
+                  10                 0             100.00 Complete
+                   7                 0             100.00 Complete
+
+===== CROSS-DATASET GENE COMPARISON =====
+
+Available_in_both    PBMCpedia_only     WuImmune_only 
+              323                 3                 1 
+
+===== OVERALL COVERAGE SUMMARY =====
+            Dataset Dataset_genes Original_module_genes Available_module_genes
+           WuImmune         29733                   327                    324
+ PBMCpedia_complete         33861                   327                    326
+ Missing_module_genes Nonempty_modules Empty_modules Coverage_percent
+                    3               62             0            99.08
+                    1               62             0            99.69
+
+===== MODULE STATUS =====
+
+Complete  Partial 
+      61        1 
+Single-gene modules: 0 
+null device 
+          1 
+null device 
+          1 
+
+============================================
+GENE AVAILABILITY ASSESSMENT COMPLETED
+============================================
+Results: PBMCpedia/results/gene_availability 
+Figures: PBMCpedia/figures/gene_availability 

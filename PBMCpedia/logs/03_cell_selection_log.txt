@@ -1,0 +1,47 @@
+
+===== PBMCPEDIA CELL SELECTION =====
+Original cells: 4293193 
+Excluded high mitochondrial cells: 212787 
+CD4_T_cells | Eligible: 1224319 | Selected: 1250 
+CD8_T_cells | Eligible: 486957 | Selected: 1250 
+Memory_B_cells | Eligible: 176928 | Selected: 1250 
+Naive_B_cells | Eligible: 128603 | Selected: 1250 
+Monocytes | Eligible: 410111 | Selected: 1250 
+NK_cells | Eligible: 561940 | Selected: 1250 
+Cycling_T_cells | Eligible: 6304 | Selected: 1250 
+Dendritic_cells | Eligible: 156733 | Selected: 1250 
+Successfully extracted 10000 cell identifiers
+Cell identifiers retrieved successfully
+
+===== POPULATION SELECTION SUMMARY =====
+      Population Eligible_cells Selected_cells
+     CD4_T_cells        1224319           1250
+     CD8_T_cells         486957           1250
+  Memory_B_cells         176928           1250
+   Naive_B_cells         128603           1250
+       Monocytes         410111           1250
+        NK_cells         561940           1250
+ Cycling_T_cells           6304           1250
+ Dendritic_cells         156733           1250
+
+===== DETAILED CELL ANNOTATIONS =====
+
+        CD14 monocyte         CD16 monocyte    CD56bright NK cell 
+                  983                   236                    85 
+      CD56dim NK cell                  cDC1                  cDC2 
+                 1146                   238                   812 
+Intermediate monocyte         Memory B cell     Memory CD4 T cell 
+                   31                  1250                   539 
+    Memory CD8 T cell          Naive B cell      Naive CD4 T cell 
+                  875                  1250                   573 
+     Naive CD8 T cell                   pDC Proliferating NK cell 
+                  375                   200                    19 
+ Proliferating T cell                  Treg 
+                 1250                   138 
+
+Total eligible cells: 3151895 
+Total selected cells: 10000 
+
+============================================
+CELL SELECTION COMPLETED
+============================================
