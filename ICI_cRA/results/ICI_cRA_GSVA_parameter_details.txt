@@ -1,0 +1,25 @@
+A GSVA::gsvaParam object
+expression data:
+  dgCMatrix [14559, 7788]
+    rows: SAMD11, NOC2L, ..., MT-CYB (14559 total)
+    cols: SIS2665_SF_3282_BC001_S21_QC_doublets_seurat_AAAGTGCTCGAAACTAACTTTAGG-1, SIS2665_SF_3282_BC001_S21_QC_doublets_seurat_AACTGAATCACCTTTCACTTTAGG-1, ..., P37sf_GTTGTGCAGCCTGACG-1 (7788 total)
+    sparsity: 0.8227279
+using assay: none
+using annotation:
+  geneIdType: Null
+gene sets:
+  list
+    names: Activated_B_cell_module, Activated_migratory_DC_module, ..., Treg_module (61 total)
+    unique identifiers: CD69, CD83, ..., IKZF2 (320 total)
+gene set size: [1, Inf]
+nonzero values: less than 2^31 (INT_MAX)
+ondisk:  auto 
+kcdf: Gaussian
+kcdfNoneMinSampleSize: 200
+tau: 1
+maxDiff: TRUE
+absRanking: FALSE
+sparse:  TRUE 
+checkNA: auto
+missing data: didn't check
+filterRows:  TRUE 

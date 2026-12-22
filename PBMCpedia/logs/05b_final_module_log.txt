@@ -1,0 +1,29 @@
+
+===== FINAL GENE COVERAGE =====
+Cells: 10000 
+Gene features: 33861 
+Modules: 62 
+Original module genes: 327 
+Mapped genes: 327 
+Detected genes: 326 
+Detectable coverage: 99.69 %
+
+===== RUNX1 =====
+                 Gene      Ensembl_ID Expressing_cells Expressing_percent
+ENSG00000159216 RUNX1 ENSG00000159216             3716              37.16
+                  Status
+ENSG00000159216 Detected
+
+===== ZERO EXPRESSION GENES =====
+                 Gene      Ensembl_ID Expressing_cells Expressing_percent
+ENSG00000172724 CCL19 ENSG00000172724                0                  0
+                         Status
+ENSG00000172724 Zero_expression
+
+===== INCOMPLETE DETECTED MODULES =====
+                         Module Original_genes Mapped_genes Detected_genes
+LAMP3_DC_module LAMP3_DC_module              9            9              8
+                Detected_coverage
+LAMP3_DC_module             88.89
+
+FINAL MODULE LIBRARY COMPLETED

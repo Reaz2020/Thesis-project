@@ -1,0 +1,4 @@
+"Assay","Layer","Features","Cells","Matrix_class"
+"SCT","counts",14559,7788,"dgCMatrix"
+"SCT","data",14559,7788,"dgCMatrix"
+"SCT","scale.data",6960,7788,"matrix"

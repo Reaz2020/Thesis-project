@@ -1,0 +1,937 @@
+"Module","Method","Level","Population","Position","Cells","Mean_score","Relative_mean","Target","Highest"
+"B_cell_identity_module","MeanExpr","Broad","B cells",1,2500,1.09979150759233,1,TRUE,TRUE
+"B_cell_identity_module","MeanExpr","Broad","Myeloid",2,2500,0.0426397114902449,0.0205973698123043,FALSE,FALSE
+"B_cell_identity_module","MeanExpr","Broad","NK cells",3,1250,0.025514757744346,0.00473188596938014,FALSE,FALSE
+"B_cell_identity_module","MeanExpr","Broad","T cells",4,3750,0.0204072344466785,0,FALSE,FALSE
+"B_cell_identity_module","AddModuleScore","Broad","B cells",1,2500,0.701512401396491,1,TRUE,TRUE
+"B_cell_identity_module","AddModuleScore","Broad","Myeloid",2,2500,-0.367911986115474,0,FALSE,FALSE
+"B_cell_identity_module","AddModuleScore","Broad","NK cells",3,1250,-0.330819916340792,0.0346841443002598,FALSE,FALSE
+"B_cell_identity_module","AddModuleScore","Broad","T cells",4,3750,-0.363144393286791,0.0044580924882168,FALSE,FALSE
+"B_cell_identity_module","UCell","Broad","B cells",1,2500,0.370495951107716,1,TRUE,TRUE
+"B_cell_identity_module","UCell","Broad","Myeloid",2,2500,0.0132695569136746,0.018943289195406,FALSE,FALSE
+"B_cell_identity_module","UCell","Broad","NK cells",3,1250,0.00774553093964859,0.00377256597741958,FALSE,FALSE
+"B_cell_identity_module","UCell","Broad","T cells",4,3750,0.0063718487394958,0,FALSE,FALSE
+"B_cell_identity_module","VISION","Broad","B cells",1,2500,2.92057761593209,1,TRUE,TRUE
+"B_cell_identity_module","VISION","Broad","Myeloid",2,2500,-0.0721990311291084,0.0165096666155859,FALSE,FALSE
+"B_cell_identity_module","VISION","Broad","NK cells",3,1250,-0.0844799679287572,0.0124738884564574,FALSE,FALSE
+"B_cell_identity_module","VISION","Broad","T cells",4,3750,-0.122438207886303,0,FALSE,FALSE
+"B_cell_identity_module","singscore","Broad","B cells",1,2500,0.254320605288255,1,TRUE,TRUE
+"B_cell_identity_module","singscore","Broad","Myeloid",2,2500,-0.0102660322899172,0.0155747147191202,FALSE,FALSE
+"B_cell_identity_module","singscore","Broad","NK cells",3,1250,-0.010596668045135,0.0143445460279361,FALSE,FALSE
+"B_cell_identity_module","singscore","Broad","T cells",4,3750,-0.0144520903487525,0,FALSE,FALSE
+"B_cell_identity_module","GSVA","Broad","B cells",1,2500,0.393894388779637,1,TRUE,TRUE
+"B_cell_identity_module","GSVA","Broad","Myeloid",2,2500,-0.0433397445713574,0.00436569940492136,FALSE,FALSE
+"B_cell_identity_module","GSVA","Broad","NK cells",3,1250,-0.0345360621440528,0.0244127349119462,FALSE,FALSE
+"B_cell_identity_module","GSVA","Broad","T cells",4,3750,-0.0452569472979417,0,FALSE,FALSE
+"B_cell_identity_module","AUCell","Broad","B cells",1,2500,0.389440507185123,1,TRUE,TRUE
+"B_cell_identity_module","AUCell","Broad","Myeloid",2,2500,0.0185045815722738,0.0191666867584078,FALSE,FALSE
+"B_cell_identity_module","AUCell","Broad","NK cells",3,1250,0.0147525274725275,0.00924545939808754,FALSE,FALSE
+"B_cell_identity_module","AUCell","Broad","T cells",4,3750,0.0112560383206537,0,FALSE,FALSE
+"B_cell_identity_module","ssGSEA","Broad","B cells",1,2500,0.610954462735255,1,TRUE,TRUE
+"B_cell_identity_module","ssGSEA","Broad","Myeloid",2,2500,0.329991347447218,0.00285272166769564,FALSE,FALSE
+"B_cell_identity_module","ssGSEA","Broad","NK cells",3,1250,0.33520056456472,0.0213404034604964,FALSE,FALSE
+"B_cell_identity_module","ssGSEA","Broad","T cells",4,3750,0.329187544855342,0,FALSE,FALSE
+"B_cell_identity_module","JASMINE","Broad","B cells",1,2500,0.40180269926698,1,TRUE,TRUE
+"B_cell_identity_module","JASMINE","Broad","Myeloid",2,2500,0.0286688309997413,0.0340686890988207,FALSE,FALSE
+"B_cell_identity_module","JASMINE","Broad","NK cells",3,1250,0.0155082867594093,0,FALSE,FALSE
+"B_cell_identity_module","JASMINE","Broad","T cells",4,3750,0.0175697777136306,0.00533657978855916,FALSE,FALSE
+"Naive_B_cell_module","MeanExpr","Harmonized","Naive_B_cells",1,1250,1.18085862544647,1,TRUE,TRUE
+"Naive_B_cell_module","MeanExpr","Harmonized","CD4_T_cells",2,1250,0.00485894775674948,0,FALSE,FALSE
+"Naive_B_cell_module","MeanExpr","Harmonized","CD8_T_cells",3,1250,0.00775266428114329,0.00246064397745294,FALSE,FALSE
+"Naive_B_cell_module","MeanExpr","Harmonized","Cycling_T_cells",4,1250,0.020401918193444,0.0132168152182057,FALSE,FALSE
+"Naive_B_cell_module","MeanExpr","Harmonized","Dendritic_cells",5,1250,0.0486720890094143,0.0372560827046627,FALSE,FALSE
+"Naive_B_cell_module","MeanExpr","Harmonized","Memory_B_cells",6,1250,0.579624906326319,0.488746697361951,FALSE,FALSE
+"Naive_B_cell_module","MeanExpr","Harmonized","Monocytes",7,1250,0.00877793409341773,0.0033324722880598,FALSE,FALSE
+"Naive_B_cell_module","MeanExpr","Harmonized","NK_cells",8,1250,0.0150096157237816,0.00863152274579984,FALSE,FALSE
+"Naive_B_cell_module","AddModuleScore","Harmonized","Naive_B_cells",1,1250,0.878971579379344,1,TRUE,TRUE
+"Naive_B_cell_module","AddModuleScore","Harmonized","CD4_T_cells",2,1250,-0.285467364314632,0.0485150726001216,FALSE,FALSE
+"Naive_B_cell_module","AddModuleScore","Harmonized","CD8_T_cells",3,1250,-0.298993250157989,0.0374628172806122,FALSE,FALSE
+"Naive_B_cell_module","AddModuleScore","Harmonized","Cycling_T_cells",4,1250,-0.287441136837743,0.0469022660068462,FALSE,FALSE
+"Naive_B_cell_module","AddModuleScore","Harmonized","Dendritic_cells",5,1250,-0.225947089946304,0.0971502064925975,FALSE,FALSE
+"Naive_B_cell_module","AddModuleScore","Harmonized","Memory_B_cells",6,1250,0.281755804933263,0.512003775837104,FALSE,FALSE
+"Naive_B_cell_module","AddModuleScore","Harmonized","Monocytes",7,1250,-0.344840706198355,0,FALSE,FALSE
+"Naive_B_cell_module","AddModuleScore","Harmonized","NK_cells",8,1250,-0.271404048189494,0.0600064722950508,FALSE,FALSE
+"Naive_B_cell_module","UCell","Harmonized","Naive_B_cells",1,1250,0.399393659281895,1,TRUE,TRUE
+"Naive_B_cell_module","UCell","Harmonized","CD4_T_cells",2,1250,0.00163460656990068,0,FALSE,FALSE
+"Naive_B_cell_module","UCell","Harmonized","CD8_T_cells",3,1250,0.00253621084797555,0.00226670963722275,FALSE,FALSE
+"Naive_B_cell_module","UCell","Harmonized","Cycling_T_cells",4,1250,0.0059409090909091,0.0108264098369283,FALSE,FALSE
+"Naive_B_cell_module","UCell","Harmonized","Dendritic_cells",5,1250,0.0159436210847976,0.0359740763091007,FALSE,FALSE
+"Naive_B_cell_module","UCell","Harmonized","Memory_B_cells",6,1250,0.20122807486631,0.501794910601141,FALSE,FALSE
+"Naive_B_cell_module","UCell","Harmonized","Monocytes",7,1250,0.00246558441558441,0.00208914879502545,FALSE,FALSE
+"Naive_B_cell_module","UCell","Harmonized","NK_cells",8,1250,0.00456524064171122,0.00736786265913732,FALSE,FALSE
+"Naive_B_cell_module","VISION","Harmonized","Naive_B_cells",1,1250,3.13941139802817,1,TRUE,TRUE
+"Naive_B_cell_module","VISION","Harmonized","CD4_T_cells",2,1250,-0.168625519403365,0.00842758508934341,FALSE,FALSE
+"Naive_B_cell_module","VISION","Harmonized","CD8_T_cells",3,1250,-0.160390373605435,0.0108960410376327,FALSE,FALSE
+"Naive_B_cell_module","VISION","Harmonized","Cycling_T_cells",4,1250,-0.129485879122818,0.0201595544114539,FALSE,FALSE
+"Naive_B_cell_module","VISION","Harmonized","Dendritic_cells",5,1250,-0.0339505669568561,0.0487959277525344,FALSE,FALSE
+"Naive_B_cell_module","VISION","Harmonized","Memory_B_cells",6,1250,1.50452988653657,0.509950025073725,FALSE,FALSE
+"Naive_B_cell_module","VISION","Harmonized","Monocytes",7,1250,-0.196741229543259,0,FALSE,FALSE
+"Naive_B_cell_module","VISION","Harmonized","NK_cells",8,1250,-0.118655759871754,0.02340584451268,FALSE,FALSE
+"Naive_B_cell_module","singscore","Harmonized","Naive_B_cells",1,1250,0.263599571268219,1,TRUE,TRUE
+"Naive_B_cell_module","singscore","Harmonized","CD4_T_cells",2,1250,-0.0176528302205268,0.0279011232105929,FALSE,FALSE
+"Naive_B_cell_module","singscore","Harmonized","CD8_T_cells",3,1250,-0.0168488686713535,0.0306798732400911,FALSE,FALSE
+"Naive_B_cell_module","singscore","Harmonized","Cycling_T_cells",4,1250,-0.0184725772012592,0.0250678136459336,FALSE,FALSE
+"Naive_B_cell_module","singscore","Harmonized","Dendritic_cells",5,1250,-0.00643868544759431,0.0666608190575195,FALSE,FALSE
+"Naive_B_cell_module","singscore","Harmonized","Memory_B_cells",6,1250,0.135556640700825,0.557442395774996,FALSE,FALSE
+"Naive_B_cell_module","singscore","Harmonized","Monocytes",7,1250,-0.0257253196499253,0,FALSE,FALSE
+"Naive_B_cell_module","singscore","Harmonized","NK_cells",8,1250,-0.0135107073230427,0.0422176339136283,FALSE,FALSE
+"Naive_B_cell_module","GSVA","Harmonized","Naive_B_cells",1,1250,0.393919234156823,1,TRUE,TRUE
+"Naive_B_cell_module","GSVA","Harmonized","CD4_T_cells",2,1250,-0.0480735859039929,0.0512892036577156,FALSE,FALSE
+"Naive_B_cell_module","GSVA","Harmonized","CD8_T_cells",3,1250,-0.0473145811532633,0.0529183613471848,FALSE,FALSE
+"Naive_B_cell_module","GSVA","Harmonized","Cycling_T_cells",4,1250,-0.0553950474103718,0.0355741303333336,FALSE,FALSE
+"Naive_B_cell_module","GSVA","Harmonized","Dendritic_cells",5,1250,-0.0313696750001407,0.0871431358854919,FALSE,FALSE
+"Naive_B_cell_module","GSVA","Harmonized","Memory_B_cells",6,1250,0.156769807687397,0.490973131176727,FALSE,FALSE
+"Naive_B_cell_module","GSVA","Harmonized","Monocytes",7,1250,-0.0719686020150653,0,FALSE,FALSE
+"Naive_B_cell_module","GSVA","Harmonized","NK_cells",8,1250,-0.0396465678939861,0.0693772870025181,FALSE,FALSE
+"Naive_B_cell_module","AUCell","Harmonized","Naive_B_cells",1,1250,0.418025021132713,1,TRUE,TRUE
+"Naive_B_cell_module","AUCell","Harmonized","CD4_T_cells",2,1250,0.00502992392223162,0,FALSE,FALSE
+"Naive_B_cell_module","AUCell","Harmonized","CD8_T_cells",3,1250,0.00629883347421808,0.00307245669635581,FALSE,FALSE
+"Naive_B_cell_module","AUCell","Harmonized","Cycling_T_cells",4,1250,0.012319594251902,0.0176507430206978,FALSE,FALSE
+"Naive_B_cell_module","AUCell","Harmonized","Dendritic_cells",5,1250,0.0225610819949281,0.0424488285481069,FALSE,FALSE
+"Naive_B_cell_module","AUCell","Harmonized","Memory_B_cells",6,1250,0.214349687235841,0.506833530779011,FALSE,FALSE
+"Naive_B_cell_module","AUCell","Harmonized","Monocytes",7,1250,0.00527107354184278,0.000583904315668569,FALSE,FALSE
+"Naive_B_cell_module","AUCell","Harmonized","NK_cells",8,1250,0.0112574809805579,0.0150790096550527,FALSE,FALSE
+"Naive_B_cell_module","ssGSEA","Harmonized","Naive_B_cells",1,1250,0.65710521708949,1,TRUE,TRUE
+"Naive_B_cell_module","ssGSEA","Harmonized","CD4_T_cells",2,1250,0.338844698489341,0.0392998446403031,FALSE,FALSE
+"Naive_B_cell_module","ssGSEA","Harmonized","CD8_T_cells",3,1250,0.339508836624116,0.0413046098309856,FALSE,FALSE
+"Naive_B_cell_module","ssGSEA","Harmonized","Cycling_T_cells",4,1250,0.337786650775845,0.0361060252900271,FALSE,FALSE
+"Naive_B_cell_module","ssGSEA","Harmonized","Dendritic_cells",5,1250,0.352104046635254,0.0793244693715623,FALSE,FALSE
+"Naive_B_cell_module","ssGSEA","Harmonized","Memory_B_cells",6,1250,0.528208565040776,0.610912989794624,FALSE,FALSE
+"Naive_B_cell_module","ssGSEA","Harmonized","Monocytes",7,1250,0.325825455319296,0,FALSE,FALSE
+"Naive_B_cell_module","ssGSEA","Harmonized","NK_cells",8,1250,0.345207495673256,0.0585065633058653,FALSE,FALSE
+"Naive_B_cell_module","JASMINE","Harmonized","Naive_B_cells",1,1250,0.398516834919907,1,TRUE,TRUE
+"Naive_B_cell_module","JASMINE","Harmonized","CD4_T_cells",2,1250,0.00451408762463436,0,FALSE,FALSE
+"Naive_B_cell_module","JASMINE","Harmonized","CD8_T_cells",3,1250,0.00789274181942044,0.00857520466032197,FALSE,FALSE
+"Naive_B_cell_module","JASMINE","Harmonized","Cycling_T_cells",4,1250,0.0176411124641665,0.0333170896133233,FALSE,FALSE
+"Naive_B_cell_module","JASMINE","Harmonized","Dendritic_cells",5,1250,0.0271158467572074,0.0573644709021149,FALSE,FALSE
+"Naive_B_cell_module","JASMINE","Harmonized","Memory_B_cells",6,1250,0.308009451205344,0.770287429882474,FALSE,FALSE
+"Naive_B_cell_module","JASMINE","Harmonized","Monocytes",7,1250,0.0097312249040536,0.0132413728463407,FALSE,FALSE
+"Naive_B_cell_module","JASMINE","Harmonized","NK_cells",8,1250,0.0103419985969683,0.0147915490750789,FALSE,FALSE
+"Memory_B_cell_module","MeanExpr","Harmonized","Memory_B_cells",1,1250,0.522050436282042,1,TRUE,TRUE
+"Memory_B_cell_module","MeanExpr","Harmonized","CD4_T_cells",2,1250,0.0879808005195307,0.144819414278209,FALSE,FALSE
+"Memory_B_cell_module","MeanExpr","Harmonized","CD8_T_cells",3,1250,0.0794540649954383,0.128020499820673,FALSE,FALSE
+"Memory_B_cell_module","MeanExpr","Harmonized","Cycling_T_cells",4,1250,0.0933259400521663,0.155350119906245,FALSE,FALSE
+"Memory_B_cell_module","MeanExpr","Harmonized","Dendritic_cells",5,1250,0.0601804198302511,0.0900486036008311,FALSE,FALSE
+"Memory_B_cell_module","MeanExpr","Harmonized","Monocytes",6,1250,0.0144738577092869,0,FALSE,FALSE
+"Memory_B_cell_module","MeanExpr","Harmonized","Naive_B_cells",7,1250,0.349049276302089,0.659162445071023,FALSE,FALSE
+"Memory_B_cell_module","MeanExpr","Harmonized","NK_cells",8,1250,0.0248451420854944,0.0204329451240054,FALSE,FALSE
+"Memory_B_cell_module","AddModuleScore","Harmonized","Memory_B_cells",1,1250,0.332335312871781,1,TRUE,TRUE
+"Memory_B_cell_module","AddModuleScore","Harmonized","CD4_T_cells",2,1250,-0.0932838217344514,0.211155966289953,FALSE,FALSE
+"Memory_B_cell_module","AddModuleScore","Harmonized","CD8_T_cells",3,1250,-0.108213320079139,0.183485580402846,FALSE,FALSE
+"Memory_B_cell_module","AddModuleScore","Harmonized","Cycling_T_cells",4,1250,-0.0936189355390461,0.210534865160153,FALSE,FALSE
+"Memory_B_cell_module","AddModuleScore","Harmonized","Dendritic_cells",5,1250,-0.109058997403315,0.181918199010942,FALSE,FALSE
+"Memory_B_cell_module","AddModuleScore","Harmonized","Monocytes",6,1250,-0.20721257798883,0,FALSE,FALSE
+"Memory_B_cell_module","AddModuleScore","Harmonized","Naive_B_cells",7,1250,0.158316040700136,0.677472055549927,FALSE,FALSE
+"Memory_B_cell_module","AddModuleScore","Harmonized","NK_cells",8,1250,-0.14469753636961,0.115865602809613,FALSE,FALSE
+"Memory_B_cell_module","UCell","Harmonized","Memory_B_cells",1,1250,0.184577926272413,1,TRUE,TRUE
+"Memory_B_cell_module","UCell","Harmonized","CD4_T_cells",2,1250,0.0327521995767903,0.161259488443565,FALSE,FALSE
+"Memory_B_cell_module","UCell","Harmonized","CD8_T_cells",3,1250,0.0294253257601069,0.142880627972291,FALSE,FALSE
+"Memory_B_cell_module","UCell","Harmonized","Cycling_T_cells",4,1250,0.0301013475888184,0.14661521832649,FALSE,FALSE
+"Memory_B_cell_module","UCell","Harmonized","Dendritic_cells",5,1250,0.0200877157812674,0.0912962756966888,FALSE,FALSE
+"Memory_B_cell_module","UCell","Harmonized","Monocytes",6,1250,0.00356159928722574,0,FALSE,FALSE
+"Memory_B_cell_module","UCell","Harmonized","Naive_B_cells",7,1250,0.121134469317296,0.649515278473698,FALSE,FALSE
+"Memory_B_cell_module","UCell","Harmonized","NK_cells",8,1250,0.0074673794409177,0.0215769495423005,FALSE,FALSE
+"Memory_B_cell_module","VISION","Harmonized","Memory_B_cells",1,1250,1.37115831391308,1,TRUE,TRUE
+"Memory_B_cell_module","VISION","Harmonized","CD4_T_cells",2,1250,0.10237615454862,0.180521468294242,FALSE,FALSE
+"Memory_B_cell_module","VISION","Harmonized","CD8_T_cells",3,1250,0.0654323094872904,0.156660250130843,FALSE,FALSE
+"Memory_B_cell_module","VISION","Harmonized","Cycling_T_cells",4,1250,0.084678277341248,0.169090798087253,FALSE,FALSE
+"Memory_B_cell_module","VISION","Harmonized","Dendritic_cells",5,1250,0.00865316122879923,0.119987845255858,FALSE,FALSE
+"Memory_B_cell_module","VISION","Harmonized","Monocytes",6,1250,-0.177121610789119,0,FALSE,FALSE
+"Memory_B_cell_module","VISION","Harmonized","Naive_B_cells",7,1250,0.78857041409133,0.623719270316181,FALSE,FALSE
+"Memory_B_cell_module","VISION","Harmonized","NK_cells",8,1250,-0.0872942533285496,0.0580175173929529,FALSE,FALSE
+"Memory_B_cell_module","singscore","Harmonized","Memory_B_cells",1,1250,0.12980006892138,1,TRUE,TRUE
+"Memory_B_cell_module","singscore","Harmonized","CD4_T_cells",2,1250,0.0107365588539359,0.218805813264396,FALSE,FALSE
+"Memory_B_cell_module","singscore","Harmonized","CD8_T_cells",3,1250,0.00601180327868852,0.187805957917958,FALSE,FALSE
+"Memory_B_cell_module","singscore","Harmonized","Cycling_T_cells",4,1250,0.00607748141584207,0.188236882379289,FALSE,FALSE
+"Memory_B_cell_module","singscore","Harmonized","Dendritic_cells",5,1250,-0.000458559543149714,0.145352902236776,FALSE,FALSE
+"Memory_B_cell_module","singscore","Harmonized","Monocytes",6,1250,-0.0226121124403092,0,FALSE,FALSE
+"Memory_B_cell_module","singscore","Harmonized","Naive_B_cells",7,1250,0.0633407020134889,0.563949768882471,FALSE,FALSE
+"Memory_B_cell_module","singscore","Harmonized","NK_cells",8,1250,-0.0102996898537882,0.0807837173939681,FALSE,FALSE
+"Memory_B_cell_module","GSVA","Harmonized","Memory_B_cells",1,1250,0.147635543693508,1,TRUE,TRUE
+"Memory_B_cell_module","GSVA","Harmonized","CD4_T_cells",2,1250,-0.0181326981619142,0.23378346928037,FALSE,FALSE
+"Memory_B_cell_module","GSVA","Harmonized","CD8_T_cells",3,1250,-0.0242260803959082,0.205618543698596,FALSE,FALSE
+"Memory_B_cell_module","GSVA","Harmonized","Cycling_T_cells",4,1250,-0.0266019557751887,0.194636735783167,FALSE,FALSE
+"Memory_B_cell_module","GSVA","Harmonized","Dendritic_cells",5,1250,-0.0276668733646805,0.189714457234576,FALSE,FALSE
+"Memory_B_cell_module","GSVA","Harmonized","Monocytes",6,1250,-0.068710926539564,0,FALSE,FALSE
+"Memory_B_cell_module","GSVA","Harmonized","Naive_B_cells",7,1250,0.0409092508599611,0.506688078993988,FALSE,FALSE
+"Memory_B_cell_module","GSVA","Harmonized","NK_cells",8,1250,-0.0366283778684651,0.148292452548618,FALSE,FALSE
+"Memory_B_cell_module","AUCell","Harmonized","Memory_B_cells",1,1250,0.198200611258996,1,TRUE,TRUE
+"Memory_B_cell_module","AUCell","Harmonized","CD4_T_cells",2,1250,0.0402355910480134,0.175981926560813,FALSE,FALSE
+"Memory_B_cell_module","AUCell","Harmonized","CD8_T_cells",3,1250,0.0350739623385586,0.14905650130342,FALSE,FALSE
+"Memory_B_cell_module","AUCell","Harmonized","Cycling_T_cells",4,1250,0.0374072365177955,0.161227930721226,FALSE,FALSE
+"Memory_B_cell_module","AUCell","Harmonized","Dendritic_cells",5,1250,0.0283235334713595,0.113843164941938,FALSE,FALSE
+"Memory_B_cell_module","AUCell","Harmonized","Monocytes",6,1250,0.00649969437050184,0,FALSE,FALSE
+"Memory_B_cell_module","AUCell","Harmonized","Naive_B_cells",7,1250,0.128428433402346,0.636036285119941,FALSE,FALSE
+"Memory_B_cell_module","AUCell","Harmonized","NK_cells",8,1250,0.0141597554964015,0.0399583958711851,FALSE,FALSE
+"Memory_B_cell_module","ssGSEA","Harmonized","Memory_B_cells",1,1250,0.383356313387701,1,TRUE,TRUE
+"Memory_B_cell_module","ssGSEA","Harmonized","CD4_T_cells",2,1250,0.208601585369953,0.160189355500906,FALSE,FALSE
+"Memory_B_cell_module","ssGSEA","Harmonized","CD8_T_cells",3,1250,0.203930375104735,0.137741138231356,FALSE,FALSE
+"Memory_B_cell_module","ssGSEA","Harmonized","Cycling_T_cells",4,1250,0.206160238967569,0.148457090978579,FALSE,FALSE
+"Memory_B_cell_module","ssGSEA","Harmonized","Dendritic_cells",5,1250,0.199554466006689,0.116712036005716,FALSE,FALSE
+"Memory_B_cell_module","ssGSEA","Harmonized","Monocytes",6,1250,0.175268062586855,0,FALSE,FALSE
+"Memory_B_cell_module","ssGSEA","Harmonized","Naive_B_cells",7,1250,0.277523209261081,0.491402788387561,FALSE,FALSE
+"Memory_B_cell_module","ssGSEA","Harmonized","NK_cells",8,1250,0.188584673601534,0.0639950163617106,FALSE,FALSE
+"Memory_B_cell_module","JASMINE","Harmonized","Memory_B_cells",1,1250,0.34072046886138,1,TRUE,TRUE
+"Memory_B_cell_module","JASMINE","Harmonized","CD4_T_cells",2,1250,0.104538351118703,0.268571867521475,FALSE,FALSE
+"Memory_B_cell_module","JASMINE","Harmonized","CD8_T_cells",3,1250,0.0932663579259525,0.233663835494821,FALSE,FALSE
+"Memory_B_cell_module","JASMINE","Harmonized","Cycling_T_cells",4,1250,0.107097493866401,0.276497230451507,FALSE,FALSE
+"Memory_B_cell_module","JASMINE","Harmonized","Dendritic_cells",5,1250,0.0586825941467406,0.126562002397248,FALSE,FALSE
+"Memory_B_cell_module","JASMINE","Harmonized","Monocytes",6,1250,0.0178150359757901,0,FALSE,FALSE
+"Memory_B_cell_module","JASMINE","Harmonized","Naive_B_cells",7,1250,0.339810158326176,0.997180875753407,FALSE,FALSE
+"Memory_B_cell_module","JASMINE","Harmonized","NK_cells",8,1250,0.0205817567698644,0.00856820763079129,FALSE,FALSE
+"CD4_identity_module","MeanExpr","Harmonized","CD4_T_cells",1,1250,1.19311584416891,1,TRUE,TRUE
+"CD4_identity_module","MeanExpr","Harmonized","CD8_T_cells",2,1250,0.597476668097153,0.449476873822086,FALSE,FALSE
+"CD4_identity_module","MeanExpr","Harmonized","Cycling_T_cells",3,1250,0.372308454132349,0.241363784476083,FALSE,FALSE
+"CD4_identity_module","MeanExpr","Harmonized","Dendritic_cells",4,1250,0.370254225853526,0.239465151512753,FALSE,FALSE
+"CD4_identity_module","MeanExpr","Harmonized","Memory_B_cells",5,1250,0.573483595581175,0.427301130824083,FALSE,FALSE
+"CD4_identity_module","MeanExpr","Harmonized","Monocytes",6,1250,0.197150523841572,0.0794730035598954,FALSE,FALSE
+"CD4_identity_module","MeanExpr","Harmonized","Naive_B_cells",7,1250,0.571987764615152,0.425918599968608,FALSE,FALSE
+"CD4_identity_module","MeanExpr","Harmonized","NK_cells",8,1250,0.111164609518573,0,FALSE,FALSE
+"CD4_identity_module","AddModuleScore","Harmonized","CD4_T_cells",1,1250,0.770777399919272,1,TRUE,TRUE
+"CD4_identity_module","AddModuleScore","Harmonized","CD8_T_cells",2,1250,0.143198593450257,0.435187624521175,FALSE,FALSE
+"CD4_identity_module","AddModuleScore","Harmonized","Cycling_T_cells",3,1250,-0.0611267426906475,0.25129760579099,FALSE,FALSE
+"CD4_identity_module","AddModuleScore","Harmonized","Dendritic_cells",4,1250,-0.0314195623561477,0.278033663351492,FALSE,FALSE
+"CD4_identity_module","AddModuleScore","Harmonized","Memory_B_cells",5,1250,0.115724299064439,0.410461133892902,FALSE,FALSE
+"CD4_identity_module","AddModuleScore","Harmonized","Monocytes",6,1250,-0.340350531611935,0,FALSE,FALSE
+"CD4_identity_module","AddModuleScore","Harmonized","Naive_B_cells",7,1250,0.110717143535125,0.405954762135679,FALSE,FALSE
+"CD4_identity_module","AddModuleScore","Harmonized","NK_cells",8,1250,-0.313898881239709,0.0238061249488833,FALSE,FALSE
+"CD4_identity_module","UCell","Harmonized","CD4_T_cells",1,1250,0.411863505843072,1,TRUE,TRUE
+"CD4_identity_module","UCell","Harmonized","CD8_T_cells",2,1250,0.211802337228714,0.468745450473399,FALSE,FALSE
+"CD4_identity_module","UCell","Harmonized","Cycling_T_cells",3,1250,0.117422838063439,0.218124409614416,FALSE,FALSE
+"CD4_identity_module","UCell","Harmonized","Dendritic_cells",4,1250,0.124304841402337,0.236399298284564,FALSE,FALSE
+"CD4_identity_module","UCell","Harmonized","Memory_B_cells",5,1250,0.189228113522538,0.408800488994867,FALSE,FALSE
+"CD4_identity_module","UCell","Harmonized","Monocytes",6,1250,0.0570671118530885,0.0578521570763016,FALSE,FALSE
+"CD4_identity_module","UCell","Harmonized","Naive_B_cells",7,1250,0.190238998330551,0.411484853767021,FALSE,FALSE
+"CD4_identity_module","UCell","Harmonized","NK_cells",8,1250,0.0352810016694491,0,FALSE,FALSE
+"CD4_identity_module","VISION","Harmonized","CD4_T_cells",1,1250,3.21177634204913,1,TRUE,TRUE
+"CD4_identity_module","VISION","Harmonized","CD8_T_cells",2,1250,1.54750962607648,0.451964616230355,FALSE,FALSE
+"CD4_identity_module","VISION","Harmonized","Cycling_T_cells",3,1250,0.871662004795509,0.229411099451012,FALSE,FALSE
+"CD4_identity_module","VISION","Harmonized","Dendritic_cells",4,1250,0.909328436280948,0.241814482295985,FALSE,FALSE
+"CD4_identity_module","VISION","Harmonized","Memory_B_cells",5,1250,1.35272503214251,0.387822944306914,FALSE,FALSE
+"CD4_identity_module","VISION","Harmonized","Monocytes",6,1250,0.381337319965409,0.0679494333348639,FALSE,FALSE
+"CD4_identity_module","VISION","Harmonized","Naive_B_cells",7,1250,1.34219216532816,0.384354519653944,FALSE,FALSE
+"CD4_identity_module","VISION","Harmonized","NK_cells",8,1250,0.174989365768442,0,FALSE,FALSE
+"CD4_identity_module","singscore","Harmonized","CD4_T_cells",1,1250,0.261474418879405,1,TRUE,TRUE
+"CD4_identity_module","singscore","Harmonized","CD8_T_cells",2,1250,0.129425135127152,0.475363931670604,FALSE,FALSE
+"CD4_identity_module","singscore","Harmonized","Cycling_T_cells",3,1250,0.0853416339309448,0.300218757924986,FALSE,FALSE
+"CD4_identity_module","singscore","Harmonized","Dendritic_cells",4,1250,0.0795600230380719,0.277248231154556,FALSE,FALSE
+"CD4_identity_module","singscore","Harmonized","Memory_B_cells",5,1250,0.103357553829341,0.37179658943042,FALSE,FALSE
+"CD4_identity_module","singscore","Harmonized","Monocytes",6,1250,0.0508704462888029,0.163263616319307,FALSE,FALSE
+"CD4_identity_module","singscore","Harmonized","Naive_B_cells",7,1250,0.103899158224296,0.373948401180435,FALSE,FALSE
+"CD4_identity_module","singscore","Harmonized","NK_cells",8,1250,0.00977749652952122,0,FALSE,FALSE
+"CD4_identity_module","GSVA","Harmonized","CD4_T_cells",1,1250,0.512907552552973,1,TRUE,TRUE
+"CD4_identity_module","GSVA","Harmonized","CD8_T_cells",2,1250,0.204893232893741,0.40566080373546,FALSE,FALSE
+"CD4_identity_module","GSVA","Harmonized","Cycling_T_cells",3,1250,0.113333980407685,0.228989626261151,FALSE,FALSE
+"CD4_identity_module","GSVA","Harmonized","Dendritic_cells",4,1250,0.11149081969516,0.225433094676254,FALSE,FALSE
+"CD4_identity_module","GSVA","Harmonized","Memory_B_cells",5,1250,0.121290099078878,0.24434161762848,FALSE,FALSE
+"CD4_identity_module","GSVA","Harmonized","Monocytes",6,1250,0.0410795668783986,0.0895687379366346,FALSE,FALSE
+"CD4_identity_module","GSVA","Harmonized","Naive_B_cells",7,1250,0.110890654998444,0.224275027077752,FALSE,FALSE
+"CD4_identity_module","GSVA","Harmonized","NK_cells",8,1250,-0.00533913485233651,0,FALSE,FALSE
+"CD4_identity_module","AUCell","Harmonized","CD4_T_cells",1,1250,0.428573691989359,1,TRUE,TRUE
+"CD4_identity_module","AUCell","Harmonized","CD8_T_cells",2,1250,0.223617499261011,0.469595845422394,FALSE,FALSE
+"CD4_identity_module","AUCell","Harmonized","Cycling_T_cells",3,1250,0.130786639077742,0.229359757608841,FALSE,FALSE
+"CD4_identity_module","AUCell","Harmonized","Dendritic_cells",4,1250,0.134598876736624,0.239225410681294,FALSE,FALSE
+"CD4_identity_module","AUCell","Harmonized","Memory_B_cells",5,1250,0.197275081288797,0.401424555996654,FALSE,FALSE
+"CD4_identity_module","AUCell","Harmonized","Monocytes",6,1250,0.0652804020100503,0.0598367984392184,FALSE,FALSE
+"CD4_identity_module","AUCell","Harmonized","Naive_B_cells",7,1250,0.197416139521135,0.401789599235765,FALSE,FALSE
+"CD4_identity_module","AUCell","Harmonized","NK_cells",8,1250,0.0421585574933491,0,FALSE,FALSE
+"CD4_identity_module","ssGSEA","Harmonized","CD4_T_cells",1,1250,0.657926095850371,1,TRUE,TRUE
+"CD4_identity_module","ssGSEA","Harmonized","CD8_T_cells",2,1250,0.499542896949647,0.526543717419122,FALSE,FALSE
+"CD4_identity_module","ssGSEA","Harmonized","Cycling_T_cells",3,1250,0.415171732547955,0.274332257290175,FALSE,FALSE
+"CD4_identity_module","ssGSEA","Harmonized","Dendritic_cells",4,1250,0.398725939528718,0.225170704290711,FALSE,FALSE
+"CD4_identity_module","ssGSEA","Harmonized","Memory_B_cells",5,1250,0.49382329087065,0.509446048911453,FALSE,FALSE
+"CD4_identity_module","ssGSEA","Harmonized","Monocytes",6,1250,0.339552889934449,0.0482841892794999,FALSE,FALSE
+"CD4_identity_module","ssGSEA","Harmonized","Naive_B_cells",7,1250,0.49775870746499,0.52121022417812,FALSE,FALSE
+"CD4_identity_module","ssGSEA","Harmonized","NK_cells",8,1250,0.32340059745091,0,FALSE,FALSE
+"CD4_identity_module","JASMINE","Harmonized","CD4_T_cells",1,1250,0.40122168285557,1,TRUE,TRUE
+"CD4_identity_module","JASMINE","Harmonized","CD8_T_cells",2,1250,0.25012788100023,0.562882341952563,FALSE,FALSE
+"CD4_identity_module","JASMINE","Harmonized","Cycling_T_cells",3,1250,0.184470879544789,0.372935207403012,FALSE,FALSE
+"CD4_identity_module","JASMINE","Harmonized","Dendritic_cells",4,1250,0.166448813106001,0.320796976859046,FALSE,FALSE
+"CD4_identity_module","JASMINE","Harmonized","Memory_B_cells",5,1250,0.333339731928615,0.803616038192682,FALSE,FALSE
+"CD4_identity_module","JASMINE","Harmonized","Monocytes",6,1250,0.130034710282031,0.215450184662022,FALSE,FALSE
+"CD4_identity_module","JASMINE","Harmonized","Naive_B_cells",7,1250,0.335957098155154,0.811188135665566,FALSE,FALSE
+"CD4_identity_module","JASMINE","Harmonized","NK_cells",8,1250,0.0555623413175005,0,FALSE,FALSE
+"CD8_identity_module","MeanExpr","Harmonized","CD8_T_cells",1,1250,1.25183412981543,0.786682264374176,TRUE,FALSE
+"CD8_identity_module","MeanExpr","Harmonized","CD4_T_cells",2,1250,0.172740342966726,0.0440056375055088,FALSE,FALSE
+"CD8_identity_module","MeanExpr","Harmonized","Cycling_T_cells",3,1250,0.542939487136023,0.298791880380864,FALSE,FALSE
+"CD8_identity_module","MeanExpr","Harmonized","Dendritic_cells",4,1250,0.314369721927085,0.141480788149232,FALSE,FALSE
+"CD8_identity_module","MeanExpr","Harmonized","Memory_B_cells",5,1250,0.110392803777129,0.00109550247997589,FALSE,FALSE
+"CD8_identity_module","MeanExpr","Harmonized","Monocytes",6,1250,0.118064538465143,0.00637550511715535,FALSE,FALSE
+"CD8_identity_module","MeanExpr","Harmonized","Naive_B_cells",7,1250,0.108801061319038,0,FALSE,FALSE
+"CD8_identity_module","MeanExpr","Harmonized","NK_cells",8,1250,1.56178039015354,1,FALSE,TRUE
+"CD8_identity_module","AddModuleScore","Harmonized","CD8_T_cells",1,1250,0.610111547366973,0.755456997886952,TRUE,FALSE
+"CD8_identity_module","AddModuleScore","Harmonized","CD4_T_cells",2,1250,-0.439037389174896,0.0894312483125596,FALSE,FALSE
+"CD8_identity_module","AddModuleScore","Harmonized","Cycling_T_cells",3,1250,-0.0640517615907821,0.3274814192583,FALSE,FALSE
+"CD8_identity_module","AddModuleScore","Harmonized","Dendritic_cells",4,1250,-0.228090196749042,0.223345754692499,FALSE,FALSE
+"CD8_identity_module","AddModuleScore","Harmonized","Memory_B_cells",5,1250,-0.525730104179216,0.0343965640248274,FALSE,FALSE
+"CD8_identity_module","AddModuleScore","Harmonized","Monocytes",6,1250,-0.579912872023256,0,FALSE,FALSE
+"CD8_identity_module","AddModuleScore","Harmonized","Naive_B_cells",7,1250,-0.523774366756075,0.0356381146167877,FALSE,FALSE
+"CD8_identity_module","AddModuleScore","Harmonized","NK_cells",8,1250,0.995324928035229,1,FALSE,TRUE
+"CD8_identity_module","UCell","Harmonized","CD8_T_cells",1,1250,0.396629115191987,0.892971646255721,TRUE,FALSE
+"CD8_identity_module","UCell","Harmonized","CD4_T_cells",2,1250,0.0562851419031719,0.0522890252642674,FALSE,FALSE
+"CD8_identity_module","UCell","Harmonized","Cycling_T_cells",3,1250,0.169305776293823,0.331460953086302,FALSE,FALSE
+"CD8_identity_module","UCell","Harmonized","Dendritic_cells",4,1250,0.0968557595993322,0.152502385561108,FALSE,FALSE
+"CD8_identity_module","UCell","Harmonized","Memory_B_cells",5,1250,0.0354916193656093,0.000927008015650267,FALSE,FALSE
+"CD8_identity_module","UCell","Harmonized","Monocytes",6,1250,0.0356162270450751,0.0012348010685335,FALSE,FALSE
+"CD8_identity_module","UCell","Harmonized","Naive_B_cells",7,1250,0.03511632721202,0,FALSE,FALSE
+"CD8_identity_module","UCell","Harmonized","NK_cells",8,1250,0.439958731218698,1,FALSE,TRUE
+"CD8_identity_module","VISION","Harmonized","CD8_T_cells",1,1250,3.09312047478315,0.881295121001822,TRUE,FALSE
+"CD8_identity_module","VISION","Harmonized","CD4_T_cells",2,1250,0.314074496253213,0.0627607965635896,FALSE,FALSE
+"CD8_identity_module","VISION","Harmonized","Cycling_T_cells",3,1250,1.25989453256464,0.341340629514699,FALSE,FALSE
+"CD8_identity_module","VISION","Harmonized","Dendritic_cells",4,1250,0.669483699182906,0.167442271453428,FALSE,FALSE
+"CD8_identity_module","VISION","Harmonized","Memory_B_cells",5,1250,0.128397870044152,0.00807199581247709,FALSE,FALSE
+"CD8_identity_module","VISION","Harmonized","Monocytes",6,1250,0.109992753810561,0.0026509918064769,FALSE,FALSE
+"CD8_identity_module","VISION","Harmonized","Naive_B_cells",7,1250,0.100992241676923,0,FALSE,FALSE
+"CD8_identity_module","VISION","Harmonized","NK_cells",8,1250,3.49614122389855,1,FALSE,TRUE
+"CD8_identity_module","singscore","Harmonized","CD8_T_cells",1,1250,0.249676973742505,1,TRUE,TRUE
+"CD8_identity_module","singscore","Harmonized","CD4_T_cells",2,1250,0.0276451280385149,0.0813745900156906,FALSE,FALSE
+"CD8_identity_module","singscore","Harmonized","Cycling_T_cells",3,1250,0.116443515373483,0.448765378994139,FALSE,FALSE
+"CD8_identity_module","singscore","Harmonized","Dendritic_cells",4,1250,0.0515004282718492,0.180072526285432,FALSE,FALSE
+"CD8_identity_module","singscore","Harmonized","Memory_B_cells",5,1250,0.00993274359807426,0.00809210043943477,FALSE,FALSE
+"CD8_identity_module","singscore","Harmonized","Monocytes",6,1250,0.00830228313199633,0.00134630048733751,FALSE,FALSE
+"CD8_identity_module","singscore","Harmonized","Naive_B_cells",7,1250,0.00797688218093747,0,FALSE,FALSE
+"CD8_identity_module","singscore","Harmonized","NK_cells",8,1250,0.247079499069616,0.989253315312761,FALSE,FALSE
+"CD8_identity_module","GSVA","Harmonized","CD8_T_cells",1,1250,0.459437077252147,0.878747069406615,TRUE,FALSE
+"CD8_identity_module","GSVA","Harmonized","CD4_T_cells",2,1250,0.0290713680907687,0.0770250650160265,FALSE,FALSE
+"CD8_identity_module","GSVA","Harmonized","Cycling_T_cells",3,1250,0.191614208948846,0.379823753196857,FALSE,FALSE
+"CD8_identity_module","GSVA","Harmonized","Dendritic_cells",4,1250,0.0827690710724185,0.177057732928878,FALSE,FALSE
+"CD8_identity_module","GSVA","Harmonized","Memory_B_cells",5,1250,-0.000685224878108601,0.0215919418582112,FALSE,FALSE
+"CD8_identity_module","GSVA","Harmonized","Monocytes",6,1250,-0.0122758152811296,0,FALSE,FALSE
+"CD8_identity_module","GSVA","Harmonized","Naive_B_cells",7,1250,-0.00132765447584303,0.020395169127923,FALSE,FALSE
+"CD8_identity_module","GSVA","Harmonized","NK_cells",8,1250,0.524525852634311,1,FALSE,TRUE
+"CD8_identity_module","AUCell","Harmonized","CD8_T_cells",1,1250,0.412406739580254,0.902347692189817,TRUE,FALSE
+"CD8_identity_module","AUCell","Harmonized","CD4_T_cells",2,1250,0.0624746083357966,0.0562342008646534,FALSE,FALSE
+"CD8_identity_module","AUCell","Harmonized","Cycling_T_cells",3,1250,0.182403901862252,0.346215554954546,FALSE,FALSE
+"CD8_identity_module","AUCell","Harmonized","Dendritic_cells",4,1250,0.106326928761454,0.162266304307428,FALSE,FALSE
+"CD8_identity_module","AUCell","Harmonized","Memory_B_cells",5,1250,0.0406626071534142,0.00349417837063007,FALSE,FALSE
+"CD8_identity_module","AUCell","Harmonized","Monocytes",6,1250,0.0401143363878215,0.00216849475873253,FALSE,FALSE
+"CD8_identity_module","AUCell","Harmonized","Naive_B_cells",7,1250,0.0392174992610109,0,FALSE,FALSE
+"CD8_identity_module","AUCell","Harmonized","NK_cells",8,1250,0.452793378657996,1,FALSE,TRUE
+"CD8_identity_module","ssGSEA","Harmonized","CD8_T_cells",1,1250,0.598574633201227,0.971464897979855,TRUE,FALSE
+"CD8_identity_module","ssGSEA","Harmonized","CD4_T_cells",2,1250,0.384088243458219,0.132579338275993,FALSE,FALSE
+"CD8_identity_module","ssGSEA","Harmonized","Cycling_T_cells",3,1250,0.46960332100413,0.467040484161169,FALSE,FALSE
+"CD8_identity_module","ssGSEA","Harmonized","Dendritic_cells",4,1250,0.40051844426654,0.196840097281028,FALSE,FALSE
+"CD8_identity_module","ssGSEA","Harmonized","Memory_B_cells",5,1250,0.359155239813187,0.0350629562672247,FALSE,FALSE
+"CD8_identity_module","ssGSEA","Harmonized","Monocytes",6,1250,0.350190337727938,0,FALSE,FALSE
+"CD8_identity_module","ssGSEA","Harmonized","Naive_B_cells",7,1250,0.358770288212502,0.033557357989468,FALSE,FALSE
+"CD8_identity_module","ssGSEA","Harmonized","NK_cells",8,1250,0.605870492502238,1,FALSE,TRUE
+"CD8_identity_module","JASMINE","Harmonized","CD8_T_cells",1,1250,0.348015228140378,0.938399881657185,TRUE,FALSE
+"CD8_identity_module","JASMINE","Harmonized","CD4_T_cells",2,1250,0.0761643220176916,0.1029049389357,FALSE,FALSE
+"CD8_identity_module","JASMINE","Harmonized","Cycling_T_cells",3,1250,0.187914148350378,0.446352073553039,FALSE,FALSE
+"CD8_identity_module","JASMINE","Harmonized","Dendritic_cells",4,1250,0.110118081483548,0.207256970439695,FALSE,FALSE
+"CD8_identity_module","JASMINE","Harmonized","Memory_B_cells",5,1250,0.0464710628698391,0.0116469468076427,FALSE,FALSE
+"CD8_identity_module","JASMINE","Harmonized","Monocytes",6,1250,0.06722081432339,0.0754183450694005,FALSE,FALSE
+"CD8_identity_module","JASMINE","Harmonized","Naive_B_cells",7,1250,0.0426814133084582,0,FALSE,FALSE
+"CD8_identity_module","JASMINE","Harmonized","NK_cells",8,1250,0.368058494870649,1,FALSE,TRUE
+"Treg_module","MeanExpr","AIFI_L2","Treg",1,138,0.252935875709878,1,TRUE,TRUE
+"Treg_module","MeanExpr","AIFI_L2","CD14 monocyte",2,983,0.0635014371792147,0.211809190856363,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","CD16 monocyte",3,236,0.0292266558989175,0.0692001288501133,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","CD56bright NK cell",4,85,0.0916337849838034,0.328861075145184,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","CD56dim NK cell",5,1146,0.0703704978754657,0.240389688416518,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","cDC1",6,238,0.0396979965211734,0.112768840547371,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","cDC2",7,812,0.0521490805196848,0.164574784849909,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","Intermediate monocyte",8,31,0.0658126406321773,0.22142554854621,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","Memory B cell",9,1250,0.0487163376386449,0.15029197328737,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","Memory CD4 T cell",10,539,0.0527881065735866,0.167233617459204,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","Memory CD8 T cell",11,875,0.059839499477544,0.196572755166523,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","Naive B cell",12,1250,0.04655998649173,0.141319918530761,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","Naive CD4 T cell",13,573,0.0174327171279306,0.0201284066490312,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","Naive CD8 T cell",14,375,0.0125950390329286,0,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","pDC",15,200,0.0585304527464433,0.191126128828694,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","Proliferating NK cell",16,19,0.0684558183925082,0.232423170909836,FALSE,FALSE
+"Treg_module","MeanExpr","AIFI_L2","Proliferating T cell",17,1250,0.0706281782930931,0.241461834212423,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","Treg",1,138,0.202111294908055,1,TRUE,TRUE
+"Treg_module","AddModuleScore","AIFI_L2","CD14 monocyte",2,983,-0.00606106351589385,0.167197159997727,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","CD16 monocyte",3,236,-0.0478546615281413,0,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","CD56bright NK cell",4,85,0.0410688989671971,0.355742684976529,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","CD56dim NK cell",5,1146,0.0146655359920624,0.250114849284135,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","cDC1",6,238,-0.00899948372027094,0.155441878413504,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","cDC2",7,812,-0.00677406966723868,0.164344746967127,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","Intermediate monocyte",8,31,-0.0159799447851979,0.127516231399612,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","Memory B cell",9,1250,-0.00838799057217475,0.157888184129748,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","Memory CD4 T cell",10,539,0.000474031915092976,0.193341101853485,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","Memory CD8 T cell",11,875,0.0050050465688539,0.21146762883484,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","Naive B cell",12,1250,-0.0105107317471829,0.149396063021448,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","Naive CD4 T cell",13,573,-0.0315189680337498,0.0653516731929903,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","Naive CD8 T cell",14,375,-0.0405197204397034,0.0293437602184445,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","pDC",15,200,0.00458046797629368,0.209769083166407,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","Proliferating NK cell",16,19,-0.00477813043942697,0.172329591208592,FALSE,FALSE
+"Treg_module","AddModuleScore","AIFI_L2","Proliferating T cell",17,1250,0.00641331104916678,0.217101453938029,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","Treg",1,138,0.0834949098216362,1,TRUE,TRUE
+"Treg_module","UCell","AIFI_L2","CD14 monocyte",2,983,0.0174043537696222,0.16030346186608,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","CD16 monocyte",3,236,0.0073917856819153,0.0330913567892092,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","CD56bright NK cell",4,85,0.0314760931110412,0.33908832185747,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","CD56dim NK cell",5,1146,0.0212686752473479,0.209400603135841,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","cDC1",6,238,0.0131771960120947,0.106596397692671,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","cDC2",7,812,0.0159899774957005,0.142333468393849,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","Intermediate monocyte",8,31,0.0131610562113408,0.106391337611039,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","Memory B cell",9,1250,0.015833346065699,0.140343428100775,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","Memory CD4 T cell",10,539,0.0182634742208572,0.171218795490665,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","Memory CD8 T cell",11,875,0.0194026519698789,0.185692324982835,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","Naive B cell",12,1250,0.0150912146676853,0.130914468761074,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","Naive CD4 T cell",13,573,0.00591863351718603,0.0143746013741977,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","Naive CD8 T cell",14,375,0.00478724216959511,0,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","pDC",15,200,0.0189679621848739,0.180169485874876,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","Proliferating NK cell",16,19,0.0139670700816212,0.116631939249035,FALSE,FALSE
+"Treg_module","UCell","AIFI_L2","Proliferating T cell",17,1250,0.0187524064171123,0.177430797584498,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","Treg",1,138,0.635723568503831,1,TRUE,TRUE
+"Treg_module","VISION","AIFI_L2","CD14 monocyte",2,983,-0.0225804508223067,0.154007232861335,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","CD16 monocyte",3,236,-0.132074892817012,0.0132948822604294,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","CD56bright NK cell",4,85,0.129582831159668,0.349553716251491,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","CD56dim NK cell",5,1146,0.0446535556053747,0.240410295084465,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","cDC1",6,238,-0.0355431540732341,0.137348739413163,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","cDC2",7,812,-0.013199014163362,0.166063406492115,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","Intermediate monocyte",8,31,-0.0370615887235528,0.135397384577357,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","Memory B cell",9,1250,-0.0267137613382798,0.1486954761377,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","Memory CD4 T cell",10,539,-0.0085696761675604,0.172012612855913,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","Memory CD8 T cell",11,875,0.000829234555207637,0.184091242572595,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","Naive B cell",12,1250,-0.0402022566721339,0.131361282274346,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","Naive CD4 T cell",13,573,-0.121950332327372,0.0263060514060478,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","Naive CD8 T cell",14,375,-0.142420222905483,0,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","pDC",15,200,0.0162696076668286,0.203933813164408,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","Proliferating NK cell",16,19,0.00161274829757938,0.185098143547738,FALSE,FALSE
+"Treg_module","VISION","AIFI_L2","Proliferating T cell",17,1250,0.0311513465503122,0.223058477587331,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","Treg",1,138,0.0665061735688545,1,TRUE,TRUE
+"Treg_module","singscore","AIFI_L2","CD14 monocyte",2,983,-0.00179406792481871,0.206029296370547,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","CD16 monocyte",3,236,-0.0195174557432278,0,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","CD56bright NK cell",4,85,0.0118173044606275,0.364257593575563,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","CD56dim NK cell",5,1146,0.0063210464805998,0.300365172109735,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","cDC1",6,238,-0.00140723271053562,0.210526144706017,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","cDC2",7,812,-0.000550533322562796,0.220485029198844,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","Intermediate monocyte",8,31,-0.00197439043613413,0.203933098933199,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","Memory B cell",9,1250,-0.001198688485851,0.212950411461004,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","Memory CD4 T cell",10,539,0.00101439240244169,0.238676841582476,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","Memory CD8 T cell",11,875,0.00140162016245029,0.243178253149335,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","Naive B cell",12,1250,-0.00268670847082852,0.195652606231476,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","Naive CD4 T cell",13,573,-0.0116279672620622,0.0917130391295585,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","Naive CD8 T cell",14,375,-0.0143239569355243,0.0603729329863803,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","pDC",15,200,0.00116491826245475,0.240426661500757,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","Proliferating NK cell",16,19,0.00306413075875131,0.262504461652695,FALSE,FALSE
+"Treg_module","singscore","AIFI_L2","Proliferating T cell",17,1250,0.00889337238055853,0.330267722380273,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","Treg",1,138,0.0703964944496716,1,TRUE,TRUE
+"Treg_module","GSVA","AIFI_L2","CD14 monocyte",2,983,-0.0471570901464355,0.17282332115828,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","CD16 monocyte",3,236,-0.0717177449903417,0,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","CD56bright NK cell",4,85,-0.00936819049722271,0.438728411303477,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","CD56dim NK cell",5,1146,-0.0200322637428966,0.363689672837194,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","cDC1",6,238,-0.0234873534370542,0.339377614399053,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","cDC2",7,812,-0.032713853596129,0.274454492019262,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","Intermediate monocyte",8,31,-0.0550505885792588,0.117279988808709,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","Memory B cell",9,1250,-0.0358129478716986,0.252647428295168,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","Memory CD4 T cell",10,539,-0.0307470711444216,0.28829393878728,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","Memory CD8 T cell",11,875,-0.0299497549798735,0.293904327779192,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","Naive B cell",12,1250,-0.0341632059505403,0.264255990024513,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","Naive CD4 T cell",13,573,-0.0421932292165609,0.207751988049326,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","Naive CD8 T cell",14,375,-0.0455616901946638,0.184049500590111,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","pDC",15,200,-0.0256304670546906,0.324297397060655,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","Proliferating NK cell",16,19,-0.0457636348528893,0.182628498310387,FALSE,FALSE
+"Treg_module","GSVA","AIFI_L2","Proliferating T cell",17,1250,-0.0260004168117112,0.321694211352606,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","Treg",1,138,0.0979234812010732,1,TRUE,TRUE
+"Treg_module","AUCell","AIFI_L2","CD14 monocyte",2,983,0.0216237319297027,0.14692734916818,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","CD16 monocyte",3,236,0.0106175766866771,0.0238725538602563,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","CD56bright NK cell",4,85,0.0443180349062702,0.400661986357416,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","CD56dim NK cell",5,1146,0.030137535977246,0.24211630400562,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","cDC1",6,238,0.0243416893384573,0.177315589675862,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","cDC2",7,812,0.0230237269361938,0.162580053963984,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","Intermediate monocyte",8,31,0.0166198565702288,0.0909813040225225,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","Memory B cell",9,1250,0.0211484023668639,0.141612906407072,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","Memory CD4 T cell",10,539,0.0245117519842795,0.179216982451912,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","Memory CD8 T cell",11,875,0.025156188866079,0.186422136915726,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","Naive B cell",12,1250,0.0200199492814877,0.128996187819211,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","Naive CD4 T cell",13,573,0.0110800328681923,0.0290430652240049,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","Naive CD8 T cell",14,375,0.00848238940546633,0,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","pDC",15,200,0.0252497886728656,0.187468633608773,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","Proliferating NK cell",16,19,0.0170262935445122,0.0955254902139455,FALSE,FALSE
+"Treg_module","AUCell","AIFI_L2","Proliferating T cell",17,1250,0.0277656128486898,0.215596914752449,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","Treg",1,138,0.495181019814813,1,TRUE,TRUE
+"Treg_module","ssGSEA","AIFI_L2","CD14 monocyte",2,983,0.427713481246084,0.214206638119134,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","CD16 monocyte",3,236,0.40932188452352,0,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","CD56bright NK cell",4,85,0.463172358249958,0.627195621569453,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","CD56dim NK cell",5,1146,0.450260707274334,0.476813825481949,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","cDC1",6,238,0.440944106193799,0.368303519048905,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","cDC2",7,812,0.436873483284174,0.320893037964801,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","Intermediate monocyte",8,31,0.422503849156706,0.153530135010834,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","Memory B cell",9,1250,0.435727973248158,0.307551300569824,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","Memory CD4 T cell",10,539,0.443522026289231,0.398328513904555,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","Memory CD8 T cell",11,875,0.442073508156461,0.381457645966552,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","Naive B cell",12,1250,0.432876411828967,0.274339209514901,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","Naive CD4 T cell",13,573,0.42709296139744,0.206979453189557,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","Naive CD8 T cell",14,375,0.423348695664995,0.163370049021414,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","pDC",15,200,0.443083811795065,0.393224636574797,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","Proliferating NK cell",16,19,0.434961935892162,0.298629275518013,FALSE,FALSE
+"Treg_module","ssGSEA","AIFI_L2","Proliferating T cell",17,1250,0.450853059425612,0.483712941682789,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","Treg",1,138,0.161473694176409,1,TRUE,TRUE
+"Treg_module","JASMINE","AIFI_L2","CD14 monocyte",2,983,0.0922833968642483,0.520894059373434,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","CD16 monocyte",3,236,0.0408613239228714,0.164823604662202,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","CD56bright NK cell",4,85,0.103527479960788,0.59875334337313,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","CD56dim NK cell",5,1146,0.0702615665404615,0.368404618780408,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","cDC1",6,238,0.0390426517827181,0.152230269176616,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","cDC2",7,812,0.0671195764712589,0.346648011770134,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","Intermediate monocyte",8,31,0.105248086912514,0.61066762968319,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","Memory B cell",9,1250,0.0606455103212185,0.301818553406923,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","Memory CD4 T cell",10,539,0.0681103929891646,0.353508888197039,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","Memory CD8 T cell",11,875,0.0647812565987237,0.330456392633676,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","Naive B cell",12,1250,0.0534586406846801,0.252053310719216,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","Naive CD4 T cell",13,573,0.0219011847852505,0.0335347441019234,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","Naive CD8 T cell",14,375,0.0170582498141983,0,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","pDC",15,200,0.0560571211023608,0.270046403003469,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","Proliferating NK cell",16,19,0.0901667815340848,0.506237626056961,FALSE,FALSE
+"Treg_module","JASMINE","AIFI_L2","Proliferating T cell",17,1250,0.086109644877008,0.478144116564299,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","cDC1",1,238,0.0272823340299211,0.205414258685104,TRUE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","CD14 monocyte",2,983,0.0697394960897214,0.544357255444645,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","CD16 monocyte",3,236,0.10533356847619,0.828510999506797,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","CD56bright NK cell",4,85,0.0330086705596611,0.251128610980011,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","CD56dim NK cell",5,1146,0.0298342821467242,0.225786909618905,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","cDC2",6,812,0.0584113395766555,0.45392258835852,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","Intermediate monocyte",7,31,0.111347104942538,0.876518119439964,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","Memory B cell",8,1250,0.126814868739132,1,FALSE,TRUE
+"cDC1_identity_module","MeanExpr","AIFI_L2","Memory CD4 T cell",9,539,0.00836831834880401,0.0544203428250355,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","Memory CD8 T cell",10,875,0.0185826704538768,0.135963313303708,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","Naive B cell",11,1250,0.126736823484063,0.999376950993595,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","Naive CD4 T cell",12,573,0.00326830910476267,0.0137060714792021,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","Naive CD8 T cell",13,375,0.00155143959113018,0,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","pDC",14,200,0.0575460945100802,0.447015184717566,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","Proliferating NK cell",15,19,0.0533553045283099,0.413559370755945,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","Proliferating T cell",16,1250,0.0268843982738187,0.202237467511423,FALSE,FALSE
+"cDC1_identity_module","MeanExpr","AIFI_L2","Treg",17,138,0.0138521859955921,0.0981990233552387,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","cDC1",1,238,-0.0251700004188197,0.221598903439981,TRUE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","CD14 monocyte",2,983,-0.00918269329897467,0.347581844756276,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","CD16 monocyte",3,236,0.0266246284551324,0.629750172506843,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","CD56bright NK cell",4,85,-0.0157527752203835,0.295808382287375,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","CD56dim NK cell",5,1146,-0.0268527993570528,0.20833813611417,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","cDC2",6,812,-0.00292669238561884,0.396880290706794,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","Intermediate monocyte",7,31,0.029113806602404,0.649365357359598,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","Memory B cell",8,1250,0.0734641734132203,0.998854462522759,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","Memory CD4 T cell",9,539,-0.0485240678522669,0.0375645263613902,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","Memory CD8 T cell",10,875,-0.0407344000512768,0.0989485514563611,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","Naive B cell",11,1250,0.0736095427725526,1,FALSE,TRUE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","Naive CD4 T cell",12,573,-0.0532910276761631,0,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","Naive CD8 T cell",13,375,-0.0530109944820735,0.00220671343792548,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","pDC",14,200,0.00445465047513422,0.455046639641656,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","Proliferating NK cell",15,19,-0.020580737999738,0.257763141337843,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","Proliferating T cell",16,1250,-0.0362711758313065,0.134119585000091,FALSE,FALSE
+"cDC1_identity_module","AddModuleScore","AIFI_L2","Treg",17,138,-0.0381466611018149,0.119340413686072,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","cDC1",1,238,0.00862930342477672,0.181286343134091,TRUE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","CD14 monocyte",2,983,0.0168215032982208,0.368211079494949,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","CD16 monocyte",3,236,0.0265426332891772,0.590022032445398,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","CD56bright NK cell",4,85,0.010876655271327,0.232565078750424,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","CD56dim NK cell",5,1146,0.00870338699504886,0.182976737906646,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","cDC2",6,812,0.0165561007071614,0.362155281280838,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","Intermediate monocyte",7,31,0.0314543064623871,0.702093664873353,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","Memory B cell",8,1250,0.0445104074816299,1,FALSE,TRUE
+"cDC1_identity_module","UCell","AIFI_L2","Memory CD4 T cell",9,539,0.00254237603221285,0.0423984600648577,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","Memory CD8 T cell",10,875,0.00564649298597194,0.113226351495533,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","Naive B cell",11,1250,0.0441753373413494,0.99235456915091,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","Naive CD4 T cell",12,573,0.00129508580861549,0.013938534792869,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","Naive CD8 T cell",13,375,0.000684212870184813,0,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","pDC",14,200,0.0193964595858383,0.426964898083277,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","Proliferating NK cell",15,19,0.0156242309179763,0.340892431575383,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","Proliferating T cell",16,1250,0.00775903807615231,0.161429146853647,FALSE,FALSE
+"cDC1_identity_module","UCell","AIFI_L2","Treg",17,138,0.00444996272738715,0.085924636865892,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","cDC1",1,238,-0.0688549289195212,0.276236697901035,TRUE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","CD14 monocyte",2,983,0.00272906672006714,0.451395169938414,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","CD16 monocyte",3,236,0.113449203066537,0.722315642216335,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","CD56bright NK cell",4,85,-0.0629731646012414,0.290628753578689,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","CD56dim NK cell",5,1146,-0.0729173125088708,0.266296474587394,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","cDC2",6,812,0.00637232964527095,0.460309849281296,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","Intermediate monocyte",7,31,0.103035440740132,0.696834266373091,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","Memory B cell",8,1250,0.226933613072841,1,FALSE,TRUE
+"cDC1_identity_module","VISION","AIFI_L2","Memory CD4 T cell",9,539,-0.160696655656483,0.0515096987891816,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","Memory CD8 T cell",10,875,-0.127522655647241,0.132682970846284,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","Naive B cell",11,1250,0.213080723216449,0.966103442552097,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","Naive CD4 T cell",12,573,-0.171808461575821,0.024320284046162,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","Naive CD8 T cell",13,375,-0.181747707373435,0,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","pDC",14,200,0.0043208858709814,0.455290183170671,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","Proliferating NK cell",15,19,-0.0830581786759972,0.24148284680511,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","Proliferating T cell",16,1250,-0.106425149375952,0.184306339020418,FALSE,FALSE
+"cDC1_identity_module","VISION","AIFI_L2","Treg",17,138,-0.123260988407712,0.143110820190794,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","cDC1",1,238,-0.00599475435259169,0.297386176364959,TRUE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","CD14 monocyte",2,983,0.00448485549232991,0.52893500558448,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","CD16 monocyte",3,236,0.0199244281863766,0.870075089410087,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","CD56bright NK cell",4,85,-0.00469636105860114,0.326074405367652,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","CD56dim NK cell",5,1146,-0.0076524854676577,0.26075831478094,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","cDC2",6,812,0.00356519018247088,0.508614838238283,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","Intermediate monocyte",7,31,0.0123486950423806,0.70268792844418,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","Memory B cell",8,1250,0.0258046668241966,1,FALSE,TRUE
+"cDC1_identity_module","singscore","AIFI_L2","Memory CD4 T cell",9,539,-0.0170696155889749,0.0526851625866754,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","Memory CD8 T cell",10,875,-0.0128804584120983,0.14524532981393,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","Naive B cell",11,1250,0.0245727173913043,0.9727798598359,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","Naive CD4 T cell",12,573,-0.0175465094748892,0.0421481080035865,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","Naive CD8 T cell",13,375,-0.0194540800252048,0,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","pDC",14,200,-0.00032939508506616,0.422563289341087,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","Proliferating NK cell",15,19,-0.0161167110237787,0.0737397571464177,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","Proliferating T cell",16,1250,-0.0142825141776938,0.114266660204257,FALSE,FALSE
+"cDC1_identity_module","singscore","AIFI_L2","Treg",17,138,-0.0112066064970823,0.182229383318235,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","cDC1",1,238,-0.0271930671876156,0.549848907576077,TRUE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","CD14 monocyte",2,983,-0.0408320353030916,0.278386602811044,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","CD16 monocyte",3,236,-0.0242970449823645,0.607489695048564,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","CD56bright NK cell",4,85,-0.0265353930704012,0.56293888110866,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","CD56dim NK cell",5,1146,-0.0354005249744177,0.386492311372959,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","cDC2",6,812,-0.0258654812987785,0.57627242599081,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","Intermediate monocyte",7,31,-0.0412270736734986,0.270523982589825,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","Memory B cell",8,1250,-0.00596436129466929,0.97237305896985,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","Memory CD4 T cell",9,539,-0.0510957927393018,0.0741025817917889,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","Memory CD8 T cell",10,875,-0.0454114971041151,0.18723958607459,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","Naive B cell",11,1250,-0.00457631234192614,1,FALSE,TRUE
+"cDC1_identity_module","GSVA","AIFI_L2","Naive CD4 T cell",12,573,-0.0481437386442273,0.132858596297803,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","Naive CD8 T cell",13,375,-0.0516338148028704,0.063394095038671,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","pDC",14,200,-0.0260833807206649,0.571935479179921,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","Proliferating NK cell",15,19,-0.0548188980566587,0,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","Proliferating T cell",16,1250,-0.0532638062939976,0.0309516666098881,FALSE,FALSE
+"cDC1_identity_module","GSVA","AIFI_L2","Treg",17,138,-0.0355417247850173,0.383681950230295,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","cDC1",1,238,0.01557727762897,0.245378008484414,TRUE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","CD14 monocyte",2,983,0.0216686629532327,0.371586928379732,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","CD16 monocyte",3,236,0.0332152271747737,0.610823049775315,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","CD56bright NK cell",4,85,0.0222061432497304,0.382723115646656,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","CD56dim NK cell",5,1146,0.0173575741813502,0.282264413301771,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","cDC2",6,812,0.025049304780743,0.44163128297072,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","Intermediate monocyte",7,31,0.0360389920070201,0.669329332097773,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","Memory B cell",8,1250,0.0519985807214666,1,FALSE,TRUE
+"cDC1_identity_module","AUCell","AIFI_L2","Memory CD4 T cell",9,539,0.00597641776994653,0.0464554172559057,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","Memory CD8 T cell",10,875,0.00917800118273211,0.112789816242779,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","Naive B cell",11,1250,0.050879053814311,0.976804244974775,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","Naive CD4 T cell",12,573,0.00460233470905926,0.0179854502895614,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","Naive CD8 T cell",13,375,0.00373427951902227,0,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","pDC",14,200,0.0251833234772324,0.44440804950728,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","Proliferating NK cell",15,19,0.0196395779513835,0.329545814113138,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","Proliferating T cell",16,1250,0.015563808397398,0.245098936142405,FALSE,FALSE
+"cDC1_identity_module","AUCell","AIFI_L2","Treg",17,138,0.0118041807008973,0.167202279548727,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","cDC1",1,238,0.275686631871611,0.350421784646243,TRUE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","CD14 monocyte",2,983,0.281797662342793,0.487518210097943,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","CD16 monocyte",3,236,0.290305259125146,0.678379819043501,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","CD56bright NK cell",4,85,0.276448550763351,0.36751486854335,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","CD56dim NK cell",5,1146,0.273898830587886,0.310313791964384,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","cDC2",6,812,0.282045244176916,0.493072524484874,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","Intermediate monocyte",7,31,0.285581207045033,0.572399222663656,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","Memory B cell",8,1250,0.304641378535236,1,FALSE,TRUE
+"cDC1_identity_module","ssGSEA","AIFI_L2","Memory CD4 T cell",9,539,0.264420126689245,0.0976661168223664,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","Memory CD8 T cell",10,875,0.269793963326223,0.218224146661274,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","Naive B cell",11,1250,0.302838879046639,0.959562264019046,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","Naive CD4 T cell",12,573,0.261897735989836,0.0410781567209946,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","Naive CD8 T cell",13,375,0.260066689946186,0,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","pDC",14,200,0.281657292225167,0.484369110865409,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","Proliferating NK cell",15,19,0.263103155229466,0.0681208412082191,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","Proliferating T cell",16,1250,0.267871441114232,0.17509379011036,FALSE,FALSE
+"cDC1_identity_module","ssGSEA","AIFI_L2","Treg",17,138,0.271366589412384,0.253504843755076,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","cDC1",1,238,0.0212130042046759,0.14816122314227,TRUE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","CD14 monocyte",2,983,0.0773249432669482,0.580185725696676,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","CD16 monocyte",3,236,0.116573346351652,0.88237224967166,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","CD56bright NK cell",4,85,0.0348938494593089,0.253494606098387,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","CD56dim NK cell",5,1146,0.0263977567187161,0.188080359126148,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","cDC2",6,812,0.0571111721916256,0.424553171564599,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","Intermediate monocyte",7,31,0.118855156692269,0.899940667263405,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","Memory B cell",8,1250,0.131851001020382,1,FALSE,TRUE
+"cDC1_identity_module","JASMINE","AIFI_L2","Memory CD4 T cell",9,539,0.00846976377615173,0.0500467719386756,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","Memory CD8 T cell",10,875,0.0181273875518117,0.124404033107403,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","Naive B cell",11,1250,0.123683287372338,0.937114053002392,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","Naive CD4 T cell",12,573,0.00322370146714243,0.0096555914288751,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","Naive CD8 T cell",13,375,0.00196961991699006,0,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","pDC",14,200,0.0509318373744939,0.376976415260995,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","Proliferating NK cell",15,19,0.047959170345354,0.354088861988263,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","Proliferating T cell",16,1250,0.0246035789238556,0.174266386872248,FALSE,FALSE
+"cDC1_identity_module","JASMINE","AIFI_L2","Treg",17,138,0.0121143529991215,0.0781076779130928,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","cDC2",1,812,1.09403021582595,0.588271500484665,TRUE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","CD14 monocyte",2,983,1.39217368109523,0.760516716291533,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","CD16 monocyte",3,236,1.29145103598283,0.702326630762225,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","CD56bright NK cell",4,85,0.479633790137703,0.233318743636345,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","CD56dim NK cell",5,1146,0.216505986468612,0.0813029840863717,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","cDC1",6,238,0.442496637199565,0.211863646787232,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","Intermediate monocyte",7,31,1.80670116590482,1,FALSE,TRUE
+"cDC2_identity_module","MeanExpr","AIFI_L2","Memory B cell",8,1250,0.753215950726349,0.391374256437673,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","Memory CD4 T cell",9,539,0.137522446317544,0.0356721435572195,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","Memory CD8 T cell",10,875,0.230478689022674,0.0893753769012065,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","Naive B cell",11,1250,0.732544317189,0.379431717376805,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","Naive CD4 T cell",12,573,0.0757766588138869,0,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","Naive CD8 T cell",13,375,0.090816848656384,0.00868910791942871,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","pDC",14,200,0.486573633714919,0.237328071338845,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","Proliferating NK cell",15,19,0.272280683166537,0.113525473553381,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","Proliferating T cell",16,1250,0.338767049618604,0.151936372572776,FALSE,FALSE
+"cDC2_identity_module","MeanExpr","AIFI_L2","Treg",17,138,0.179639646761188,0.0600043430674267,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","cDC2",1,812,0.799137785496468,0.637931610299135,TRUE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","CD14 monocyte",2,983,1.01993257447328,0.771049763783315,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","CD16 monocyte",3,236,0.918990141390899,0.710191125033747,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","CD56bright NK cell",4,85,0.200630246887871,0.277088771774054,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","CD56dim NK cell",5,1146,-0.0904149284764905,0.101616350053754,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","cDC1",6,238,0.174077652279453,0.261080095206701,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","Intermediate monocyte",7,31,1.3996780694982,1,FALSE,TRUE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","Memory B cell",8,1250,0.40109681636273,0.397950951934493,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","Memory CD4 T cell",9,539,-0.210090872903878,0.0294631945717989,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","Memory CD8 T cell",10,875,-0.124382289763793,0.0811372779060384,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","Naive B cell",11,1250,0.381997789806222,0.386436064466679,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","Naive CD4 T cell",12,573,-0.258959638416285,0,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","Naive CD8 T cell",13,375,-0.248346154359724,0.00639891641551169,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","pDC",14,200,0.175838904117746,0.262141961719134,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","Proliferating NK cell",15,19,-0.0975129787981482,0.0973369041640409,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","Proliferating T cell",16,1250,0.00255145343335677,0.157666192322648,FALSE,FALSE
+"cDC2_identity_module","AddModuleScore","AIFI_L2","Treg",17,138,-0.121262313938037,0.0830183251117474,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","cDC2",1,812,0.299746603186729,0.646270568233228,TRUE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","CD14 monocyte",2,983,0.377643439230867,0.833168137131148,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","CD16 monocyte",3,236,0.354522673861532,0.77769457673982,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","CD56bright NK cell",4,85,0.13076944681616,0.240844349034177,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","CD56dim NK cell",5,1146,0.0654337353694452,0.0840846364228978,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","cDC1",6,238,0.12938022802704,0.237511201918847,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","Intermediate monocyte",7,31,0.447177111313734,1,FALSE,TRUE
+"cDC2_identity_module","UCell","AIFI_L2","Memory B cell",8,1250,0.171866195569137,0.339447614861147,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","Memory CD4 T cell",9,539,0.0494984593601313,0.0458511920738796,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","Memory CD8 T cell",10,875,0.0755245007093747,0.108295369568511,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","Naive B cell",11,1250,0.16682089381207,0.327342442422336,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","Naive CD4 T cell",12,573,0.0303881904975222,0,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","Naive CD8 T cell",13,375,0.0347066462948816,0.0103612538186054,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","pDC",14,200,0.129739304812834,0.238372733422831,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","Proliferating NK cell",15,19,0.0713230268183828,0.0982147899725756,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","Proliferating T cell",16,1250,0.097468449197861,0.160945397898229,FALSE,FALSE
+"cDC2_identity_module","UCell","AIFI_L2","Treg",17,138,0.0555854258699527,0.0604556266109136,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","cDC2",1,812,2.43052937380323,0.686969432515272,TRUE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","CD14 monocyte",2,983,2.86018870053872,0.811605138904543,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","CD16 monocyte",3,236,2.62133610666853,0.742318706823323,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","CD56bright NK cell",4,85,1.10201168935209,0.301592624078978,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","CD56dim NK cell",5,1146,0.430298595895967,0.106741888427737,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","cDC1",6,238,1.06165835616862,0.289886917083865,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","Intermediate monocyte",7,31,3.50964632005815,1,FALSE,TRUE
+"cDC2_identity_module","VISION","AIFI_L2","Memory B cell",8,1250,1.48198014136506,0.411813986622402,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","Memory CD4 T cell",9,539,0.229311712591882,0.0484395530265449,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","Memory CD8 T cell",10,875,0.438029916795679,0.108984592313579,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","Naive B cell",11,1250,1.40244259532076,0.388741711406079,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","Naive CD4 T cell",12,573,0.0623250091527408,0,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","Naive CD8 T cell",13,375,0.0934011274000729,0.00901456970344613,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","pDC",14,200,1.0476145059533,0.28581307280051,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","Proliferating NK cell",15,19,0.387676499581814,0.0943780579430882,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","Proliferating T cell",16,1250,0.66223193338846,0.174021180543266,FALSE,FALSE
+"cDC2_identity_module","VISION","AIFI_L2","Treg",17,138,0.308901604498233,0.071527012746233,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","cDC2",1,812,0.165881554156448,0.648917873488887,TRUE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","CD14 monocyte",2,983,0.196707611671882,0.773975198640138,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","CD16 monocyte",3,236,0.180192314927038,0.706974777520595,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","CD56bright NK cell",4,85,0.0626915975819051,0.230289576788121,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","CD56dim NK cell",5,1146,0.0297352990271024,0.0965901394829732,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","cDC1",6,238,0.0648496357247927,0.239044458192879,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","Intermediate monocyte",7,31,0.252421689341518,1,FALSE,TRUE
+"cDC2_identity_module","singscore","AIFI_L2","Memory B cell",8,1250,0.0901182135050511,0.341555807430234,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","Memory CD4 T cell",9,539,0.0207680989809048,0.0602113696285351,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","Memory CD8 T cell",10,875,0.0330018627407246,0.109842165638351,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","Naive B cell",11,1250,0.0825761682519053,0.310958706096213,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","Naive CD4 T cell",12,573,0.00592627231455437,0,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","Naive CD8 T cell",13,375,0.0070754978661873,0.00466225930483413,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","pDC",14,200,0.0656810020339441,0.242417203695326,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","Proliferating NK cell",15,19,0.0277740638593589,0.0886336622737886,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","Proliferating T cell",16,1250,0.0420584442437695,0.146583544493497,FALSE,FALSE
+"cDC2_identity_module","singscore","AIFI_L2","Treg",17,138,0.0209368484153302,0.060895964240722,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","cDC2",1,812,0.229005032399749,0.697346496176866,TRUE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","CD14 monocyte",2,983,0.209673808656989,0.640331975535071,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","CD16 monocyte",3,236,0.191067804013003,0.585456378937975,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","CD56bright NK cell",4,85,0.0736818623834051,0.239244298360093,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","CD56dim NK cell",5,1146,0.0269939395598227,0.101545331395071,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","cDC1",6,238,0.0739149114235825,0.239931641256153,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","Intermediate monocyte",7,31,0.331622094388098,1,FALSE,TRUE
+"cDC2_identity_module","GSVA","AIFI_L2","Memory B cell",8,1250,0.0915422141962667,0.291920704709459,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","Memory CD4 T cell",9,539,0.0139267555929257,0.0630056486556457,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","Memory CD8 T cell",10,875,0.0266890978262715,0.100646246808326,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","Naive B cell",11,1250,0.0669684303712925,0.21944404602608,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","Naive CD4 T cell",12,573,-0.00639795396969934,0.0030609918497976,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","Naive CD8 T cell",13,375,-0.0074358074438163,0,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","pDC",14,200,0.0795158481572471,0.256450757027834,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","Proliferating NK cell",15,19,3.44705959262775e-05,0.0220324552218987,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","Proliferating T cell",16,1250,0.0187776428942342,0.0773126070692364,FALSE,FALSE
+"cDC2_identity_module","GSVA","AIFI_L2","Treg",17,138,0.0138940052567974,0.0629090564926217,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","cDC2",1,812,0.30863568034845,0.651365840802554,TRUE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","CD14 monocyte",2,983,0.383059690133796,0.829631152401602,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","CD16 monocyte",3,236,0.361604008768285,0.77823908504022,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","CD56bright NK cell",4,85,0.142197802197802,0.252702824714271,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","CD56dim NK cell",5,1146,0.0747777192602001,0.091213782030739,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","cDC1",6,238,0.138501317686838,0.243848760480583,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","Intermediate monocyte",7,31,0.454187004062935,1,FALSE,TRUE
+"cDC2_identity_module","AUCell","AIFI_L2","Memory B cell",8,1250,0.178748469991547,0.340251402145102,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","Memory CD4 T cell",9,539,0.0561926299759895,0.046697546720366,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","Memory CD8 T cell",10,875,0.081687332447772,0.107764144628293,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","Naive B cell",11,1250,0.172246356720203,0.324677110304182,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","Naive CD4 T cell",12,573,0.0366968646871989,0,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","Naive CD8 T cell",13,375,0.0388772048464356,0.00522249498514355,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","pDC",14,200,0.138754860524091,0.244456063056956,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","Proliferating NK cell",15,19,0.0799572896738889,0.103620231729009,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","Proliferating T cell",16,1250,0.106917193575655,0.1681963770293,FALSE,FALSE
+"cDC2_identity_module","AUCell","AIFI_L2","Treg",17,138,0.0629889619856175,0.0629765707466351,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","cDC2",1,812,0.520433585807078,0.658268365256092,TRUE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","CD14 monocyte",2,983,0.548664432037631,0.779712646839026,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","CD16 monocyte",3,236,0.532171452491711,0.708762664123006,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","CD56bright NK cell",4,85,0.413671699495964,0.19899695420431,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","CD56dim NK cell",5,1146,0.385194669097652,0.0764936303544063,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","cDC1",6,238,0.420494078551492,0.228345664346351,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","Intermediate monocyte",7,31,0.599872264243187,1,FALSE,TRUE
+"cDC2_identity_module","ssGSEA","AIFI_L2","Memory B cell",8,1250,0.433580002745918,0.284639076511972,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","Memory CD4 T cell",9,539,0.374530081170324,0.0306163934967068,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","Memory CD8 T cell",10,875,0.381088232662637,0.0588284417644649,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","Naive B cell",11,1250,0.42207721313689,0.235156039097526,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","Naive CD4 T cell",12,573,0.369246145748474,0.00788580526011866,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","Naive CD8 T cell",13,375,0.367413017396931,0,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","pDC",14,200,0.416077983904887,0.209348378987659,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","Proliferating NK cell",15,19,0.384422065928852,0.0731700234027261,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","Proliferating T cell",16,1250,0.393712651659921,0.113136537349207,FALSE,FALSE
+"cDC2_identity_module","ssGSEA","AIFI_L2","Treg",17,138,0.37933922410937,0.0513045055175913,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","cDC2",1,812,0.410050641266665,0.745801843568755,TRUE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","CD14 monocyte",2,983,0.491117254702345,0.941495915705021,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","CD16 monocyte",3,236,0.46657060043224,0.882240514154922,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","CD56bright NK cell",4,85,0.296584937471823,0.471896660135413,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","CD56dim NK cell",5,1146,0.192624053363535,0.220936025518809,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","cDC1",6,238,0.268638576835537,0.404434398144629,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","Intermediate monocyte",7,31,0.515352674478612,1,FALSE,TRUE
+"cDC2_identity_module","JASMINE","AIFI_L2","Memory B cell",8,1250,0.44653078013391,0.833864569078955,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","Memory CD4 T cell",9,539,0.164698286974866,0.153523477855636,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","Memory CD8 T cell",10,875,0.237989820738541,0.330448577936521,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","Naive B cell",11,1250,0.458417058410764,0.862557937408542,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","Naive CD4 T cell",12,573,0.101100916360809,0,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","Naive CD8 T cell",13,375,0.116343601261138,0.036795703582734,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","pDC",14,200,0.290033612424726,0.456081820684003,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","Proliferating NK cell",15,19,0.1811675684773,0.193280174549608,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","Proliferating T cell",16,1250,0.273839839028983,0.416990198069482,FALSE,FALSE
+"cDC2_identity_module","JASMINE","AIFI_L2","Treg",17,138,0.170746072805238,0.168122778188967,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","pDC",1,200,0.390913892716596,1,TRUE,TRUE
+"pDC_identity_module","MeanExpr","AIFI_L2","CD14 monocyte",2,983,0.0984970972150123,0.191640523046245,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","CD16 monocyte",3,236,0.128361731160515,0.274198571171325,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","CD56bright NK cell",4,85,0.192519153540861,0.451555895360307,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","CD56dim NK cell",5,1146,0.339968686620963,0.859166638899357,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","cDC1",6,238,0.0629796174887816,0.0934556999584888,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","cDC2",7,812,0.0948411431375196,0.181533972494729,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","Intermediate monocyte",8,31,0.147939952306554,0.328320772251295,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","Memory B cell",9,1250,0.220498705819554,0.528902807690048,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","Memory CD4 T cell",10,539,0.0563693393344596,0.0751821907977689,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","Memory CD8 T cell",11,875,0.169628175723336,0.388275881557428,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","Naive B cell",12,1250,0.223802587936663,0.538036087519347,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","Naive CD4 T cell",13,573,0.0294829529052159,0.000857235441357991,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","Naive CD8 T cell",14,375,0.030406481161728,0.00341024480973446,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","Proliferating NK cell",15,19,0.329913563584343,0.831370171242138,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","Proliferating T cell",16,1250,0.0822885109032215,0.146833369166166,FALSE,FALSE
+"pDC_identity_module","MeanExpr","AIFI_L2","Treg",17,138,0.029172855667664,0,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","pDC",1,200,0.198705315544825,1,TRUE,TRUE
+"pDC_identity_module","AddModuleScore","AIFI_L2","CD14 monocyte",2,983,-0.154145357677192,0.0430711175503821,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","CD16 monocyte",3,236,-0.1289566459379,0.111382750783004,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","CD56bright NK cell",4,85,0.0121178091717242,0.493975816108685,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","CD56dim NK cell",5,1146,0.139870266749245,0.840439705049398,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","cDC1",6,238,-0.11049076982564,0.161462094631782,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","cDC2",7,812,-0.105684410203619,0.17449691273133,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","Intermediate monocyte",8,31,-0.135379103861655,0.0939650839058578,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","Memory B cell",9,1250,0.0102155827696659,0.488816989661038,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","Memory CD4 T cell",10,539,-0.158721001653239,0.0306619988812769,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","Memory CD8 T cell",11,875,-0.0506163365559041,0.323841193962738,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","Naive B cell",12,1250,0.00741663510542369,0.481226260597321,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","Naive CD4 T cell",13,573,-0.170027073761645,0,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","Naive CD8 T cell",14,375,-0.1698115777136,0.000584423973303901,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","Proliferating NK cell",15,19,0.0932329340233552,0.713959541986946,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","Proliferating T cell",16,1250,-0.135541150134261,0.0935256153988718,FALSE,FALSE
+"pDC_identity_module","AddModuleScore","AIFI_L2","Treg",17,138,-0.160221503330127,0.0265926474480859,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","pDC",1,200,0.128489531128188,1,TRUE,TRUE
+"pDC_identity_module","UCell","AIFI_L2","CD14 monocyte",2,983,0.0250844147817724,0.124772494240854,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","CD16 monocyte",3,236,0.0297386462952161,0.164166206879699,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","CD56bright NK cell",4,85,0.060977575126275,0.428574494684337,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","CD56dim NK cell",5,1146,0.103285064802165,0.786667788055922,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","cDC1",6,238,0.0207903408607011,0.0884271784549892,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","cDC2",7,812,0.028230005206456,0.151396972398324,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","Intermediate monocyte",8,31,0.041349169567701,0.262438417031201,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","Memory B cell",9,1250,0.0770374429223744,0.564506240913535,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","Memory CD4 T cell",10,539,0.0179516997091337,0.0644007385396909,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","Memory CD8 T cell",11,875,0.0565204524843683,0.390849124116889,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","Naive B cell",12,1250,0.0774806103129525,0.568257237997568,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","Naive CD4 T cell",13,573,0.0107690681009227,0.00360648609495455,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","Naive CD8 T cell",14,375,0.0103879422355867,0.000380612441074545,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","Proliferating NK cell",15,19,0.0936952303913811,0.705498817423218,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","Proliferating T cell",16,1250,0.0234278204699855,0.11075097423499,FALSE,FALSE
+"pDC_identity_module","UCell","AIFI_L2","Treg",17,138,0.0103429741861445,0,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","pDC",1,200,0.930841911233777,1,TRUE,TRUE
+"pDC_identity_module","VISION","AIFI_L2","CD14 monocyte",2,983,0.095984182109088,0.173234587496008,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","CD16 monocyte",3,236,0.184501743911707,0.260894144261829,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","CD56bright NK cell",4,85,0.38701574922314,0.461445171458627,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","CD56dim NK cell",5,1146,0.671752968358208,0.743422418863717,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","cDC1",6,238,0.0427308794210283,0.120497471664003,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","cDC2",7,812,0.118555817035196,0.195587434465682,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","Intermediate monocyte",8,31,0.207468145183491,0.283637931087767,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","Memory B cell",9,1250,0.51142068634791,0.584644245470113,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","Memory CD4 T cell",10,539,-0.0135530885951473,0.0647590668904815,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","Memory CD8 T cell",11,875,0.277670977449169,0.35316028388186,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","Naive B cell",12,1250,0.504482049497922,0.577772865164979,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","Naive CD4 T cell",13,573,-0.0781788748059368,0.000759701572300289,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","Naive CD8 T cell",14,375,-0.0789460122791193,0,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","Proliferating NK cell",15,19,0.500951394283589,0.57427643276356,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","Proliferating T cell",16,1250,0.0399193153814256,0.117713160251542,FALSE,FALSE
+"pDC_identity_module","VISION","AIFI_L2","Treg",17,138,-0.0786901239863548,0.000253407955082622,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","pDC",1,200,0.0720505710628661,1,TRUE,TRUE
+"pDC_identity_module","singscore","AIFI_L2","CD14 monocyte",2,983,0.0176623206933565,0.30744415036785,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","CD16 monocyte",3,236,0.0337418969400075,0.512194340226269,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","CD56bright NK cell",4,85,0.0322118550565995,0.49271146572052,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","CD56dim NK cell",5,1146,0.0494164944276523,0.711787710245457,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","cDC1",6,238,0.00437448055577275,0.138242689505643,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","cDC2",7,812,0.0164232501499319,0.291666375809457,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","Intermediate monocyte",8,31,0.0282689617168729,0.442504411285944,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","Memory B cell",9,1250,0.0589026239354108,0.832579874662081,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","Memory CD4 T cell",10,539,-0.00248665436019065,0.0508760415829205,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","Memory CD8 T cell",11,875,0.0232568784240915,0.378682766359392,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","Naive B cell",12,1250,0.0564423886181263,0.801252329670633,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","Naive CD4 T cell",13,573,-0.00648208503757383,0,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","Naive CD8 T cell",14,375,-0.00621426672574213,0.00341027955923422,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","Proliferating NK cell",15,19,0.0331971747416096,0.505258089430151,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","Proliferating T cell",16,1250,0.00305471569930587,0.12143738936682,FALSE,FALSE
+"pDC_identity_module","singscore","AIFI_L2","Treg",17,138,-0.00594621706524771,0.00682350500969648,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","pDC",1,200,0.0716601537432823,1,TRUE,TRUE
+"pDC_identity_module","GSVA","AIFI_L2","CD14 monocyte",2,983,-0.0234241791597203,0.121789406697119,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","CD16 monocyte",3,236,-0.00890010278358664,0.255935562452058,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","CD56bright NK cell",4,85,0.0137077289027296,0.464744276488948,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","CD56dim NK cell",5,1146,0.0280402811596478,0.597121491922882,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","cDC1",6,238,-0.0201674172893633,0.15186925988734,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","cDC2",7,812,-0.00874881062996879,0.257332915390595,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","Intermediate monocyte",8,31,-0.0236596119717311,0.119614920289039,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","Memory B cell",9,1250,0.040022244888816,0.707788382610971,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","Memory CD4 T cell",10,539,-0.0338452220186359,0.0255393731474378,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","Memory CD8 T cell",11,875,-0.00319267600791484,0.308650058119906,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","Naive B cell",12,1250,0.0383782203209703,0.692603969500504,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","Naive CD4 T cell",13,573,-0.0366103836746255,0,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","Naive CD8 T cell",14,375,-0.0358603534872908,0.0069273710579239,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","Proliferating NK cell",15,19,0.0129072610043833,0.457351056528687,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","Proliferating T cell",16,1250,-0.0321067949895167,0.0415956990009726,FALSE,FALSE
+"pDC_identity_module","GSVA","AIFI_L2","Treg",17,138,-0.0277299645376126,0.0820206433698194,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","pDC",1,200,0.1364606132308,1,TRUE,TRUE
+"pDC_identity_module","AUCell","AIFI_L2","CD14 monocyte",2,983,0.0310666322052432,0.132587159982405,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","CD16 monocyte",3,236,0.0379835304301038,0.189514569640496,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","CD56bright NK cell",4,85,0.0735099837036264,0.481904148531782,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","CD56dim NK cell",5,1146,0.112501180759124,0.802809238599434,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","cDC1",6,238,0.0319560536429893,0.13990727036993,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","cDC2",7,812,0.0365192768047463,0.177463479214664,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","Intermediate monocyte",8,31,0.0460225230812287,0.25567703336508,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","Memory B cell",9,1250,0.0876401064773736,0.598197790784477,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","Memory CD4 T cell",10,539,0.022017249802774,0.0581089932621654,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","Memory CD8 T cell",11,875,0.062759792115604,0.393427993391209,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","Naive B cell",12,1250,0.0869670906043577,0.592658740033105,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","Naive CD4 T cell",13,573,0.0153361898670994,0.00312257831949467,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","Naive CD8 T cell",14,375,0.0149567846462256,0,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","Proliferating NK cell",15,19,0.0988288526699772,0.690283335108009,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","Proliferating T cell",16,1250,0.030353780932663,0.126720256191105,FALSE,FALSE
+"pDC_identity_module","AUCell","AIFI_L2","Treg",17,138,0.0161216345391339,0.00958693982303135,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","pDC",1,200,0.167165173076795,0.579121051310591,TRUE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","CD14 monocyte",2,983,0.133786027867145,0.347893473074039,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","CD16 monocyte",3,236,0.160810903237905,0.53510307490407,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","CD56bright NK cell",4,85,0.134417365552664,0.352266942890454,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","CD56dim NK cell",5,1146,0.121915601766072,0.265663390106142,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","cDC1",6,238,0.100539253664615,0.117582869409875,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","cDC2",7,812,0.127712255406025,0.305818588048566,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","Intermediate monocyte",8,31,0.152619337717265,0.478357587702202,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","Memory B cell",9,1250,0.22792167820966,1,FALSE,TRUE
+"pDC_identity_module","ssGSEA","AIFI_L2","Memory CD4 T cell",10,539,0.0867794782234357,0.0222646839872338,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","Memory CD8 T cell",11,875,0.101840092769483,0.126594180934023,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","Naive B cell",12,1250,0.213617886842362,0.900913249375098,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","Naive CD4 T cell",13,573,0.0871308807650683,0.0246989571891847,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","Naive CD8 T cell",14,375,0.0882859423248692,0.0327004229400114,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","Proliferating NK cell",15,19,0.109885081809165,0.182324287888572,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","Proliferating T cell",16,1250,0.0979847717348951,0.0998871894711489,FALSE,FALSE
+"pDC_identity_module","ssGSEA","AIFI_L2","Treg",17,138,0.0835654320204497,0,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","pDC",1,200,0.289223035691311,1,TRUE,TRUE
+"pDC_identity_module","JASMINE","AIFI_L2","CD14 monocyte",2,983,0.0980636564837682,0.284965351912348,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","CD16 monocyte",3,236,0.136837387934151,0.429999100910712,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","CD56bright NK cell",4,85,0.127625592206463,0.395542234898129,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","CD56dim NK cell",5,1146,0.274871223256204,0.946316821091915,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","cDC1",6,238,0.0533368445693509,0.117664012318722,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","cDC2",7,812,0.0873616391316232,0.244934288603073,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","Intermediate monocyte",8,31,0.163055998243761,0.528070222891733,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","Memory B cell",9,1250,0.174762620589475,0.57185902689373,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","Memory CD4 T cell",10,539,0.0542294412131385,0.121002784027024,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","Memory CD8 T cell",11,875,0.158913585642704,0.512575463760845,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","Naive B cell",12,1250,0.163672798668523,0.530377374528697,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","Naive CD4 T cell",13,573,0.0300154101627032,0.0304298221210658,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","Naive CD8 T cell",14,375,0.0300435129433619,0.0305349410117103,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","Proliferating NK cell",15,19,0.267191118351204,0.91758926856068,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","Proliferating T cell",16,1250,0.0759567258238296,0.202274031976823,FALSE,FALSE
+"pDC_identity_module","JASMINE","AIFI_L2","Treg",17,138,0.0218802157051811,0,FALSE,FALSE

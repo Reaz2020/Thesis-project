@@ -1,0 +1,11 @@
+Dataset reference:
+Hoffmann et al. (2026). PBMCpedia.
+https://doi.org/10.1093/nar/gkaf1245
+
+Targets selected before examining score results.
+Identity modules: 9
+Functional/shared modules: 5
+Matched original WuImmune modules: 10
+Functional capacity is not measured activity.
+Proliferation modules represent related programs.
+Original module references require review.

@@ -1,0 +1,65 @@
+
+===== FUNCTIONAL MODULE RECOGNITION =====
+Completed module: Proliferating_module 
+Completed module: Cytotoxic_module 
+Completed module: Cycling_centrosome_module 
+Completed module: Antigen_cross_presentation_module 
+Completed module: MHCII_antigen_presentation_module 
+
+===== VALIDATION =====
+Biological comparisons: 45
+Validation: PASS
+Heatmap saved: MeanExpr 
+Heatmap saved: AddModuleScore 
+Heatmap saved: UCell 
+Heatmap saved: VISION 
+Heatmap saved: singscore 
+Heatmap saved: GSVA 
+Heatmap saved: AUCell 
+Heatmap saved: ssGSEA 
+Heatmap saved: JASMINE 
+
+===== METHOD RECOGNITION SUMMARY =====
+         Method Modules Target_highest Target_strict_highest Valid_margins
+       MeanExpr       5              3                     3             5
+ AddModuleScore       5              3                     3             5
+          UCell       5              3                     3             5
+         VISION       5              3                     3             5
+      singscore       5              3                     3             5
+           GSVA       5              3                     3             5
+         AUCell       5              3                     3             5
+         ssGSEA       5              3                     3             5
+        JASMINE       5              3                     3             5
+ Mean_relative_margin
+            0.1979183
+            0.2271469
+            0.1937959
+            0.2157696
+            0.2137908
+            0.2272821
+            0.1986565
+            0.1735460
+            0.1829702
+
+===== MODULE RECOGNITION SUMMARY =====
+                            Module Methods Target_highest Target_strict_highest
+              Proliferating_module       9              9                     9
+                  Cytotoxic_module       9              9                     9
+         Cycling_centrosome_module       9              9                     9
+ Antigen_cross_presentation_module       9              0                     0
+ MHCII_antigen_presentation_module       9              0                     0
+
+===== FINAL SUMMARY =====
+Available cells: 10000 
+Functional/shared modules: 5 
+Scoring methods: 9 
+Biological comparisons: 45 
+Undefined margins: 0 
+Individual heatmaps: 9
+Combined heatmaps: 1
+Total figure files: 20
+Results directory: PBMCpedia/results/functional_recognition 
+Figures directory: PBMCpedia/figures/functional_recognition 
+Runtime: 3.380895 seconds
+
+FUNCTIONAL RECOGNITION COMPLETED

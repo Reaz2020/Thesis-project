@@ -1,0 +1,70 @@
+
+===== FINAL TWO-STAGE RANKING =====
+Input validation: PASS
+
+===== FINAL RANKING =====
+ Overall_rank         Method Biological_margin Biological_rank
+            1         VISION          0.227295               2
+            2      singscore          0.226222               3
+            3           GSVA          0.255402               1
+            3       MeanExpr          0.197535               7
+            5 AddModuleScore          0.211321               4
+            5         AUCell          0.208439               5
+            5          UCell          0.205552               6
+            8         ssGSEA          0.157989               8
+            9        JASMINE          0.128299               9
+ Combined_agreement Agreement_rank Mean_rank
+           0.895682              1       1.5
+           0.867190              3       3.0
+           0.773317              8       4.5
+           0.877104              2       4.5
+           0.847975              6       5.0
+           0.856786              5       5.0
+           0.865478              4       5.0
+           0.827676              7       7.5
+           0.751092              9       9.0
+
+===== SUPPLEMENTARY AUROC =====
+         Method Overall_rank     AUROC AUROC_rank WuImmune_shortlisted
+         VISION            1 0.7417077          2                 TRUE
+      singscore            2 0.7336312          4                FALSE
+           GSVA            3 0.7343197          3                FALSE
+       MeanExpr            3 0.7034866          7                 TRUE
+ AddModuleScore            5 0.7431243          1                 TRUE
+         AUCell            5 0.7078027          6                FALSE
+          UCell            5 0.7020614          8                 TRUE
+         ssGSEA            8 0.7267846          5                FALSE
+        JASMINE            9 0.6735597          9                FALSE
+ PBMCpedia_shortlisted
+                  TRUE
+                  TRUE
+                  TRUE
+                  TRUE
+                 FALSE
+                 FALSE
+                 FALSE
+                 FALSE
+                 FALSE
+
+===== ORIGINAL WUIMMUNE SHORTLIST =====
+[1] "VISION"         "AddModuleScore" "UCell"          "MeanExpr"      
+
+===== PBMCPEDIA SHORTLIST =====
+[1] "VISION"    "singscore" "GSVA"      "MeanExpr" 
+
+===== SHARED SHORTLIST =====
+[1] "VISION"   "MeanExpr"
+Original methods retained: 2 out of 4
+PBMCpedia shortlist size including ties: 4 
+
+===== FINAL SUMMARY =====
+Methods: 9 
+Biological modules: 14
+Agreement modules: 62
+Ranking stages: 2
+AUROC included in final ranking: NO
+Ranking validation: PASS
+Results directory: PBMCpedia/results/final_ranking 
+Runtime: 0.03175592 seconds
+
+FINAL TWO-STAGE RANKING COMPLETED

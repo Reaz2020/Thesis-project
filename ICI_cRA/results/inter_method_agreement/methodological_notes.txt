@@ -1,0 +1,14 @@
+Inter-method agreement analysis.
+All 7788 cells from the joint RA and ICI dataset.
+Four scoring methods and 61 modules.
+Six unique method pairs.
+Correlations calculated across individual cells.
+Module-level correlations averaged equally.
+Spearman and Pearson weighted equally.
+Self-correlations excluded from method ranking.
+Th2_module excluded before scoring.
+GSVA internally removed CR2 from Naive_B_cell_module.
+Naive B cell module agreement therefore compares slightly different gene sets.
+No additional score normalization performed.
+Agreement does not establish biological accuracy.
+Pooled agreement does not establish agreement within each disease separately.

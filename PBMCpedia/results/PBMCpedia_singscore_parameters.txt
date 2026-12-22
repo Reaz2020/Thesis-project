@@ -1,0 +1,13 @@
+Method: singscore
+Input: Normalized RNA data layer
+Cells: 10000
+Modules: 62
+Unique module genes: 326
+Background gene features: 33861
+Ranking: Within each cell
+tiesMethod: average
+centerScore: TRUE
+knownDirection: TRUE
+Batch size: 128
+Random seed: 123
+singscore version: 1.32.0

@@ -1,0 +1,16 @@
+Cell-level AUROC using original validated scores.
+All 10000 selected cells included in each evaluation.
+Positive class: predefined Script 16 target population.
+Negative class: all remaining cells.
+Higher module score predicts target membership.
+Mann-Whitney rank-based AUROC with average ties.
+Every AUROC verified by ROC trapezoidal integration.
+No threshold-based classification accuracy calculated.
+Functional annotations are biological proxies.
+Marker overlap may inflate apparent discrimination.
+Identity and functional groups receive equal weights.
+Matched ranking contains nine identity and one state module.
+Matched ranking gives the single state module 50% weight.
+Overall module mean also saved for sensitivity analysis.
+AUROC is supplementary to the original two-stage ranking.
+No original scores or module definitions modified.

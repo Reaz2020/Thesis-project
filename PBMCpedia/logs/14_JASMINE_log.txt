@@ -1,0 +1,65 @@
+
+===== PBMCPEDIA JASMINE SCORING =====
+Original JASMINE implementation loaded.
+JASMINE source MD5: 13fa3ee79e14fa69eb554c7256856c04 
+Cells: 10000 
+Gene features: 33861 
+Modules: 62 
+Input validation: PASS
+           used  (Mb) gc trigger  (Mb) limit (Mb) max used  (Mb)
+Ncells  3542001 189.2    6622488 353.7         NA  4749404 253.7
+Vcells 28291329 215.9   89375918 681.9      16384 72934037 556.5
+
+===== JASMINE CONFIGURATION =====
+Batch size: 500 
+Total batches: 20 
+Rank component: TRUE
+Odds ratio component: TRUE
+Global component normalization: TRUE
+Component weights: 0.5 and 0.5
+
+Starting JASMINE scoring...
+Completed batch: 1 / 20 | Cells completed: 500 | Runtime: 41.83 seconds | Validation: PASS
+Completed batch: 2 / 20 | Cells completed: 1000 | Runtime: 36.96 seconds | Validation: PASS
+Completed batch: 3 / 20 | Cells completed: 1500 | Runtime: 40.77 seconds | Validation: PASS
+Completed batch: 4 / 20 | Cells completed: 2000 | Runtime: 37.99 seconds | Validation: PASS
+Completed batch: 5 / 20 | Cells completed: 2500 | Runtime: 36.12 seconds | Validation: PASS
+Completed batch: 6 / 20 | Cells completed: 3000 | Runtime: 36.93 seconds | Validation: PASS
+Completed batch: 7 / 20 | Cells completed: 3500 | Runtime: 40.79 seconds | Validation: PASS
+Completed batch: 8 / 20 | Cells completed: 4000 | Runtime: 38.25 seconds | Validation: PASS
+Completed batch: 9 / 20 | Cells completed: 4500 | Runtime: 36.15 seconds | Validation: PASS
+Completed batch: 10 / 20 | Cells completed: 5000 | Runtime: 37.42 seconds | Validation: PASS
+Completed batch: 11 / 20 | Cells completed: 5500 | Runtime: 38.1 seconds | Validation: PASS
+Completed batch: 12 / 20 | Cells completed: 6000 | Runtime: 41.69 seconds | Validation: PASS
+Completed batch: 13 / 20 | Cells completed: 6500 | Runtime: 38.86 seconds | Validation: PASS
+Completed batch: 14 / 20 | Cells completed: 7000 | Runtime: 45.56 seconds | Validation: PASS
+Completed batch: 15 / 20 | Cells completed: 7500 | Runtime: 43.76 seconds | Validation: PASS
+Completed batch: 16 / 20 | Cells completed: 8000 | Runtime: 43.39 seconds | Validation: PASS
+Completed batch: 17 / 20 | Cells completed: 8500 | Runtime: 87.81 seconds | Validation: PASS
+Completed batch: 18 / 20 | Cells completed: 9000 | Runtime: 618.25 seconds | Validation: PASS
+Completed batch: 19 / 20 | Cells completed: 9500 | Runtime: 38.62 seconds | Validation: PASS
+Completed batch: 20 / 20 | Cells completed: 10000 | Runtime: 37.56 seconds | Validation: PASS
+
+Raw rank component validation: PASS
+Raw odds-ratio validation: PASS
+
+Starting global component normalization...
+Global component normalization: PASS
+Score quality validation: PASS
+Constant rank components: 0 
+Constant odds-ratio components: 0 
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Modules: 62 
+Total scores: 620000 
+Batches completed: 20 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: 0 
+Maximum score: 0.9536131 
+Scoring runtime: 1419.774 seconds
+Total runtime: 1422.304 seconds
+
+JASMINE SCORING COMPLETED

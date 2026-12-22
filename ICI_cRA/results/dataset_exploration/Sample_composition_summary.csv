@@ -1,0 +1,5 @@
+"ACPA_group","Cells","Unique_sample_identifiers","Minimum_cells_per_sample","Median_cells_per_sample","Maximum_cells_per_sample"
+"RA_ACPAneg",2387,8,29,219.5,588
+"RA_ACPApos",1697,8,34,132,466
+"ICI_ACPApos",965,1,965,965,965
+"ICI_ACPAneg",2739,4,611,701,726

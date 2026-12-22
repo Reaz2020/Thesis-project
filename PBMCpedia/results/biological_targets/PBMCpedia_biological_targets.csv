@@ -1,0 +1,68 @@
+"Module","Group","Target_population","Target_cells","Other_cells","Available_genes","Reference_type","Biological_rationale","Cross_dataset_matched","Supporting_reference","Reference_URL","Original_genes","Original_description","Original_module_references"
+"B_cell_identity_module","Identity","Naive B cell; Memory B cell",2500,7500,7,"Identity annotation","B lineage identity",TRUE,"Dominguez Conde et al. (2022). Cross-tissue immune cell analysis reveals tissue-specific features in humans.","https://pubmed.ncbi.nlm.nih.gov/35549406/","CD79A, MS4A1, CD19, CD22, PAX5, IGHM, TNFRSF13C","Core mature B-cell identity and BCR-support program. CD79A, CD19, CD22 and MS4A1 are canonical B-cell markers, PAX5 maintains B-cell fate, and IGHM/TNFRSF13C support mature B-cell biology.","Human B-cell trajectory review
+https://www.cell.com/trends/immunology/fulltext/S1471-4906(22)00003-5
+
+CD27 and human memory B cells
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10361737/"
+"Naive_B_cell_module","Identity","Naive B cell",1250,8750,7,"Identity annotation","Naive B lymphocyte identity",TRUE,"Dominguez Conde et al. (2022). Cross-tissue immune cell analysis reveals tissue-specific features in humans.","https://pubmed.ncbi.nlm.nih.gov/35549406/","IGHD, IGHM, TCL1A, FCER2, CR2, MS4A1, CD19","Naive mature B-cell program. IGHD/IGHM identify unswitched BCRs, TCL1A is enriched in naive/transitional cells, FCER2/CR2 mark mature naive B cells, and MS4A1/CD19 confirm B-cell identity.","Human B-cell trajectory review
+https://www.cell.com/trends/immunology/fulltext/S1471-4906(22)00003-5
+
+CD27 and human memory B cells
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10361737/"
+"Memory_B_cell_module","Identity","Memory B cell",1250,8750,6,"Identity annotation","Memory B lymphocyte identity",TRUE,"Dominguez Conde et al. (2022). Cross-tissue immune cell analysis reveals tissue-specific features in humans.","https://pubmed.ncbi.nlm.nih.gov/35549406/","CD27, TNFRSF13B, BANK1, CD80, IGHG1, IGHA1","Memory B-cell program. CD27 is a classic human memory marker, TNFRSF13B supports memory/plasma-lineage survival, BANK1/CD80 mature B-cell activation, and IGHG1/IGHA1 class-switched memory.","Human B-cell trajectory review
+https://www.cell.com/trends/immunology/fulltext/S1471-4906(22)00003-5
+
+CD27 and human memory B cells
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10361737/"
+"CD4_identity_module","Identity","Naive CD4 T cell; Memory CD4 T cell; Treg",1250,8750,4,"Identity annotation","CD4 T lymphocyte identity",TRUE,"Dominguez Conde et al. (2022). Cross-tissue immune cell analysis reveals tissue-specific features in humans.","https://pubmed.ncbi.nlm.nih.gov/35549406/","CD4, IL7R, LTB, MAL","CD4 helper/memory T-cell identity. CD4 marks helper T cells, while IL7R, LTB and MAL are enriched in resting or memory-like CD4 populations.","T-bet and GATA3 orchestrate Th1/Th2 differentiation
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3535338/"
+"CD8_identity_module","Identity","Naive CD8 T cell; Memory CD8 T cell",1250,8750,4,"Identity annotation","CD8 T lymphocyte identity",TRUE,"Dominguez Conde et al. (2022). Cross-tissue immune cell analysis reveals tissue-specific features in humans.","https://pubmed.ncbi.nlm.nih.gov/35549406/","CD8A, NKG7, CTSW, PRF1","CD8 cytotoxic-lineage program. CD8A marks CD8 T cells, while NKG7, CTSW and PRF1 represent cytotoxic machinery in differentiated CD8 populations.","Single-cell cytotoxic T/NK programs
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8789099/
+
+Cytotoxic genes GZMB/PRF1/GZMH/GNLY
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5931334/"
+"Treg_module","Identity","Treg",138,9862,7,"Identity annotation","Regulatory T lymphocyte identity",TRUE,"Dominguez Conde et al. (2022). Cross-tissue immune cell analysis reveals tissue-specific features in humans.","https://pubmed.ncbi.nlm.nih.gov/35549406/","FOXP3, IL2RA, CTLA4, IKZF2, TIGIT, TNFRSF18, ENTPD1","Regulatory T-cell program. FOXP3 is lineage-defining, IL2RA/CTLA4 are core Treg genes, IKZF2 supports stability, and TIGIT, TNFRSF18 and ENTPD1 mark activated/suppressive Treg subsets.","Georgiev et al., 2019, FOXP3 Treg program
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6754763/
+
+Kim et al., Science 2015, Helios and Treg stability
+https://pmc.ncbi.nlm.nih.gov/articles/PMC4627635/"
+"cDC1_identity_module","Identity","cDC1",238,9762,5,"Identity annotation","Conventional dendritic cell type 1",TRUE,"Villani et al. (2017). Single-cell RNA-seq reveals new types of human blood dendritic cells, monocytes, and progenitors.","https://pubmed.ncbi.nlm.nih.gov/28428369/","CLEC9A, XCR1, BATF3, IRF8, CADM1","Conventional type 1 DC identity. CLEC9A/XCR1 are highly specific cDC1 markers, BATF3/IRF8 drive cDC1 development, and CADM1 is enriched in cDC1 populations.","Villani et al., Science 2017
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5775029/
+
+Anderson et al., Nat Rev Immunol 2021
+https://pubmed.ncbi.nlm.nih.gov/32908299/"
+"cDC2_identity_module","Identity","cDC2",812,9188,7,"Identity annotation","Conventional dendritic cell type 2",TRUE,"Villani et al. (2017). Single-cell RNA-seq reveals new types of human blood dendritic cells, monocytes, and progenitors.","https://pubmed.ncbi.nlm.nih.gov/28428369/","CD1C, FCER1A, CLEC10A, CST3, CD74, IFI30, CIITA","Conventional type 2 DC identity. CD1C, FCER1A and CLEC10A are canonical human cDC2 markers, with CST3, CD74, IFI30 and CIITA supporting antigen processing and MHC-II presentation.","Villani et al., Science 2017
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5775029/
+
+Anderson et al., Nat Rev Immunol 2021
+https://pubmed.ncbi.nlm.nih.gov/32908299/"
+"pDC_identity_module","Identity","pDC",200,9800,6,"Identity annotation","Plasmacytoid dendritic cell identity",TRUE,"Villani et al. (2017). Single-cell RNA-seq reveals new types of human blood dendritic cells, monocytes, and progenitors.","https://pubmed.ncbi.nlm.nih.gov/28428369/","IL3RA, CLEC4C, TCF4, SPIB, IRF7, GZMB","Core plasmacytoid DC identity. IL3RA, CLEC4C, TCF4 and SPIB define pDC lineage/differentiation, with IRF7 and GZMB reflecting characteristic pDC functional biology.","pDC markers CLEC4C/CD123/GZMB/TCF4/IRF7
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8984281/
+
+TCF4/E2-2 controls pDC development
+https://pmc.ncbi.nlm.nih.gov/articles/PMC2631034/"
+"Proliferating_module","State_shared","Proliferating T cell",1250,8750,9,"Proliferation annotation","Annotation-supported cell proliferation",TRUE,"Dominguez Conde et al. (2022). Cross-tissue immune cell analysis reveals tissue-specific features in humans.","https://pubmed.ncbi.nlm.nih.gov/35549406/","MKI67, TOP2A, TYMS, HMGB2, STMN1, TUBA1B, CENPF, PCNA, MCM5","General proliferating-cell program spanning DNA replication and mitosis. MKI67, TOP2A, STMN1, TUBA1B and CENPF mark cycling cells, while TYMS, PCNA and MCM5 support DNA synthesis.","Tirosh et al., Science 2016, cell-cycle programs
+https://www.science.org/doi/10.1126/science.aad0501
+
+Seurat cell-cycle scoring reference
+https://satijalab.org/seurat/articles/cell_cycle_vignette.html"
+"Cytotoxic_module","State_shared","CD56dim NK cell",1146,8854,8,"Functional capacity proxy","Cytotoxic capacity of CD56dim NK cells",FALSE,"Cooper et al. (2001). The biology of human natural killer-cell subsets.","https://pubmed.ncbi.nlm.nih.gov/11698225/","NKG7, GNLY, PRF1, GZMB, GZMH, CTSW, KLRD1, FGFBP2","Canonical lymphocyte cytotoxicity program. NKG7, GNLY, PRF1, GZMB/GZMH and CTSW encode granule-mediated killing, while KLRD1 and FGFBP2 mark mature cytotoxic NK/CD8 states.","Single-cell cytotoxic T/NK programs
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8789099/
+
+Cytotoxic genes GZMB/PRF1/GZMH/GNLY
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5931334/"
+"Cycling_centrosome_module","State_shared","Proliferating T cell",1250,8750,7,"Proliferation proxy","Cell-cycle-associated centrosome program",FALSE,"Nigg and Holland (2018). Once and only once: mechanisms of centriole duplication and their deregulation in disease.","https://pubmed.ncbi.nlm.nih.gov/29363672/","CENPE, KNL1, CDCA7, CEP152, KIF20B, HELLS, MCM9","Mitotic/cell-division program enriched for chromosome segregation, centrosome and cytokinesis genes including CENPE, KNL1, CEP152 and KIF20B, with HELLS/MCM9 supporting cycling chromatin and replication.","Tirosh et al., Science 2016, cell-cycle programs
+https://www.science.org/doi/10.1126/science.aad0501
+
+Seurat cell-cycle scoring reference
+https://satijalab.org/seurat/articles/cell_cycle_vignette.html"
+"Antigen_cross_presentation_module","State_shared","cDC1",238,9762,6,"Functional capacity proxy","Specialized cross-presentation capacity",FALSE,"Bachem et al. (2010); Jongbloed et al. (2010). Human dendritic cell cross-presentation.","https://pubmed.ncbi.nlm.nih.gov/20479115/; https://pubmed.ncbi.nlm.nih.gov/20479116/","CLEC9A, XCR1, BATF3, IRF8, TAP1, TAP2","cDC1-linked cross-presentation program. CLEC9A/XCR1 identify cross-presenting DCs, BATF3/IRF8 drive cDC1 differentiation, and TAP1/TAP2 support MHC-I peptide loading.","Villani et al., Science 2017
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5775029/
+
+Anderson et al., Nat Rev Immunol 2021
+https://pubmed.ncbi.nlm.nih.gov/32908299/"
+"MHCII_antigen_presentation_module","State_shared","Naive B cell; Memory B cell; cDC1; cDC2; pDC",3750,6250,8,"Functional capacity proxy","Professional antigen-presentation capacity",FALSE,"Roche and Furuta (2015). The ins and outs of MHC class II-mediated antigen processing and presentation.","https://pmc.ncbi.nlm.nih.gov/articles/PMC6314495/","CD74, CIITA, IFI30, TAP1, TAP2, B2M, FCER1A, CST3","Antigen processing/presentation. CD74, CIITA, IFI30 and FCER1A support MHC-II presentation, while TAP1/TAP2 and B2M add class-I processing capacity. CST3 is common in professional APCs.","Villani et al., Science 2017
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5775029/
+
+Anderson et al., Nat Rev Immunol 2021
+https://pubmed.ncbi.nlm.nih.gov/32908299/"

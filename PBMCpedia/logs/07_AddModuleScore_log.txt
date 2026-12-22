@@ -1,0 +1,21 @@
+
+===== PBMCPEDIA ADDMODULESCORE =====
+Cells: 10000 
+Gene features: 33861 
+Modules: 62 
+Random seed: 123
+
+Starting AddModuleScore...
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Modules: 62 
+Total scores: 620000 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: -1.243304 
+Maximum score: 5.224966 
+Runtime: 7.116196 seconds
+
+ADDMODULESCORE SCORING COMPLETED

@@ -1,0 +1,11 @@
+All four scoring methods validated.
+Common input: SCT data layer.
+Cells: 7788.
+Selected modules: 61.
+Th2_module excluded before scoring.
+Cell and module orders aligned across methods.
+GSVA effective gene membership checked separately.
+Method-specific score ranges preserved.
+No additional normalization performed.
+Numerical validation does not establish biological accuracy.
+Disease-level interpretation requires further validation.

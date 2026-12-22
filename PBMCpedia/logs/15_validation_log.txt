@@ -1,0 +1,76 @@
+
+===== JOINT SCORE MATRIX VALIDATION =====
+Expected cells: 10000 
+Expected modules: 62 
+Expected methods: 9 
+
+Validating: MeanExpr 
+MeanExpr : PASS
+
+Validating: AddModuleScore 
+AddModuleScore : PASS
+
+Validating: UCell 
+UCell : PASS
+
+Validating: VISION 
+VISION : PASS
+
+Validating: singscore 
+singscore : PASS
+
+Validating: GSVA 
+GSVA : PASS
+
+Validating: AUCell 
+AUCell : PASS
+
+Validating: ssGSEA 
+ssGSEA : PASS
+
+Validating: JASMINE 
+JASMINE : PASS
+         Method Cells Modules Total_scores Missing_scores Infinite_scores
+       MeanExpr 10000      62       620000              0               0
+ AddModuleScore 10000      62       620000              0               0
+          UCell 10000      62       620000              0               0
+         VISION 10000      62       620000              0               0
+      singscore 10000      62       620000              0               0
+           GSVA 10000      62       620000              0               0
+         AUCell 10000      62       620000              0               0
+         ssGSEA 10000      62       620000              0               0
+        JASMINE 10000      62       620000              0               0
+ Constant_modules Original_cell_order Original_module_order    Minimum
+                0                TRUE                  TRUE  0.0000000
+                0                TRUE                  TRUE -1.2433040
+                0                TRUE                  TRUE  0.0000000
+                0                TRUE                  TRUE -0.4010339
+                0                TRUE                  TRUE -0.1051131
+                0                TRUE                  TRUE -0.2739663
+                0                TRUE                  TRUE  0.0000000
+                0                TRUE                  TRUE -0.1446297
+                0                TRUE                  TRUE  0.0000000
+    Maximum Validation
+  5.3666994       PASS
+  5.2249657       PASS
+  0.9979953       PASS
+ 12.3175776       PASS
+  0.4999114       PASS
+  0.9995381       PASS
+  0.9982254       PASS
+  0.8553703       PASS
+  0.9536131       PASS
+
+===== FINAL VALIDATION SUMMARY =====
+Methods validated: 9 
+Cells: 10000 
+Modules: 62 
+Total scores: 5580000 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Cell alignment: PASS
+Module alignment: PASS
+Runtime: 1.781018 seconds
+
+JOINT SCORE VALIDATION COMPLETED

@@ -1,0 +1,85 @@
+
+===== COMBINED SCORE VALIDATION =====
+Expected cells: 7788 
+Expected modules: 61 
+Expected methods: 4 
+
+Validating: VISION 
+Cells: 7788 
+Modules: 61 
+Total scores: 475068 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Validation: PASS
+
+Validating: AddModuleScore 
+Cells: 7788 
+Modules: 61 
+Total scores: 475068 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Validation: PASS
+
+Validating: singscore 
+Cells: 7788 
+Modules: 61 
+Total scores: 475068 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Validation: PASS
+
+Validating: GSVA 
+Cells: 7788 
+Modules: 61 
+Total scores: 475068 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Validation: PASS
+
+Cross-method cell alignment: PASS
+Cross-method module alignment: PASS
+
+===== GSVA GENE RETENTION =====
+                                 Module Input_genes GSVA_retained_genes
+Naive_B_cell_module Naive_B_cell_module           7                   6
+                    GSVA_removed_genes
+Naive_B_cell_module                CR2
+GSVA effective module validation: PASS
+
+===== METHOD VALIDATION SUMMARY =====
+          Method Cells Modules Total_scores Missing_scores Infinite_scores
+1         VISION  7788      61       475068              0               0
+2 AddModuleScore  7788      61       475068              0               0
+3      singscore  7788      61       475068              0               0
+4           GSVA  7788      61       475068              0               0
+  Constant_modules Minimum_score Maximum_score Original_cell_order
+1                0    -0.7744015    13.9058267                TRUE
+2                0    -1.5482084     3.8380532                TRUE
+3                0    -0.2094701     0.4996908                TRUE
+4                0    -0.5007398     0.9998357                TRUE
+  Original_module_order Validation
+1                  TRUE       PASS
+2                  TRUE       PASS
+3                  TRUE       PASS
+4                  TRUE       PASS
+
+===== FINAL VALIDATION =====
+Cells: 7788 
+Modules: 61 
+Methods: 4 
+Total scores: 1900272 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Cell alignment: PASS
+Module alignment: PASS
+Combined validation: PASS
+
+Results directory: ICI_cRA/results/score_validation 
+Runtime: 19.22773 seconds
+
+ALL FOUR SCORING METHODS VALIDATED

@@ -1,0 +1,8 @@
+Functional targets defined in Script 16.
+Population-level comparisons use selected relevant lineages.
+Monocytes included as MHCII comparison populations.
+MHCII target combines B cells and dendritic cells.
+Functional capacity proxies are not measured activities.
+Proliferation and centrosome programs are related.
+AUROC target-versus-rest evaluation is a separate analysis.
+Original module scores remain unchanged.

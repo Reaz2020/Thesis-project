@@ -1,0 +1,108 @@
+
+===== MODULE-BASED PCA =====
+Scoring method: VISION 
+Cells: 7788 
+Modules: 61 
+Input validation: PASS
+
+Scaling module scores...
+
+===== SCALING VALIDATION =====
+Cells: 7788 
+Modules: 61 
+Maximum absolute scaled mean: 1.327638e-14 
+Maximum deviation from SD = 1: 2.88658e-15 
+Scaling validation: PASS
+
+Starting PCA...
+PCA validation: PASS
+
+===== EXPLAINED VARIANCE =====
+   PC Eigenvalue Explained_variance Explained_percent Cumulative_percent
+1   1 17.7885905        0.291616238        29.1616238           29.16162
+2   2  6.3413969        0.103957326        10.3957326           39.55736
+3   3  4.2626244        0.069879089         6.9879089           46.54527
+4   4  3.4031133        0.055788742         5.5788742           52.12414
+5   5  3.2252318        0.052872653         5.2872653           57.41140
+6   6  2.6279072        0.043080446         4.3080446           61.71945
+7   7  2.3739425        0.038917090         3.8917090           65.61116
+8   8  1.8280118        0.029967406         2.9967406           68.60790
+9   9  1.6468996        0.026998354         2.6998354           71.30773
+10 10  1.6013479        0.026251605         2.6251605           73.93289
+11 11  1.2620352        0.020689102         2.0689102           76.00181
+12 12  0.9897594        0.016225564         1.6225564           77.62436
+13 13  0.9088902        0.014899840         1.4899840           79.11435
+14 14  0.8550630        0.014017427         1.4017427           80.51609
+15 15  0.7804422        0.012794135         1.2794135           81.79550
+16 16  0.7332770        0.012020934         1.2020934           82.99760
+17 17  0.6356600        0.010420655         1.0420655           84.03966
+18 18  0.6208352        0.010177627         1.0177627           85.05742
+19 19  0.5894794        0.009663596         0.9663596           86.02378
+20 20  0.5553101        0.009103444         0.9103444           86.93413
+21 21  0.5194317        0.008515274         0.8515274           87.78565
+22 22  0.4781379        0.007838326         0.7838326           88.56949
+23 23  0.4606273        0.007551268         0.7551268           89.32461
+24 24  0.4307631        0.007061691         0.7061691           90.03078
+25 25  0.4154458        0.006810587         0.6810587           90.71184
+26 26  0.3958188        0.006488834         0.6488834           91.36073
+27 27  0.3813157        0.006251076         0.6251076           91.98583
+28 28  0.3615666        0.005927321         0.5927321           92.57856
+29 29  0.3425026        0.005614797         0.5614797           93.14004
+30 30  0.3210498        0.005263112         0.5263112           93.66636
+
+===== CANDIDATE PC NUMBERS =====
+  Variance_threshold_percent Required_PCs
+1                         50            4
+2                         60            6
+3                         70            9
+4                         80           14
+5                         90           24
+6                         95           33
+Plot saved: VISION_PCA_scree_plot 
+Plot saved: VISION_PCA_cumulative_variance 
+
+===== TOP CONTRIBUTING MODULES: PC1 =====
+    PC                              Module    Loading Absolute_loading
+1  PC1   Tissue_resident_macrophage_module  0.2073894        0.2073894
+2  PC1   Inflammatory_monocyte_core_module  0.2041919        0.2041919
+3  PC1                          CD3_module -0.2029440        0.2029440
+4  PC1                cDC3_identity_module  0.1982342        0.1982342
+5  PC1 Adhesion_stromal_interaction_module  0.1977321        0.1977321
+6  PC1             Innate_NK_like_T_module -0.1954436        0.1954436
+7  PC1                cDC2_identity_module  0.1919662        0.1919662
+8  PC1      HOBIT_tissue_adaptation_module -0.1881090        0.1881090
+9  PC1    Innate_sensing_regulation_module  0.1862080        0.1862080
+10 PC1                GC_light_zone_module  0.1824919        0.1824919
+
+===== TOP CONTRIBUTING MODULES: PC2 =====
+    PC                            Module    Loading Absolute_loading
+11 PC2            B_cell_identity_module  0.3009338        0.3009338
+12 PC2               Naive_B_cell_module  0.2788991        0.2788991
+13 PC2              Memory_B_cell_module  0.2725220        0.2725220
+14 PC2               Class_switch_module  0.2607183        0.2607183
+15 PC2           Activated_B_cell_module -0.2245587        0.2245587
+16 PC2           Age_associated_B_module  0.2175782        0.2175782
+17 PC2               Regulatory_B_module  0.2116246        0.2116246
+18 PC2     NFkB_feedback_response_module -0.2057141        0.2057141
+19 PC2          NFkB_activated_DC_module -0.1879358        0.1879358
+20 PC2 IL1B_inflammasome_effector_module -0.1810750        0.1810750
+
+===== FINAL PCA VALIDATION =====
+Method: VISION 
+Cells: 7788 
+Modules: 61 
+Principal components: 61 
+PC1 explained variance: 29.16162 %
+First 10 PCs cumulative variance: 73.93289 %
+First 20 PCs cumulative variance: 86.93413 %
+First 30 PCs cumulative variance: 93.66636 %
+Missing PCA values: 0 
+Infinite PCA values: 0 
+Scaling validation: PASS
+PCA validation: PASS
+
+Results directory: ICI_cRA/results/module_PCA 
+Figures directory: ICI_cRA/figures/module_PCA 
+Runtime: 1.257176 seconds
+
+MODULE-BASED PCA COMPLETED

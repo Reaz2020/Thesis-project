@@ -1,0 +1,10 @@
+Joint ICI and cRA dataset exploration.
+Original dataset was not overwritten.
+No new normalization or integration performed.
+Existing SCT expression layers were inspected.
+SCT expression is not assumed to be raw RNA counts.
+Gene availability evaluated against original 62 modules.
+Gene detection defined as positive SCT data-layer expression.
+Existing clusters are not treated as verified cell identities.
+Original sample identifiers are not confirmed patient IDs.
+No module scores calculated.

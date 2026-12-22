@@ -1,0 +1,15 @@
+Module-based clustering using VISION scores.
+All 61 modules contributed to the PCA.
+The first 24 PCs were selected.
+Approximately 90.03% of variance retained.
+Neighbors and clusters calculated using module PCA.
+Disease and ACPA labels not used for clustering.
+Original gene-expression UMAP preserved.
+Original cluster annotations preserved.
+No new gene-expression normalization.
+No additional batch correction.
+Clustering parameters are initial exploratory choices.
+Clusters require independent biological interpretation.
+Dataset appears to have been subsampled by original cluster.
+Disease proportions are descriptive, not abundance estimates.
+Disease and cohort effects cannot currently be separated.

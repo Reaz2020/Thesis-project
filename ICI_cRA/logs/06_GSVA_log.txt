@@ -1,0 +1,156 @@
+
+===== ICI_cRA GSVA SCORING =====
+Cells: 7788 
+Gene features: 14559 
+Modules: 61 
+GSVA version: 2.6.12 
+ℹ 20100081 nonzeros (less than 2^31) and 82.27% sparsity
+
+===== GSVA PARAMETERS =====
+A GSVA::gsvaParam object
+expression data:
+  dgCMatrix [14559, 7788]
+    rows: SAMD11, NOC2L, ..., MT-CYB (14559 total)
+    cols: SIS2665_SF_3282_BC001_S21_QC_doublets_seurat_AAAGTGCTCGAAACTAACTTTAGG-1, SIS2665_SF_3282_BC001_S21_QC_doublets_seurat_AACTGAATCACCTTTCACTTTAGG-1, ..., P37sf_GTTGTGCAGCCTGACG-1 (7788 total)
+    sparsity: 0.8227279
+using assay: none
+using annotation:
+  geneIdType: Null
+gene sets:
+  list
+    names: Activated_B_cell_module, Activated_migratory_DC_module, ..., Treg_module (61 total)
+    unique identifiers: CD69, CD83, ..., IKZF2 (320 total)
+gene set size: [1, Inf]
+nonzero values: less than 2^31 (INT_MAX)
+ondisk:  auto 
+kcdf: Gaussian
+kcdfNoneMinSampleSize: 200
+tau: 1
+maxDiff: TRUE
+absRanking: FALSE
+sparse:  TRUE 
+checkNA: auto
+missing data: didn't check
+filterRows:  TRUE 
+
+Starting full GSVA scoring...
+ℹ GSVA version 2.6.12
+ℹ Searching for rows with constant (nonzero) values
+! 1046 rows with constant values throughout the columns
+! Rows with constant values are discarded
+! 1339 rows with constant nonzero values throughout the samples
+! Rows with constant nonzero values are discarded
+ℹ Calculating GSVA ranks
+ℹ GSVA sparse algorithm
+ℹ Row-wise ECDF estimation with Gaussian kernels
+ℹ Calculating row ECDFs
+Estimating ECDFs ■                                  1% |  ETA:  3m
+Estimating ECDFs ■■                                 2% |  ETA:  4m
+Estimating ECDFs ■■                                 3% |  ETA:  3m
+Estimating ECDFs ■■                                 5% |  ETA:  3m
+Estimating ECDFs ■■■                                7% |  ETA:  3m
+Estimating ECDFs ■■■                                7% |  ETA:  3m
+Estimating ECDFs ■■■■                               9% |  ETA:  3m
+Estimating ECDFs ■■■■                              10% |  ETA:  3m
+Estimating ECDFs ■■■■                              11% |  ETA:  3m
+Estimating ECDFs ■■■■■                             13% |  ETA:  3m
+Estimating ECDFs ■■■■■                             15% |  ETA:  3m
+Estimating ECDFs ■■■■■■                            16% |  ETA:  3m
+Estimating ECDFs ■■■■■■                            16% |  ETA:  3m
+Estimating ECDFs ■■■■■■                            18% |  ETA:  3m
+Estimating ECDFs ■■■■■■■                           20% |  ETA:  3m
+Estimating ECDFs ■■■■■■■                           21% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■                          22% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■                          24% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■                         25% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■                         27% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■                        29% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■                        30% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■                        31% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■■                       33% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■                       34% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■                      35% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■                      37% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■                      38% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■                     39% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■                     41% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■                    43% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■                    44% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■                   45% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■                   47% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■                  48% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■                  50% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■                  51% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■                 53% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■                 54% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■                55% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■                57% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■                58% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■               60% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■               61% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■              62% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■              64% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■              65% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■             67% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■            69% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■           73% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■           75% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■          76% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■          77% |  ETA: 49s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■         79% |  ETA: 45s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■         80% |  ETA: 42s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■         81% |  ETA: 40s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA: 37s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■        84% |  ETA: 35s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■       85% |  ETA: 32s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■       86% |  ETA: 30s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■       88% |  ETA: 26s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      90% |  ETA: 23s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% |  ETA: 19s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     92% |  ETA: 17s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■     94% |  ETA: 14s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    95% |  ETA: 10s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    96% |  ETA:  8s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■    98% |  ETA:  5s
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■   99% |  ETA:  3s
+ℹ Calculating column ranks
+ℹ GSVA sparse algorithm
+ℹ Calculating GSVA scores for 61 gene sets
+ℹ Splitting calculations in 8 chunks of [12174, 1026] and 95.295 MiB
+Progress ■■■■■                             13% | ETA: 13s
+Progress ■■■■■■■■■                         26% | ETA: 11s
+Progress ■■■■■■■■■■■■■                     40% | ETA:  9s
+Progress ■■■■■■■■■■■■■■■■■■■■■             66% | ETA:  5s
+Progress ■■■■■■■■■■■■■■■■■■■■■■■■■         79% | ETA:  3s
+Progress ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% | ETA:  0s
+✔ Calculations finished
+
+GSVA scoring completed.
+Raw score dimensions: 61 7788 
+
+===== GSVA GENE RETENTION =====
+Input modules: 61 
+Retained modules: 61 
+Modules with internally removed genes: 1 
+Minimum retained module size: 3 
+                Module Input_genes Retained_genes Removed_genes
+44 Naive_B_cell_module           7              6           CR2
+
+Score quality validation: PASS
+
+===== FINAL SUMMARY =====
+Cells: 7788 
+Modules: 61 
+Total scores: 475068 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: -0.5007398 
+Maximum score: 0.9998357 
+Scoring runtime: 236.5264 seconds
+Total runtime: 259.2577 seconds
+
+GSVA SCORING COMPLETED

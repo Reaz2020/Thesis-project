@@ -1,0 +1,110 @@
+
+===== PBMCPEDIA SINGSCORE =====
+Cells: 10000 
+Gene features: 33861 
+Modules: 62 
+singscore version: 1.32.0 
+           used  (Mb) gc trigger  (Mb) limit (Mb) max used  (Mb)
+Ncells  9261933 494.7   17166835 916.9         NA 11557303 617.3
+Vcells 38505879 293.8  101633014 775.4      16384 83086820 634.0
+Batch size: 128 
+Total batches: 79 
+Ranking ties method: average
+centerScore: TRUE
+
+Starting singscore scoring...
+Completed batch: 1 / 79 | Cells completed: 128 
+Completed batch: 2 / 79 | Cells completed: 256 
+Completed batch: 3 / 79 | Cells completed: 384 
+Completed batch: 4 / 79 | Cells completed: 512 
+Completed batch: 5 / 79 | Cells completed: 640 
+Completed batch: 6 / 79 | Cells completed: 768 
+Completed batch: 7 / 79 | Cells completed: 896 
+Completed batch: 8 / 79 | Cells completed: 1024 
+Completed batch: 9 / 79 | Cells completed: 1152 
+Completed batch: 10 / 79 | Cells completed: 1280 
+Completed batch: 11 / 79 | Cells completed: 1408 
+Completed batch: 12 / 79 | Cells completed: 1536 
+Completed batch: 13 / 79 | Cells completed: 1664 
+Completed batch: 14 / 79 | Cells completed: 1792 
+Completed batch: 15 / 79 | Cells completed: 1920 
+Completed batch: 16 / 79 | Cells completed: 2048 
+Completed batch: 17 / 79 | Cells completed: 2176 
+Completed batch: 18 / 79 | Cells completed: 2304 
+Completed batch: 19 / 79 | Cells completed: 2432 
+Completed batch: 20 / 79 | Cells completed: 2560 
+Completed batch: 21 / 79 | Cells completed: 2688 
+Completed batch: 22 / 79 | Cells completed: 2816 
+Completed batch: 23 / 79 | Cells completed: 2944 
+Completed batch: 24 / 79 | Cells completed: 3072 
+Completed batch: 25 / 79 | Cells completed: 3200 
+Completed batch: 26 / 79 | Cells completed: 3328 
+Completed batch: 27 / 79 | Cells completed: 3456 
+Completed batch: 28 / 79 | Cells completed: 3584 
+Completed batch: 29 / 79 | Cells completed: 3712 
+Completed batch: 30 / 79 | Cells completed: 3840 
+Completed batch: 31 / 79 | Cells completed: 3968 
+Completed batch: 32 / 79 | Cells completed: 4096 
+Completed batch: 33 / 79 | Cells completed: 4224 
+Completed batch: 34 / 79 | Cells completed: 4352 
+Completed batch: 35 / 79 | Cells completed: 4480 
+Completed batch: 36 / 79 | Cells completed: 4608 
+Completed batch: 37 / 79 | Cells completed: 4736 
+Completed batch: 38 / 79 | Cells completed: 4864 
+Completed batch: 39 / 79 | Cells completed: 4992 
+Completed batch: 40 / 79 | Cells completed: 5120 
+Completed batch: 41 / 79 | Cells completed: 5248 
+Completed batch: 42 / 79 | Cells completed: 5376 
+Completed batch: 43 / 79 | Cells completed: 5504 
+Completed batch: 44 / 79 | Cells completed: 5632 
+Completed batch: 45 / 79 | Cells completed: 5760 
+Completed batch: 46 / 79 | Cells completed: 5888 
+Completed batch: 47 / 79 | Cells completed: 6016 
+Completed batch: 48 / 79 | Cells completed: 6144 
+Completed batch: 49 / 79 | Cells completed: 6272 
+Completed batch: 50 / 79 | Cells completed: 6400 
+Completed batch: 51 / 79 | Cells completed: 6528 
+Completed batch: 52 / 79 | Cells completed: 6656 
+Completed batch: 53 / 79 | Cells completed: 6784 
+Completed batch: 54 / 79 | Cells completed: 6912 
+Completed batch: 55 / 79 | Cells completed: 7040 
+Completed batch: 56 / 79 | Cells completed: 7168 
+Completed batch: 57 / 79 | Cells completed: 7296 
+Completed batch: 58 / 79 | Cells completed: 7424 
+Completed batch: 59 / 79 | Cells completed: 7552 
+Completed batch: 60 / 79 | Cells completed: 7680 
+Completed batch: 61 / 79 | Cells completed: 7808 
+Completed batch: 62 / 79 | Cells completed: 7936 
+Completed batch: 63 / 79 | Cells completed: 8064 
+Completed batch: 64 / 79 | Cells completed: 8192 
+Completed batch: 65 / 79 | Cells completed: 8320 
+Completed batch: 66 / 79 | Cells completed: 8448 
+Completed batch: 67 / 79 | Cells completed: 8576 
+Completed batch: 68 / 79 | Cells completed: 8704 
+Completed batch: 69 / 79 | Cells completed: 8832 
+Completed batch: 70 / 79 | Cells completed: 8960 
+Completed batch: 71 / 79 | Cells completed: 9088 
+Completed batch: 72 / 79 | Cells completed: 9216 
+Completed batch: 73 / 79 | Cells completed: 9344 
+Completed batch: 74 / 79 | Cells completed: 9472 
+Completed batch: 75 / 79 | Cells completed: 9600 
+Completed batch: 76 / 79 | Cells completed: 9728 
+Completed batch: 77 / 79 | Cells completed: 9856 
+Completed batch: 78 / 79 | Cells completed: 9984 
+Completed batch: 79 / 79 | Cells completed: 10000 
+
+Score quality validation: PASS
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Modules: 62 
+Total scores: 620000 
+Batches completed: 79 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: -0.1051131 
+Maximum score: 0.4999114 
+Runtime: 38.46621 seconds
+
+SINGSCORE SCORING COMPLETED

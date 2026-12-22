@@ -1,0 +1,11 @@
+Method: UCell
+Input: Normalized RNA data layer
+Cells: 10000
+Modules: 62
+Unique module genes: 326
+Background gene features: 33861
+maxRank: 1500
+Chunk size: 500
+CPU cores: 1
+Seed: 123
+UCell version: 2.16.0

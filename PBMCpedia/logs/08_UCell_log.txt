@@ -1,0 +1,24 @@
+
+===== PBMCPEDIA UCELL SCORING =====
+Cells: 10000 
+Gene features: 33861 
+Modules: 62 
+Random seed: 123
+Chunk size: 500
+CPU cores: 1
+Maximum rank: 1500
+
+Starting UCell scoring...
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Modules: 62 
+Total scores: 620000 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: 0 
+Maximum score: 0.9979953 
+Runtime: 52.28172 seconds
+
+UCELL SCORING COMPLETED

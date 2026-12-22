@@ -1,0 +1,16 @@
+Method: VISION
+Input: Normalized RNA data layer
+Cells: 10000
+Modules: 62
+Unique module genes: 326
+Background gene features: 33861
+Minimum signature genes: 3
+Signature gene threshold: 0
+Gene weights: 1
+Signature normalization override: NULL
+Effective normalization: znorm_columns
+Signature gene importance: TRUE
+Cell pooling: FALSE
+Independent cell batching: FALSE
+Random seed: 123
+VISION version: 3.0.2

@@ -1,0 +1,2 @@
+"Method","Version","Assay","Layer","Cells","Gene_background","Modules","Seed","Minimum_signature_genes","Signature_gene_threshold","Normalization","Pooling","Signature_gene_importance","Scoring_runtime_seconds"
+"VISION","3.0.2","SCT","data",7788,14559,61,123,3,0,"znorm_columns",FALSE,TRUE,2.77974510192871

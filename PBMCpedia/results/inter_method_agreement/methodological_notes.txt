@@ -1,0 +1,13 @@
+Inter-method agreement using validated original scores.
+All 10000 selected cells included.
+All 62 modules included.
+Nine scoring methods and 36 unique method pairs.
+Spearman compares cell rankings.
+Pearson measures linear association.
+Correlations calculated independently for each module.
+Pairwise means calculated across all 62 modules.
+Self-correlations excluded from method ranking.
+Spearman and Pearson receive equal weighting.
+No biological target annotations required.
+Agreement does not establish biological accuracy.
+No module scores recalculated.

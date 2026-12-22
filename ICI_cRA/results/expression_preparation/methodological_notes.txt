@@ -1,0 +1,15 @@
+Existing SCT data layer is the proposed scoring input.
+All methods start from the same joint expression matrix.
+Original raw RNA counts are not available in this object.
+SCT counts are not assumed to represent raw RNA counts.
+Positive SCT expression is used to assess gene detection.
+Non-detection does not establish biological absence.
+Original 62-module definitions are retained separately.
+Detected genes define the proposed scoring modules.
+Same module definitions are used for both diseases.
+The full initial gene background is retained.
+Method-specific internal filtering must be documented.
+No new normalization or integration was performed.
+No module scores have been calculated.
+Cross-sample SCT comparability requires confirmation.
+Disease comparisons require confirmed sample metadata.

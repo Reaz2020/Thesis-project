@@ -1,0 +1,10 @@
+"Method","WuImmune_final_rank","PBMCpedia_final_rank","Biological_rank","Agreement_rank","AUROC_rank","Rank_change","Original_shortlist"
+"VISION",1,1,2,1,2,0,TRUE
+"AddModuleScore",2,5,4,6,1,3,TRUE
+"MeanExpr",3,3,7,2,7,0,TRUE
+"UCell",3,5,6,4,8,2,TRUE
+"GSVA",5,3,1,8,3,-2,FALSE
+"singscore",5,2,3,3,4,-3,FALSE
+"AUCell",7,5,5,5,6,-2,FALSE
+"ssGSEA",8,8,8,7,5,0,FALSE
+"JASMINE",9,9,9,9,9,0,FALSE

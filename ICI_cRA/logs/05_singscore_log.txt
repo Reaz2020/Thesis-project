@@ -1,0 +1,89 @@
+
+===== ICI_cRA SINGSCORE =====
+Cells: 7788 
+Gene features: 14559 
+Modules: 61 
+singscore version: 1.32.0 
+Random seed: 123
+
+Ranking genes within each cell...
+Gene ranking validation: PASS
+
+Starting singscore calculations...
+Completed: 1 / 61 | Activated_B_cell_module 
+Completed: 2 / 61 | Activated_migratory_DC_module 
+Completed: 3 / 61 | Adhesion_retention_egress_module 
+Completed: 4 / 61 | Adhesion_stromal_interaction_module 
+Completed: 5 / 61 | Age_associated_B_module 
+Completed: 6 / 61 | Antigen_cross_presentation_module 
+Completed: 7 / 61 | Autophagy_lysosomal_module 
+Completed: 8 / 61 | B_cell_identity_module 
+Completed: 9 / 61 | C1Q_module 
+Completed: 10 / 61 | CD39_IL18R_T_module 
+Completed: 11 / 61 | CD3_module 
+Completed: 12 / 61 | CD4_identity_module 
+Completed: 13 / 61 | CD8_identity_module 
+Completed: 14 / 61 | cDC1_identity_module 
+Completed: 15 / 61 | cDC2_identity_module 
+Completed: 16 / 61 | cDC3_identity_module 
+Completed: 17 / 61 | Chemokines_IFNG_module 
+Completed: 18 / 61 | Class_switch_module 
+Completed: 19 / 61 | Cycling_centrosome_module 
+Completed: 20 / 61 | Cytotoxic_module 
+Completed: 21 / 61 | Early_dysfunction_module 
+Completed: 22 / 61 | ECM_remodeling_migration_module 
+Completed: 23 / 61 | Effector_activation_module 
+Completed: 24 / 61 | Endocytic_uptake_module 
+Completed: 25 / 61 | GC_dark_zone_module 
+Completed: 26 / 61 | GC_light_zone_module 
+Completed: 27 / 61 | HOBIT_tissue_adaptation_module 
+Completed: 28 / 61 | IFN_high_DC_module 
+Completed: 29 / 61 | IFN_responsive_B_module 
+Completed: 30 / 61 | IFN_stimulated_lymphocyte_module 
+Completed: 31 / 61 | IFN_stimulated_module 
+Completed: 32 / 61 | IL1B_inflammasome_effector_module 
+Completed: 33 / 61 | Immediate_early_response_module 
+Completed: 34 / 61 | Inflammatory_cDC3_module 
+Completed: 35 / 61 | Inflammatory_monocyte_core_module 
+Completed: 36 / 61 | Innate_NK_like_T_module 
+Completed: 37 / 61 | Innate_sensing_regulation_module 
+Completed: 38 / 61 | LAMP3_DC_module 
+Completed: 39 / 61 | Lipid_handling_DC_module 
+Completed: 40 / 61 | MAIT_like_T_module 
+Completed: 41 / 61 | Memory_B_cell_module 
+Completed: 42 / 61 | Metabolic_rewiring_module 
+Completed: 43 / 61 | MHCII_antigen_presentation_module 
+Completed: 44 / 61 | Naive_B_cell_module 
+Completed: 45 / 61 | Naive_memory_module 
+Completed: 46 / 61 | NFkB_activated_DC_module 
+Completed: 47 / 61 | NFkB_feedback_response_module 
+Completed: 48 / 61 | pDC_identity_module 
+Completed: 49 / 61 | pDC_IFN_producer_module 
+Completed: 50 / 61 | Plasma_cell_differentiation_module 
+Completed: 51 / 61 | Proliferating_module 
+Completed: 52 / 61 | Regulatory_B_module 
+Completed: 53 / 61 | S_phase_module 
+Completed: 54 / 61 | TCR_NFkB_activation_module 
+Completed: 55 / 61 | Terminal_exhaustion_module 
+Completed: 56 / 61 | Th1_effector_module 
+Completed: 57 / 61 | Tissue_resident_macrophage_module 
+Completed: 58 / 61 | Tolerogenic_DC_module 
+Completed: 59 / 61 | Tpex_stemlike_module 
+Completed: 60 / 61 | Tph_B_help_module 
+Completed: 61 / 61 | Treg_module 
+
+Score quality validation: PASS
+
+===== FINAL SUMMARY =====
+Cells: 7788 
+Modules: 61 
+Total scores: 475068 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: -0.2094701 
+Maximum score: 0.4996908 
+Scoring runtime: 19.35134 seconds
+Total runtime: 40.04337 seconds
+
+SINGSCORE SCORING COMPLETED

@@ -1,0 +1,130 @@
+
+===== MATCHED MODULE VALIDATION =====
+Comparable modules: 10
+Identity modules: 9
+Functional modules: 1
+WuImmune AUROC values: 90
+PBMCpedia AUROC values: 90
+Validation: PASS
+
+===== MATCHED AUROC SUMMARY =====
+         Method WuImmune_identity PBMCpedia_identity WuImmune_functional
+ AddModuleScore         0.9312038          0.8026643           0.9631669
+          UCell         0.9199014          0.7810998           0.9644515
+         AUCell         0.9195382          0.7836673           0.9650734
+        JASMINE         0.8734585          0.7460208           0.9279476
+         VISION         0.9307084          0.8118744           0.9637568
+           GSVA         0.9173367          0.8050288           0.9586874
+      singscore         0.9280895          0.8101859           0.9626794
+       MeanExpr         0.9219279          0.7770944           0.9661068
+         ssGSEA         0.9125799          0.7985212           0.9585095
+ PBMCpedia_functional WuImmune_equal_group PBMCpedia_equal_group
+            0.7098104            0.9471853             0.7562373
+            0.6408562            0.9421765             0.7109780
+            0.6565824            0.9423058             0.7201248
+            0.6079582            0.9007031             0.6769895
+            0.6927483            0.9472326             0.7523114
+            0.7222770            0.9380121             0.7636529
+            0.6891169            0.9453844             0.7496514
+            0.6531239            0.9440174             0.7151091
+            0.7040232            0.9355447             0.7512722
+ WuImmune_equal_module PBMCpedia_equal_module AUROC_difference WuImmune_rank
+             0.9344001              0.7933789       -0.1410213             1
+             0.9243564              0.7670754       -0.1572810             5
+             0.9240917              0.7709588       -0.1531329             6
+             0.8789075              0.7322145       -0.1466929             9
+             0.9340133              0.7999618       -0.1340515             2
+             0.9214717              0.7967536       -0.1247181             7
+             0.9315485              0.7980790       -0.1334695             3
+             0.9263458              0.7646973       -0.1616485             4
+             0.9171729              0.7890714       -0.1281014             8
+ PBMCpedia_rank
+              4
+              7
+              6
+              9
+              1
+              3
+              2
+              8
+              5
+
+===== AGREEMENT COMPARISON =====
+         Method WuImmune_Spearman PBMCpedia_Spearman WuImmune_Pearson
+ AddModuleScore         0.8660184          0.8234427        0.8968306
+          UCell         0.8651301          0.8401185        0.9092106
+         AUCell         0.8444292          0.8303485        0.8960927
+        JASMINE         0.7339253          0.7500517        0.7339921
+         VISION         0.8942681          0.8832908        0.9185945
+           GSVA         0.8267689          0.7702420        0.8441602
+      singscore         0.8908663          0.8640197        0.9087136
+       MeanExpr         0.8802572          0.8522229        0.9286383
+         ssGSEA         0.8649460          0.8270609        0.8748119
+ PBMCpedia_Pearson WuImmune_agreement PBMCpedia_agreement  Difference
+         0.8725066          0.8814245           0.8479746 -0.03344986
+         0.8908365          0.8871703           0.8654775 -0.02169279
+         0.8832239          0.8702610           0.8567862 -0.01347478
+         0.7521322          0.7339587           0.7510919  0.01713325
+         0.9080735          0.9064313           0.8956821 -0.01074915
+         0.7763910          0.8354645           0.7733165 -0.06214802
+         0.8703598          0.8997899           0.8671898 -0.03260015
+         0.9019861          0.9044477           0.8771045 -0.02734326
+         0.8282917          0.8698789           0.8276763 -0.04220264
+ WuImmune_rank PBMCpedia_rank
+             5              6
+             4              4
+             6              5
+             9              9
+             1              1
+             8              8
+             3              3
+             2              2
+             7              7
+
+===== AGREEMENT PATTERN CONSISTENCY =====
+                     Metric Pearson_between_datasets Spearman_between_datasets
+ Spearman agreement pattern                0.9166832                 0.8906049
+  Pearson agreement pattern                0.8923828                 0.9230373
+Plot saved: Matched_AUROC_heatmaps 
+Plot saved: Matched_AUROC_difference 
+Plot saved: Agreement_comparison 
+Plot saved: Agreement_pair_reproducibility 
+Plot saved: Final_rank_comparison 
+
+===== FINAL CROSS-DATASET COMPARISON =====
+WuImmune cells: 50063
+PBMCpedia cells: 10000
+Matched biological modules: 10
+Matched AUROC comparisons: 90
+Agreement modules: 62
+Agreement method pairs: 36
+Methods compared: 9
+Figure files: 10
+
+===== FINAL RANK COMPARISON =====
+         Method WuImmune_final_rank PBMCpedia_final_rank Biological_rank
+         VISION                   1                    1               2
+ AddModuleScore                   2                    5               4
+       MeanExpr                   3                    3               7
+          UCell                   3                    5               6
+           GSVA                   5                    3               1
+      singscore                   5                    2               3
+         AUCell                   7                    5               5
+         ssGSEA                   8                    8               8
+        JASMINE                   9                    9               9
+ Agreement_rank AUROC_rank Rank_change Original_shortlist
+              1          2           0               TRUE
+              6          1           3               TRUE
+              2          7           0               TRUE
+              4          8           2               TRUE
+              8          3          -2              FALSE
+              3          4          -3              FALSE
+              5          6          -2              FALSE
+              7          5           0              FALSE
+              9          9           0              FALSE
+
+Results directory: PBMCpedia/results/cross_dataset_comparison 
+Figures directory: PBMCpedia/figures/cross_dataset_comparison 
+Runtime: 1.676861 seconds
+
+CROSS-DATASET COMPARISON COMPLETED

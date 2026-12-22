@@ -1,0 +1,21 @@
+
+===== FINAL SCORING MODULES =====
+Original modules: 62 
+Included modules: 61 
+Excluded modules: 1 
+
+Excluded module:
+$Th2_module
+[1] "GATA3"
+
+
+Minimum module size: 3 
+Maximum module size: 30 
+Cells: 7788 
+Gene background: 14559 
+Methods: 4 
+Expected total scores: 1900272 
+
+Module validation: PASS
+
+FINAL SCORING MODULES PREPARED

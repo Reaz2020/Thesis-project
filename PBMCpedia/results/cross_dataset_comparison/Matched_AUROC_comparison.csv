@@ -1,0 +1,91 @@
+"Module","Method","AUROC_WuImmune","Target_population_WuImmune","Target_cells_WuImmune","AUROC_PBMCpedia","Target_population_PBMCpedia","Target_cells_PBMCpedia","Group","AUROC_difference"
+"B_cell_identity_module","AddModuleScore",0.975669356352598,"B-cells",3128,0.974437386666667,"Naive B cell; Memory B cell",2500,"Identity",-0.00123196968593098
+"B_cell_identity_module","AUCell",0.970074890670206,"B-cells",3128,0.96912536,"Naive B cell; Memory B cell",2500,"Identity",-0.000949530670205978
+"B_cell_identity_module","GSVA",0.97154036354353,"B-cells",3128,0.972955013333333,"Naive B cell; Memory B cell",2500,"Identity",0.00141464978980299
+"B_cell_identity_module","JASMINE",0.943110462257075,"B-cells",3128,0.96075576,"Naive B cell; Memory B cell",2500,"Identity",0.017645297742925
+"B_cell_identity_module","MeanExpr",0.970402576943626,"B-cells",3128,0.96754696,"Naive B cell; Memory B cell",2500,"Identity",-0.00285561694362602
+"B_cell_identity_module","singscore",0.976501828724876,"B-cells",3128,0.97789448,"Naive B cell; Memory B cell",2500,"Identity",0.001392651275124
+"B_cell_identity_module","ssGSEA",0.968193108388186,"B-cells",3128,0.977614533333333,"Naive B cell; Memory B cell",2500,"Identity",0.00942142494514708
+"B_cell_identity_module","UCell",0.969702882612047,"B-cells",3128,0.967964666666667,"Naive B cell; Memory B cell",2500,"Identity",-0.00173821594537993
+"B_cell_identity_module","VISION",0.9771992310201,"B-cells",3128,0.978199466666667,"Naive B cell; Memory B cell",2500,"Identity",0.00100023564656704
+"CD4_identity_module","AddModuleScore",0.851849908184707,"T cells CD4+",18956,0.86151488,"Naive CD4 T cell; Memory CD4 T cell; Treg",1250,"Identity",0.00966497181529302
+"CD4_identity_module","AUCell",0.834375641657474,"T cells CD4+",18956,0.845363794285714,"Naive CD4 T cell; Memory CD4 T cell; Treg",1250,"Identity",0.0109881526282399
+"CD4_identity_module","GSVA",0.796824999198018,"T cells CD4+",18956,0.838936594285714,"Naive CD4 T cell; Memory CD4 T cell; Treg",1250,"Identity",0.042111595087696
+"CD4_identity_module","JASMINE",0.769794744498451,"T cells CD4+",18956,0.757795794285714,"Naive CD4 T cell; Memory CD4 T cell; Treg",1250,"Identity",-0.011998950212737
+"CD4_identity_module","MeanExpr",0.837911222882731,"T cells CD4+",18956,0.838184137142857,"Naive CD4 T cell; Memory CD4 T cell; Treg",1250,"Identity",0.000272914260125989
+"CD4_identity_module","singscore",0.834349104524037,"T cells CD4+",18956,0.857190262857143,"Naive CD4 T cell; Memory CD4 T cell; Treg",1250,"Identity",0.022841158333106
+"CD4_identity_module","ssGSEA",0.777970526999454,"T cells CD4+",18956,0.841330742857143,"Naive CD4 T cell; Memory CD4 T cell; Treg",1250,"Identity",0.063360215857689
+"CD4_identity_module","UCell",0.835174001853923,"T cells CD4+",18956,0.843508891428571,"Naive CD4 T cell; Memory CD4 T cell; Treg",1250,"Identity",0.00833488957464801
+"CD4_identity_module","VISION",0.847323363104375,"T cells CD4+",18956,0.858644022857143,"Naive CD4 T cell; Memory CD4 T cell; Treg",1250,"Identity",0.0113206597527681
+"CD8_identity_module","AddModuleScore",0.88828361289785,"T cells CD8+",11357,0.790981942857143,"Naive CD8 T cell; Memory CD8 T cell",1250,"Identity",-0.097301670040707
+"CD8_identity_module","AUCell",0.87461507872481,"T cells CD8+",11357,0.794057828571429,"Naive CD8 T cell; Memory CD8 T cell",1250,"Identity",-0.080557250153381
+"CD8_identity_module","GSVA",0.877513691682193,"T cells CD8+",11357,0.797119314285714,"Naive CD8 T cell; Memory CD8 T cell",1250,"Identity",-0.0803943773964789
+"CD8_identity_module","JASMINE",0.864855644600493,"T cells CD8+",11357,0.775398948571429,"Naive CD8 T cell; Memory CD8 T cell",1250,"Identity",-0.089456696029064
+"CD8_identity_module","MeanExpr",0.875202289531702,"T cells CD8+",11357,0.786092891428571,"Naive CD8 T cell; Memory CD8 T cell",1250,"Identity",-0.089109398103131
+"CD8_identity_module","singscore",0.888062056856923,"T cells CD8+",11357,0.810749714285714,"Naive CD8 T cell; Memory CD8 T cell",1250,"Identity",-0.077312342571209
+"CD8_identity_module","ssGSEA",0.877311435704939,"T cells CD8+",11357,0.804575314285714,"Naive CD8 T cell; Memory CD8 T cell",1250,"Identity",-0.0727361214192249
+"CD8_identity_module","UCell",0.874466458680045,"T cells CD8+",11357,0.793465737142857,"Naive CD8 T cell; Memory CD8 T cell",1250,"Identity",-0.0810007215371881
+"CD8_identity_module","VISION",0.89112711238958,"T cells CD8+",11357,0.807714468571429,"Naive CD8 T cell; Memory CD8 T cell",1250,"Identity",-0.083412643818151
+"cDC1_identity_module","AddModuleScore",0.984476986041413,"Myeloid_c3_cDC1_CLEC9A",155,0.481859430926642,"cDC1",238,"Identity",-0.502617555114771
+"cDC1_identity_module","AUCell",0.974731505970987,"Myeloid_c3_cDC1_CLEC9A",155,0.450877093308128,"cDC1",238,"Identity",-0.523854412662859
+"cDC1_identity_module","GSVA",0.975861326776753,"Myeloid_c3_cDC1_CLEC9A",155,0.550364214524163,"cDC1",238,"Identity",-0.42549711225259
+"cDC1_identity_module","JASMINE",0.967217163451719,"Myeloid_c3_cDC1_CLEC9A",155,0.430557564144281,"cDC1",238,"Identity",-0.536659599307438
+"cDC1_identity_module","MeanExpr",0.982080705918244,"Myeloid_c3_cDC1_CLEC9A",155,0.431439047653481,"cDC1",238,"Identity",-0.550641658264763
+"cDC1_identity_module","singscore",0.984998784860918,"Myeloid_c3_cDC1_CLEC9A",155,0.524137067242386,"cDC1",238,"Identity",-0.460861717618532
+"cDC1_identity_module","ssGSEA",0.981638085044223,"Myeloid_c3_cDC1_CLEC9A",155,0.518831164918334,"cDC1",238,"Identity",-0.462806920125889
+"cDC1_identity_module","UCell",0.977257379384519,"Myeloid_c3_cDC1_CLEC9A",155,0.445612725729505,"cDC1",238,"Identity",-0.531644653655014
+"cDC1_identity_module","VISION",0.985238774829557,"Myeloid_c3_cDC1_CLEC9A",155,0.526335611072948,"cDC1",238,"Identity",-0.458903163756609
+"cDC2_identity_module","AddModuleScore",0.975027973881784,"Myeloid_c11_cDC2_CD1C",333,0.750669512171584,"cDC2",812,"Identity",-0.2243584617102
+"cDC2_identity_module","AUCell",0.976451033780613,"Myeloid_c11_cDC2_CD1C",333,0.725203655013715,"cDC2",812,"Identity",-0.251247378766898
+"cDC2_identity_module","GSVA",0.973498211664309,"Myeloid_c11_cDC2_CD1C",333,0.749490728429243,"cDC2",812,"Identity",-0.224007483235066
+"cDC2_identity_module","JASMINE",0.810381072808179,"Myeloid_c11_cDC2_CD1C",333,0.648057891960171,"cDC2",812,"Identity",-0.162323180848008
+"cDC2_identity_module","MeanExpr",0.978011351387583,"Myeloid_c11_cDC2_CD1C",333,0.710776170352848,"cDC2",812,"Identity",-0.267235181034735
+"cDC2_identity_module","singscore",0.97479947270818,"Myeloid_c11_cDC2_CD1C",333,0.755606611536573,"cDC2",812,"Identity",-0.219192861171607
+"cDC2_identity_module","ssGSEA",0.958782893088141,"Myeloid_c11_cDC2_CD1C",333,0.76779957419294,"cDC2",812,"Identity",-0.190983318895201
+"cDC2_identity_module","UCell",0.977015523466358,"Myeloid_c11_cDC2_CD1C",333,0.72157099858243,"cDC2",812,"Identity",-0.255444524883928
+"cDC2_identity_module","VISION",0.973963788844143,"Myeloid_c11_cDC2_CD1C",333,0.748012239138221,"cDC2",812,"Identity",-0.225951549705922
+"Memory_B_cell_module","AddModuleScore",0.79764448347433,"B cells Memory",2503,0.869533988571429,"Memory B cell",1250,"Identity",0.071889505097099
+"Memory_B_cell_module","AUCell",0.762442734824182,"B cells Memory",2503,0.854808,"Memory B cell",1250,"Identity",0.092365265175818
+"Memory_B_cell_module","GSVA",0.781286426011242,"B cells Memory",2503,0.856716754285714,"Memory B cell",1250,"Identity",0.075430328274472
+"Memory_B_cell_module","JASMINE",0.706378065413178,"B cells Memory",2503,0.800871771428571,"Memory B cell",1250,"Identity",0.094493706015393
+"Memory_B_cell_module","MeanExpr",0.766054620074078,"B cells Memory",2503,0.852696182857143,"Memory B cell",1250,"Identity",0.086641562783065
+"Memory_B_cell_module","singscore",0.794501782889969,"B cells Memory",2503,0.876510217142857,"Memory B cell",1250,"Identity",0.0820084342528881
+"Memory_B_cell_module","ssGSEA",0.760591180406893,"B cells Memory",2503,0.881986605714286,"Memory B cell",1250,"Identity",0.121395425307393
+"Memory_B_cell_module","UCell",0.760998210893774,"B cells Memory",2503,0.851275062857143,"Memory B cell",1250,"Identity",0.0902768519633691
+"Memory_B_cell_module","VISION",0.795036754884887,"B cells Memory",2503,0.874320822857143,"Memory B cell",1250,"Identity",0.079284067972256
+"Naive_B_cell_module","AddModuleScore",0.976220591447874,"B cells Naive",625,0.968118308571429,"Naive B cell",1250,"Identity",-0.00810228287644499
+"Naive_B_cell_module","AUCell",0.968923597232898,"B cells Naive",625,0.967967954285714,"Naive B cell",1250,"Identity",-0.000955642947183977
+"Naive_B_cell_module","GSVA",0.976139374570169,"B cells Naive",625,0.959444068571429,"Naive B cell",1250,"Identity",-0.0166953059987399
+"Naive_B_cell_module","JASMINE",0.950333799911,"B cells Naive",625,0.939852022857143,"Naive B cell",1250,"Identity",-0.010481777053857
+"Naive_B_cell_module","MeanExpr",0.969608414579878,"B cells Naive",625,0.966281828571429,"Naive B cell",1250,"Identity",-0.00332658600844904
+"Naive_B_cell_module","singscore",0.978194409158947,"B cells Naive",625,0.968976685714286,"Naive B cell",1250,"Identity",-0.00921772344466099
+"Naive_B_cell_module","ssGSEA",0.975430041668352,"B cells Naive",625,0.963151131428571,"Naive B cell",1250,"Identity",-0.012278910239781
+"Naive_B_cell_module","UCell",0.968941672397751,"B cells Naive",625,0.96516896,"Naive B cell",1250,"Identity",-0.00377271239775101
+"Naive_B_cell_module","VISION",0.979005461385978,"B cells Naive",625,0.970073508571429,"Naive B cell",1250,"Identity",-0.00893195281454895
+"pDC_identity_module","AddModuleScore",0.992650016629502,"Myeloid_c4_DCs_pDC_IRF7",329,0.779301530612245,"pDC",200,"Identity",-0.213348486017257
+"pDC_identity_module","AUCell",0.990175300990326,"Myeloid_c4_DCs_pDC_IRF7",329,0.732267602040816,"pDC",200,"Identity",-0.25790769894951
+"pDC_identity_module","GSVA",0.988296185555178,"Myeloid_c4_DCs_pDC_IRF7",329,0.724319132653061,"pDC",200,"Identity",-0.263977052902117
+"pDC_identity_module","JASMINE",0.971821824629827,"Myeloid_c4_DCs_pDC_IRF7",329,0.725950255102041,"pDC",200,"Identity",-0.245871569527786
+"pDC_identity_module","MeanExpr",0.992822942675092,"Myeloid_c4_DCs_pDC_IRF7",329,0.738404846938776,"pDC",200,"Identity",-0.254418095736316
+"pDC_identity_module","singscore",0.992549390111014,"Myeloid_c4_DCs_pDC_IRF7",329,0.735925510204082,"pDC",200,"Identity",-0.256623879906932
+"pDC_identity_module","ssGSEA",0.991253712913796,"Myeloid_c4_DCs_pDC_IRF7",329,0.647466836734694,"pDC",200,"Identity",-0.343786876179102
+"pDC_identity_module","UCell",0.990295392766111,"Myeloid_c4_DCs_pDC_IRF7",329,0.739942857142857,"pDC",200,"Identity",-0.250352535623254
+"pDC_identity_module","VISION",0.993178420442957,"Myeloid_c4_DCs_pDC_IRF7",329,0.761328571428571,"pDC",200,"Identity",-0.231849849014386
+"Proliferating_module","AddModuleScore",0.963166875200178,"T_cells_c11_MKI67",1501,0.709810377142857,"Proliferating T cell",1250,"State_shared",-0.253356498057321
+"Proliferating_module","AUCell",0.965073351014209,"T_cells_c11_MKI67",1501,0.656582354285714,"Proliferating T cell",1250,"State_shared",-0.308490996728495
+"Proliferating_module","GSVA",0.95868744039262,"T_cells_c11_MKI67",1501,0.722277028571429,"Proliferating T cell",1250,"State_shared",-0.236410411821191
+"Proliferating_module","JASMINE",0.927947592891479,"T_cells_c11_MKI67",1501,0.607958171428571,"Proliferating T cell",1250,"State_shared",-0.319989421462908
+"Proliferating_module","MeanExpr",0.966106790248232,"T_cells_c11_MKI67",1501,0.653123931428571,"Proliferating T cell",1250,"State_shared",-0.312982858819661
+"Proliferating_module","singscore",0.96267936335347,"T_cells_c11_MKI67",1501,0.689116937142857,"Proliferating T cell",1250,"State_shared",-0.273562426210613
+"Proliferating_module","ssGSEA",0.958509532283037,"T_cells_c11_MKI67",1501,0.704023222857143,"Proliferating T cell",1250,"State_shared",-0.254486309425894
+"Proliferating_module","UCell",0.964451475192698,"T_cells_c11_MKI67",1501,0.640856228571429,"Proliferating T cell",1250,"State_shared",-0.323595246621269
+"Proliferating_module","VISION",0.96375675143304,"T_cells_c11_MKI67",1501,0.692748342857143,"Proliferating T cell",1250,"State_shared",-0.271008408575897
+"Treg_module","AddModuleScore",0.939011381171969,"T_cells_c2_CD4+_T-regs_FOXP3",4202,0.747561273105082,"Treg",138,"Identity",-0.191450108066887
+"Treg_module","AUCell",0.924054128921592,"T_cells_c2_CD4+_T-regs_FOXP3",4202,0.71333422976202,"Treg",138,"Identity",-0.210719899159572
+"Treg_module","GSVA",0.915069454176357,"T_cells_c2_CD4+_T-regs_FOXP3",4202,0.795913313876422,"Treg",138,"Identity",-0.119156140299935
+"Treg_module","JASMINE",0.877234144011993,"T_cells_c2_CD4+_T-regs_FOXP3",4202,0.674946875578637,"Treg",138,"Identity",-0.202287268433356
+"Treg_module","MeanExpr",0.925257084137932,"T_cells_c2_CD4+_T-regs_FOXP3",4202,0.702427190886406,"Treg",138,"Identity",-0.222829893251526
+"Treg_module","singscore",0.928848804669276,"T_cells_c2_CD4+_T-regs_FOXP3",4202,0.784682238073825,"Treg",138,"Identity",-0.144166566595451
+"Treg_module","ssGSEA",0.922048048963965,"T_cells_c2_CD4+_T-regs_FOXP3",4202,0.783934969242209,"Treg",138,"Identity",-0.138113079721756
+"Treg_module","UCell",0.925261302957748,"T_cells_c2_CD4+_T-regs_FOXP3",4202,0.701388215342744,"Treg",138,"Identity",-0.223873087615004
+"Treg_module","VISION",0.934303074473503,"T_cells_c2_CD4+_T-regs_FOXP3",4202,0.782240572068458,"Treg",138,"Identity",-0.152062502405045

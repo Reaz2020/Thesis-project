@@ -1,0 +1,13 @@
+Scoring method: VISION.
+All 7788 cells and 61 selected modules retained.
+Each module standardized across the joint dataset.
+Z-score scaling: mean zero and sample SD one.
+Original module scores preserved.
+No additional gene-expression normalization.
+PCA calculated using scaled module scores.
+All 61 principal components initially retained.
+PC selection will follow explained variance inspection.
+Disease labels were not used as PCA input features.
+No clustering performed in this script.
+No batch correction applied to module scores.
+PCA loadings describe association with components, not causality.

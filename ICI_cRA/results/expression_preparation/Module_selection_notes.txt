@@ -1,0 +1,8 @@
+Original module library: 62 modules.
+Primary scoring library: 61 modules.
+Minimum requirement: three detected genes.
+Th2 excluded because only one of four genes was detected.
+The same 61 modules will be used across all four methods.
+Original module definitions remain unchanged.
+Existing SCT data layer retained as scoring input.
+No additional normalization performed.

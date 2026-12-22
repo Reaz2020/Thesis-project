@@ -1,0 +1,59 @@
+Completed module: B_cell_identity_module 
+Completed module: Naive_B_cell_module 
+Completed module: Memory_B_cell_module 
+Completed module: CD4_identity_module 
+Completed module: CD8_identity_module 
+Completed module: Treg_module 
+Completed module: cDC1_identity_module 
+Completed module: cDC2_identity_module 
+Completed module: pDC_identity_module 
+
+===== RECOGNITION VALIDATION =====
+Biological comparisons: 81 
+Validation: PASS
+Heatmap saved: MeanExpr 
+Heatmap saved: AddModuleScore 
+Heatmap saved: UCell 
+Heatmap saved: VISION 
+Heatmap saved: singscore 
+Heatmap saved: GSVA 
+Heatmap saved: AUCell 
+Heatmap saved: ssGSEA 
+Heatmap saved: JASMINE 
+
+===== METHOD RECOGNITION SUMMARY =====
+         Method Modules Target_highest Target_strict_highest Valid_margins
+       MeanExpr       9              6                     6             9
+ AddModuleScore       9              6                     6             9
+          UCell       9              6                     6             9
+         VISION       9              6                     6             9
+      singscore       9              7                     7             9
+           GSVA       9              6                     6             9
+         AUCell       9              6                     6             9
+         ssGSEA       9              5                     5             9
+        JASMINE       9              6                     6             9
+ Mean_relative_margin
+           0.19715077
+           0.19549528
+           0.21730817
+           0.23882017
+           0.23865361
+           0.28352121
+           0.21822089
+           0.14243118
+           0.07362815
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Identity modules: 9 
+Scoring methods: 9 
+Biological comparisons: 81 
+Undefined margins: 0 
+Individual heatmaps: 9
+Combined heatmaps: 1
+Total figure files: 20
+Results directory: PBMCpedia/results/identity_recognition 
+Figures directory: PBMCpedia/figures/identity_recognition 
+Runtime: 4.51157 seconds
+
+IDENTITY RECOGNITION COMPLETED

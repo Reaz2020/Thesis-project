@@ -1,0 +1,16 @@
+Cross-dataset comparison uses saved original scores and results.
+Matched AUROC: nine identity modules and one functional module.
+Target versus all remaining cells in each dataset.
+Target labels are comparable proxies, not identical populations.
+Equal-module weighting is the primary matched AUROC summary.
+Equal-group weighting also reported for sensitivity analysis.
+Equal-group weighting assigns proliferation 50 percent weight.
+Agreement comparison includes all 62 modules.
+Agreement pattern correlation uses 36 unique method pairs.
+Method pairs are not independent biological replicates.
+Original final rankings are compared descriptively.
+Biological target sets and population composition differ.
+Gene coverage and expression backgrounds also differ.
+AUROC remains outside the original two-stage composite.
+No statistical superiority is established.
+No original scores were recalculated.

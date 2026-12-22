@@ -1,0 +1,10 @@
+"Method","Modules","Target_highest","Target_strict_highest","Valid_margins","Mean_relative_margin"
+"MeanExpr",9,6,6,9,0.197150769270227
+"AddModuleScore",9,6,6,9,0.195495280154631
+"UCell",9,6,6,9,0.217308168774
+"VISION",9,6,6,9,0.238820170896342
+"singscore",9,7,7,9,0.238653606139583
+"GSVA",9,6,6,9,0.283521214491888
+"AUCell",9,6,6,9,0.218220885382242
+"ssGSEA",9,5,5,9,0.142431175395725
+"JASMINE",9,6,6,9,0.0736281519103152

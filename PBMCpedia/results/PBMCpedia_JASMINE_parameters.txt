@@ -1,0 +1,18 @@
+Method: JASMINE odds ratio
+Input: Normalized RNA data layer
+Cells: 10000
+Modules: 62
+Unique module genes: 326
+Background gene features: 33861
+Batch size: 500
+Number of batches: 20
+Rank component: RankCalculation
+Odds ratio component: ORCalculation
+Normalization: Min-max per component per module
+Normalization performed across all cells
+Constant components normalized to zero
+Final score: Mean of both normalized components
+Component weights: 0.5 and 0.5
+Random seed: 123
+Source file: external/JASMINE/JASMINE_V1_11October2021.r
+Source MD5: 13fa3ee79e14fa69eb554c7256856c04

@@ -1,0 +1,39 @@
+
+===== ICI_cRA VISION SCORING =====
+Cells: 7788 
+Gene features: 14559 
+Modules: 61 
+VISION version: 3.0.2 
+Random seed: 123
+VISION signatures created: 61 
+
+Initializing VISION object...
+
+Using 14559/14559 genes detected in 0.00% of cells for signature analysis.
+See the `sig_gene_threshold` input to change this behavior.
+
+Signature retention validation: PASS
+Signature gene validation: PASS
+Effective normalization: znorm_columns 
+
+Starting VISION scoring...
+Evaluating signature scores on cells...
+
+Evaluating signature-gene importance...
+
+Raw score dimensions: 7788 61 
+Score quality validation: PASS
+
+===== FINAL SUMMARY =====
+Cells: 7788 
+Modules: 61 
+Total scores: 475068 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: -0.7744015 
+Maximum score: 13.90583 
+Scoring runtime: 2.779745 seconds
+Total runtime: 21.61978 seconds
+
+VISION SCORING COMPLETED

@@ -1,0 +1,17 @@
+Method: ssGSEA
+Input: Normalized RNA data layer
+Cells: 10000
+Modules: 62
+Unique module genes: 326
+Background gene features: 33861
+Alpha: 0.25
+Batch size: 500
+Number of batches: 20
+Internal normalization: FALSE
+Global normalization: TRUE
+Normalization: raw score / global range
+Normalization factor: 19789.6733785032
+Maximum context difference: 0
+CPU cores: 1
+Random seed: 123
+GSVA version: 2.6.12

@@ -1,0 +1,5 @@
+"Disease","ACPA_status","Cells","Percentage"
+"ICI_arthritis","Negative",2739,35.17
+"RA","Negative",2387,30.65
+"ICI_arthritis","Positive",965,12.39
+"RA","Positive",1697,21.79

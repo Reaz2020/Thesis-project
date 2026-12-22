@@ -1,0 +1,28 @@
+
+===== ICI_cRA ADDMODULESCORE =====
+Cells: 7788 
+Gene features: 14559 
+Modules: 61 
+Seurat version: 5.5.1 
+Random seed: 123
+Expression bins: 24 
+Control genes per gene: 100 
+Gene pool: 14559 
+
+Starting AddModuleScore...
+Raw score dimensions: 7788 61 
+Score quality validation: PASS
+
+===== FINAL SUMMARY =====
+Cells: 7788 
+Modules: 61 
+Total scores: 475068 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: -1.548208 
+Maximum score: 3.838053 
+Scoring runtime: 5.555552 seconds
+Total runtime: 24.62509 seconds
+
+ADDMODULESCORE SCORING COMPLETED

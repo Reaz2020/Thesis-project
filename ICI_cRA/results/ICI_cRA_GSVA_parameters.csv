@@ -1,0 +1,2 @@
+"Method","Version","Assay","Layer","Cells","Initial_gene_background","Modules","Seed","Kernel","Row_normalization","Minimum_gene_set_size","Maximum_gene_set_size","Tau","MaxDiff","AbsRanking","Sparse","FilterRows","CPU_cores","Scoring_runtime_seconds"
+"GSVA","2.6.12","SCT","data",7788,14559,61,123,"Gaussian","ECDF",1,Inf,1,TRUE,FALSE,TRUE,TRUE,1,236.526353120804

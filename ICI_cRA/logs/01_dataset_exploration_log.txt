@@ -1,0 +1,199 @@
+
+===== LOADING JOINT DATASET =====
+Available objects:
+[1] "obj_small"
+
+===== DATASET OVERVIEW =====
+Features: 14559 
+Cells: 7788 
+Assays: SCT 
+Default assay: SCT 
+Reductions: integrated.rpca umap 
+
+===== METADATA COLUMNS =====
+[1] "orig.ident"                  "SampleType"                 
+[3] "cohort"                      "integrated.rpca_snn_res.0.8"
+[5] "ACPA_group"                 
+                                                 Column Unique_values
+orig.ident                                   orig.ident            21
+SampleType                                   SampleType             1
+cohort                                           cohort             2
+integrated.rpca_snn_res.0.8 integrated.rpca_snn_res.0.8            29
+ACPA_group                                   ACPA_group             4
+                            Missing_values
+orig.ident                               0
+SampleType                            4084
+cohort                                   0
+integrated.rpca_snn_res.0.8              0
+ACPA_group                               0
+
+===== DISEASE AND ACPA GROUPS =====
+
+ICI_ACPAneg ICI_ACPApos  RA_ACPAneg  RA_ACPApos 
+       2739         965        2387        1697 
+
+===== DISEASE SUMMARY =====
+
+ICI_arthritis            RA 
+         3704          4084 
+
+===== DISEASE BY ACPA STATUS =====
+               
+                Negative Positive
+  ICI_arthritis     2739      965
+  RA                2387     1697
+
+===== SAMPLE TYPES =====
+
+  sf <NA> 
+3704 4084 
+
+===== SAMPLE TYPE BY DISEASE =====
+               
+                  sf <NA>
+  ICI_arthritis 3704    0
+  RA               0 4084
+
+===== SAMPLE TYPE BY ACPA GROUP =====
+             
+                sf <NA>
+  ICI_ACPAneg 2739    0
+  ICI_ACPApos  965    0
+  RA_ACPAneg     0 2387
+  RA_ACPApos     0 1697
+
+===== COHORT INFORMATION =====
+
+ cRA  ICI 
+4084 3704 
+               
+                 cRA  ICI
+  ICI_arthritis    0 3704
+  RA            4084    0
+
+===== SAMPLE COMPOSITION =====
+   ACPA_group Cells Unique_sample_identifiers Minimum_cells_per_sample
+1  RA_ACPAneg  2387                         8                       29
+2  RA_ACPApos  1697                         8                       34
+3 ICI_ACPApos   965                         1                      965
+4 ICI_ACPAneg  2739                         4                      611
+  Median_cells_per_sample Maximum_cells_per_sample
+1                   219.5                      588
+2                   132.0                      466
+3                   965.0                      965
+4                   701.0                      726
+
+Total unique original sample identifiers: 21 
+
+===== CELL CLUSTERS =====
+
+  0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16  17  18  19 
+300 300 300 300 300 300 300 300 300 300 300 300 300 300 300 300 300 300 300 300 
+ 20  21  22  23  24  25  26  27  28 
+300 300 246 300 183 163 110 109  77 
+Number of clusters: 29 
+
+===== CLUSTER BY DISEASE =====
+       Disease
+Cluster ICI_arthritis  RA
+     0            150 150
+     1            150 150
+     2            150 150
+     3            150 150
+     4            150 150
+     5            150 150
+     6            150 150
+     7            150 150
+     8            150 150
+     9            150 150
+     10           150 150
+     11           150 150
+     12           150 150
+     13           150 150
+     14           150 150
+     15           150 150
+     16           150 150
+     17           150 150
+     18           150 150
+     19           150 150
+     20           150 150
+     21           150 150
+     22            96 150
+     23           150 150
+     24            33 150
+     25            13 150
+     26           110   0
+     27             1 108
+     28             1  76
+
+===== EXPRESSION LAYERS =====
+[1] "counts"     "data"       "scale.data"
+  Assay      Layer Features Cells Matrix_class
+1   SCT     counts    14559  7788    dgCMatrix
+2   SCT       data    14559  7788    dgCMatrix
+3   SCT scale.data     6960  7788       matrix
+
+===== EXAMPLE GENE NAMES =====
+ [1] "SAMD11"   "NOC2L"    "KLHL17"   "PLEKHN1"  "HES4"     "ISG15"   
+ [7] "AGRN"     "C1orf159" "TTLL10"   "TNFRSF18" "TNFRSF4"  "SDF4"    
+[13] "B3GALT6"  "C1QTNF12" "UBE2J2"   "SCNN1D"   "ACAP3"    "PUSL1"   
+[19] "INTS11"   "CPTP"    
+
+===== VARIABLE FEATURES =====
+Number of variable features: 3000 
+ [1] "GNLY"    "FN1"     "SPP1"    "IFI30"   "CST3"    "LYZ"     "S100A9" 
+ [8] "CXCL13"  "IGKC"    "WDFY4"   "IRF8"    "XCR1"    "CXCL8"   "H1-5"   
+[15] "CCL5"    "TACSTD2" "VCAN"    "RNASE1"  "CCL4"    "CD74"   
+
+===== ORIGINAL MODULE LIBRARY =====
+Modules: 62 
+Unique module genes: 327 
+
+===== GENE AVAILABILITY =====
+Original module genes: 327 
+Available genes: 324 
+Missing genes: 3 
+Gene coverage: 99.08 %
+
+Missing genes:
+[1] "ITGAE"   "CASP1"   "TRAV1-2"
+
+===== GENE DETECTION =====
+Available genes with positive expression: 321 
+Available but not detected: 3 
+
+===== MODULE COVERAGE =====
+Fully available modules: 59 
+Partially available modules: 3 
+Empty modules: 0 
+                              Module Original_genes Available_genes
+27    HOBIT_tissue_adaptation_module              9               8
+32 IL1B_inflammasome_effector_module             17              16
+40                MAIT_like_T_module              7               6
+   Detected_genes Coverage_percentage Missing_genes
+27              8            88.88889         ITGAE
+32             16            94.11765         CASP1
+40              6            85.71429       TRAV1-2
+Saved plot: Disease_composition 
+Saved plot: Module_gene_coverage 
+Saved plot: UMAP_disease 
+Saved plot: UMAP_ACPA_group 
+Saved plot: UMAP_clusters 
+Saved plot: UMAP_sample_type 
+
+===== FINAL DATASET SUMMARY =====
+Cells: 7788 
+Features: 14559 
+Disease groups: 2 
+ACPA groups: 4 
+Clusters: 29 
+Original modules: 62 
+Original module genes: 327 
+Available module genes: 324 
+Detected module genes: 321 
+
+Results directory: ICI_cRA/results/dataset_exploration 
+Figures directory: ICI_cRA/figures/dataset_exploration 
+Runtime: 22.7496 seconds
+
+ICI_cRA DATASET EXPLORATION COMPLETED

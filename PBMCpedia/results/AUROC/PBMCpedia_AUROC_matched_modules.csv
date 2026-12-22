@@ -1,0 +1,91 @@
+"Module","Group","Method","Target_population","Comparison","Target_cells","Other_cells","Total_cells","Module_size","Cross_dataset_matched","AUROC","ROC_integrated_AUROC","Verification_difference"
+"B_cell_identity_module","Identity","AddModuleScore","Naive B cell; Memory B cell","Target versus all other cells",2500,7500,10000,7,TRUE,0.974437386666667,0.97443738666661,5.67323965583455e-14
+"B_cell_identity_module","Identity","UCell","Naive B cell; Memory B cell","Target versus all other cells",2500,7500,10000,7,TRUE,0.967964666666667,0.967964666666667,1.11022302462516e-16
+"B_cell_identity_module","Identity","AUCell","Naive B cell; Memory B cell","Target versus all other cells",2500,7500,10000,7,TRUE,0.96912536,0.96912536,1.11022302462516e-16
+"B_cell_identity_module","Identity","JASMINE","Naive B cell; Memory B cell","Target versus all other cells",2500,7500,10000,7,TRUE,0.96075576,0.96075576,1.11022302462516e-16
+"B_cell_identity_module","Identity","VISION","Naive B cell; Memory B cell","Target versus all other cells",2500,7500,10000,7,TRUE,0.978199466666667,0.978199466666647,1.92068583260152e-14
+"B_cell_identity_module","Identity","GSVA","Naive B cell; Memory B cell","Target versus all other cells",2500,7500,10000,7,TRUE,0.972955013333333,0.972955013333319,1.43218770176645e-14
+"B_cell_identity_module","Identity","singscore","Naive B cell; Memory B cell","Target versus all other cells",2500,7500,10000,7,TRUE,0.97789448,0.97789447999998,2.02060590481778e-14
+"B_cell_identity_module","Identity","MeanExpr","Naive B cell; Memory B cell","Target versus all other cells",2500,7500,10000,7,TRUE,0.96754696,0.96754696,2.22044604925031e-16
+"B_cell_identity_module","Identity","ssGSEA","Naive B cell; Memory B cell","Target versus all other cells",2500,7500,10000,7,TRUE,0.977614533333333,0.977614533333293,4.06341627012807e-14
+"Naive_B_cell_module","Identity","AddModuleScore","Naive B cell","Target versus all other cells",1250,8750,10000,7,TRUE,0.968118308571429,0.968118308571437,8.65973959207622e-15
+"Naive_B_cell_module","Identity","UCell","Naive B cell","Target versus all other cells",1250,8750,10000,7,TRUE,0.96516896,0.965168959999999,7.7715611723761e-16
+"Naive_B_cell_module","Identity","AUCell","Naive B cell","Target versus all other cells",1250,8750,10000,7,TRUE,0.967967954285714,0.967967954285715,1.22124532708767e-15
+"Naive_B_cell_module","Identity","JASMINE","Naive B cell","Target versus all other cells",1250,8750,10000,7,TRUE,0.939852022857143,0.939852022857143,0
+"Naive_B_cell_module","Identity","VISION","Naive B cell","Target versus all other cells",1250,8750,10000,7,TRUE,0.970073508571429,0.970073508571419,9.2148511043888e-15
+"Naive_B_cell_module","Identity","GSVA","Naive B cell","Target versus all other cells",1250,8750,10000,7,TRUE,0.959444068571429,0.959444068571427,1.22124532708767e-15
+"Naive_B_cell_module","Identity","singscore","Naive B cell","Target versus all other cells",1250,8750,10000,7,TRUE,0.968976685714286,0.96897668571429,4.66293670342566e-15
+"Naive_B_cell_module","Identity","MeanExpr","Naive B cell","Target versus all other cells",1250,8750,10000,7,TRUE,0.966281828571429,0.966281828571429,8.88178419700125e-16
+"Naive_B_cell_module","Identity","ssGSEA","Naive B cell","Target versus all other cells",1250,8750,10000,7,TRUE,0.963151131428571,0.963151131428571,7.7715611723761e-16
+"Memory_B_cell_module","Identity","AddModuleScore","Memory B cell","Target versus all other cells",1250,8750,10000,6,TRUE,0.869533988571429,0.869533988571395,3.36397576461422e-14
+"Memory_B_cell_module","Identity","UCell","Memory B cell","Target versus all other cells",1250,8750,10000,6,TRUE,0.851275062857143,0.851275062857143,0
+"Memory_B_cell_module","Identity","AUCell","Memory B cell","Target versus all other cells",1250,8750,10000,6,TRUE,0.854808,0.854808,1.11022302462516e-16
+"Memory_B_cell_module","Identity","JASMINE","Memory B cell","Target versus all other cells",1250,8750,10000,6,TRUE,0.800871771428571,0.800871771428572,2.22044604925031e-16
+"Memory_B_cell_module","Identity","VISION","Memory B cell","Target versus all other cells",1250,8750,10000,6,TRUE,0.874320822857143,0.874320822857148,4.77395900588817e-15
+"Memory_B_cell_module","Identity","GSVA","Memory B cell","Target versus all other cells",1250,8750,10000,6,TRUE,0.856716754285714,0.856716754285723,8.65973959207622e-15
+"Memory_B_cell_module","Identity","singscore","Memory B cell","Target versus all other cells",1250,8750,10000,6,TRUE,0.876510217142857,0.876510217142871,1.3988810110277e-14
+"Memory_B_cell_module","Identity","MeanExpr","Memory B cell","Target versus all other cells",1250,8750,10000,6,TRUE,0.852696182857143,0.852696182857143,1.11022302462516e-16
+"Memory_B_cell_module","Identity","ssGSEA","Memory B cell","Target versus all other cells",1250,8750,10000,6,TRUE,0.881986605714286,0.881986605714298,1.27675647831893e-14
+"CD4_identity_module","Identity","AddModuleScore","Naive CD4 T cell; Memory CD4 T cell; Treg","Target versus all other cells",1250,8750,10000,4,TRUE,0.86151488,0.861514879999991,8.54871728961371e-15
+"CD4_identity_module","Identity","UCell","Naive CD4 T cell; Memory CD4 T cell; Treg","Target versus all other cells",1250,8750,10000,4,TRUE,0.843508891428571,0.843508891428571,3.33066907387547e-16
+"CD4_identity_module","Identity","AUCell","Naive CD4 T cell; Memory CD4 T cell; Treg","Target versus all other cells",1250,8750,10000,4,TRUE,0.845363794285714,0.845363794285712,2.77555756156289e-15
+"CD4_identity_module","Identity","JASMINE","Naive CD4 T cell; Memory CD4 T cell; Treg","Target versus all other cells",1250,8750,10000,4,TRUE,0.757795794285714,0.757795794285716,1.55431223447522e-15
+"CD4_identity_module","Identity","VISION","Naive CD4 T cell; Memory CD4 T cell; Treg","Target versus all other cells",1250,8750,10000,4,TRUE,0.858644022857143,0.858644022857141,1.77635683940025e-15
+"CD4_identity_module","Identity","GSVA","Naive CD4 T cell; Memory CD4 T cell; Treg","Target versus all other cells",1250,8750,10000,4,TRUE,0.838936594285714,0.838936594285712,2.55351295663786e-15
+"CD4_identity_module","Identity","singscore","Naive CD4 T cell; Memory CD4 T cell; Treg","Target versus all other cells",1250,8750,10000,4,TRUE,0.857190262857143,0.857190262857134,8.99280649946377e-15
+"CD4_identity_module","Identity","MeanExpr","Naive CD4 T cell; Memory CD4 T cell; Treg","Target versus all other cells",1250,8750,10000,4,TRUE,0.838184137142857,0.838184137142859,2.22044604925031e-15
+"CD4_identity_module","Identity","ssGSEA","Naive CD4 T cell; Memory CD4 T cell; Treg","Target versus all other cells",1250,8750,10000,4,TRUE,0.841330742857143,0.841330742857144,7.7715611723761e-16
+"CD8_identity_module","Identity","AddModuleScore","Naive CD8 T cell; Memory CD8 T cell","Target versus all other cells",1250,8750,10000,4,TRUE,0.790981942857143,0.790981942857174,3.13082892944294e-14
+"CD8_identity_module","Identity","UCell","Naive CD8 T cell; Memory CD8 T cell","Target versus all other cells",1250,8750,10000,4,TRUE,0.793465737142857,0.793465737142857,0
+"CD8_identity_module","Identity","AUCell","Naive CD8 T cell; Memory CD8 T cell","Target versus all other cells",1250,8750,10000,4,TRUE,0.794057828571429,0.794057828571429,2.22044604925031e-16
+"CD8_identity_module","Identity","JASMINE","Naive CD8 T cell; Memory CD8 T cell","Target versus all other cells",1250,8750,10000,4,TRUE,0.775398948571429,0.775398948571429,4.44089209850063e-16
+"CD8_identity_module","Identity","VISION","Naive CD8 T cell; Memory CD8 T cell","Target versus all other cells",1250,8750,10000,4,TRUE,0.807714468571429,0.807714468571456,2.75335310107039e-14
+"CD8_identity_module","Identity","GSVA","Naive CD8 T cell; Memory CD8 T cell","Target versus all other cells",1250,8750,10000,4,TRUE,0.797119314285714,0.797119314285733,1.89848137210902e-14
+"CD8_identity_module","Identity","singscore","Naive CD8 T cell; Memory CD8 T cell","Target versus all other cells",1250,8750,10000,4,TRUE,0.810749714285714,0.810749714285736,2.19824158875781e-14
+"CD8_identity_module","Identity","MeanExpr","Naive CD8 T cell; Memory CD8 T cell","Target versus all other cells",1250,8750,10000,4,TRUE,0.786092891428571,0.786092891428572,1.11022302462516e-16
+"CD8_identity_module","Identity","ssGSEA","Naive CD8 T cell; Memory CD8 T cell","Target versus all other cells",1250,8750,10000,4,TRUE,0.804575314285714,0.804575314285727,1.26565424807268e-14
+"Treg_module","Identity","AddModuleScore","Treg","Target versus all other cells",138,9862,10000,7,TRUE,0.747561273105082,0.747561273105098,1.64313007644523e-14
+"Treg_module","Identity","UCell","Treg","Target versus all other cells",138,9862,10000,7,TRUE,0.701388215342744,0.701388215342745,2.22044604925031e-16
+"Treg_module","Identity","AUCell","Treg","Target versus all other cells",138,9862,10000,7,TRUE,0.71333422976202,0.71333422976202,3.33066907387547e-16
+"Treg_module","Identity","JASMINE","Treg","Target versus all other cells",138,9862,10000,7,TRUE,0.674946875578637,0.674946875578637,1.11022302462516e-16
+"Treg_module","Identity","VISION","Treg","Target versus all other cells",138,9862,10000,7,TRUE,0.782240572068458,0.782240572068489,3.08642000845794e-14
+"Treg_module","Identity","GSVA","Treg","Target versus all other cells",138,9862,10000,7,TRUE,0.795913313876422,0.795913313876443,2.1316282072803e-14
+"Treg_module","Identity","singscore","Treg","Target versus all other cells",138,9862,10000,7,TRUE,0.784682238073825,0.784682238073829,4.10782519111308e-15
+"Treg_module","Identity","MeanExpr","Treg","Target versus all other cells",138,9862,10000,7,TRUE,0.702427190886406,0.702427190886406,2.22044604925031e-16
+"Treg_module","Identity","ssGSEA","Treg","Target versus all other cells",138,9862,10000,7,TRUE,0.783934969242209,0.783934969242232,2.29816166097407e-14
+"cDC1_identity_module","Identity","AddModuleScore","cDC1","Target versus all other cells",238,9762,10000,5,TRUE,0.481859430926642,0.481859430926644,1.38777878078145e-15
+"cDC1_identity_module","Identity","UCell","cDC1","Target versus all other cells",238,9762,10000,5,TRUE,0.445612725729505,0.445612725729505,1.11022302462516e-16
+"cDC1_identity_module","Identity","AUCell","cDC1","Target versus all other cells",238,9762,10000,5,TRUE,0.450877093308128,0.450877093308128,5.55111512312578e-17
+"cDC1_identity_module","Identity","JASMINE","cDC1","Target versus all other cells",238,9762,10000,5,TRUE,0.430557564144281,0.430557564144281,5.55111512312578e-17
+"cDC1_identity_module","Identity","VISION","cDC1","Target versus all other cells",238,9762,10000,5,TRUE,0.526335611072948,0.526335611072949,1.55431223447522e-15
+"cDC1_identity_module","Identity","GSVA","cDC1","Target versus all other cells",238,9762,10000,5,TRUE,0.550364214524163,0.550364214524164,1.55431223447522e-15
+"cDC1_identity_module","Identity","singscore","cDC1","Target versus all other cells",238,9762,10000,5,TRUE,0.524137067242386,0.524137067242386,4.44089209850063e-16
+"cDC1_identity_module","Identity","MeanExpr","cDC1","Target versus all other cells",238,9762,10000,5,TRUE,0.431439047653481,0.431439047653481,0
+"cDC1_identity_module","Identity","ssGSEA","cDC1","Target versus all other cells",238,9762,10000,5,TRUE,0.518831164918334,0.518831164918337,2.99760216648792e-15
+"cDC2_identity_module","Identity","AddModuleScore","cDC2","Target versus all other cells",812,9188,10000,7,TRUE,0.750669512171584,0.750669512171594,9.99200722162641e-15
+"cDC2_identity_module","Identity","UCell","cDC2","Target versus all other cells",812,9188,10000,7,TRUE,0.72157099858243,0.721570998582431,8.88178419700125e-16
+"cDC2_identity_module","Identity","AUCell","cDC2","Target versus all other cells",812,9188,10000,7,TRUE,0.725203655013715,0.725203655013716,1.66533453693773e-15
+"cDC2_identity_module","Identity","JASMINE","cDC2","Target versus all other cells",812,9188,10000,7,TRUE,0.648057891960171,0.64805789196017,3.33066907387547e-16
+"cDC2_identity_module","Identity","VISION","cDC2","Target versus all other cells",812,9188,10000,7,TRUE,0.748012239138221,0.748012239138236,1.53210777398272e-14
+"cDC2_identity_module","Identity","GSVA","cDC2","Target versus all other cells",812,9188,10000,7,TRUE,0.749490728429243,0.749490728429254,1.11022302462516e-14
+"cDC2_identity_module","Identity","singscore","cDC2","Target versus all other cells",812,9188,10000,7,TRUE,0.755606611536573,0.755606611536571,1.22124532708767e-15
+"cDC2_identity_module","Identity","MeanExpr","cDC2","Target versus all other cells",812,9188,10000,7,TRUE,0.710776170352848,0.710776170352856,7.43849426498855e-15
+"cDC2_identity_module","Identity","ssGSEA","cDC2","Target versus all other cells",812,9188,10000,7,TRUE,0.76779957419294,0.767799574192945,4.9960036108132e-15
+"pDC_identity_module","Identity","AddModuleScore","pDC","Target versus all other cells",200,9800,10000,6,TRUE,0.779301530612245,0.779301530612227,1.7874590696465e-14
+"pDC_identity_module","Identity","UCell","pDC","Target versus all other cells",200,9800,10000,6,TRUE,0.739942857142857,0.739942857142858,8.88178419700125e-16
+"pDC_identity_module","Identity","AUCell","pDC","Target versus all other cells",200,9800,10000,6,TRUE,0.732267602040816,0.732267602040816,1.11022302462516e-16
+"pDC_identity_module","Identity","JASMINE","pDC","Target versus all other cells",200,9800,10000,6,TRUE,0.725950255102041,0.725950255102042,9.99200722162641e-16
+"pDC_identity_module","Identity","VISION","pDC","Target versus all other cells",200,9800,10000,6,TRUE,0.761328571428571,0.761328571428574,2.66453525910038e-15
+"pDC_identity_module","Identity","GSVA","pDC","Target versus all other cells",200,9800,10000,6,TRUE,0.724319132653061,0.724319132653054,6.77236045021345e-15
+"pDC_identity_module","Identity","singscore","pDC","Target versus all other cells",200,9800,10000,6,TRUE,0.735925510204082,0.735925510204081,1.11022302462516e-16
+"pDC_identity_module","Identity","MeanExpr","pDC","Target versus all other cells",200,9800,10000,6,TRUE,0.738404846938776,0.738404846938776,4.44089209850063e-16
+"pDC_identity_module","Identity","ssGSEA","pDC","Target versus all other cells",200,9800,10000,6,TRUE,0.647466836734694,0.647466836734687,6.77236045021345e-15
+"Proliferating_module","State_shared","AddModuleScore","Proliferating T cell","Target versus all other cells",1250,8750,10000,9,TRUE,0.709810377142857,0.709810377142851,6.10622663543836e-15
+"Proliferating_module","State_shared","UCell","Proliferating T cell","Target versus all other cells",1250,8750,10000,9,TRUE,0.640856228571429,0.640856228571429,3.33066907387547e-16
+"Proliferating_module","State_shared","AUCell","Proliferating T cell","Target versus all other cells",1250,8750,10000,9,TRUE,0.656582354285714,0.656582354285714,5.55111512312578e-16
+"Proliferating_module","State_shared","JASMINE","Proliferating T cell","Target versus all other cells",1250,8750,10000,9,TRUE,0.607958171428571,0.607958171428568,3.77475828372553e-15
+"Proliferating_module","State_shared","VISION","Proliferating T cell","Target versus all other cells",1250,8750,10000,9,TRUE,0.692748342857143,0.692748342857129,1.38777878078145e-14
+"Proliferating_module","State_shared","GSVA","Proliferating T cell","Target versus all other cells",1250,8750,10000,9,TRUE,0.722277028571429,0.722277028571431,1.99840144432528e-15
+"Proliferating_module","State_shared","singscore","Proliferating T cell","Target versus all other cells",1250,8750,10000,9,TRUE,0.689116937142857,0.68911693714286,3.21964677141295e-15
+"Proliferating_module","State_shared","MeanExpr","Proliferating T cell","Target versus all other cells",1250,8750,10000,9,TRUE,0.653123931428571,0.653123931428569,2.66453525910038e-15
+"Proliferating_module","State_shared","ssGSEA","Proliferating T cell","Target versus all other cells",1250,8750,10000,9,TRUE,0.704023222857143,0.704023222857148,5.6621374255883e-15

@@ -1,0 +1,144 @@
+
+===== PBMCPEDIA GSVA SCORING =====
+Cells: 10000 
+Gene features: 33861 
+Modules: 62 
+GSVA version: 2.6.12 
+           used  (Mb) gc trigger  (Mb) limit (Mb) max used  (Mb)
+Ncells 10949355 584.8   17457344 932.4         NA 12334572 658.8
+Vcells 41444793 316.2  105159684 802.4      16384 86027685 656.4
+ℹ 14748588 nonzeros (less than 2^31) and 95.64% sparsity
+
+===== GSVA PARAMETERS =====
+A GSVA::gsvaParam object
+expression data:
+  dgCMatrix [33861, 10000]
+    rows: ENSG00000000003, ENSG00000000005, ..., ENSG00000292309 (33861 total)
+    cols: CATCAAGTCCGCTAGG_SAMN14791305, CCTCACATCTGAACGT_SAMN14791305, ..., ACACCGGTCCTATTCA_SAMN15654548 (10000 total)
+    sparsity: 0.9564437
+using assay: none
+using annotation:
+  geneIdType: Null
+gene sets:
+  list
+    names: Activated_B_cell_module, Activated_migratory_DC_module, ..., Treg_module (62 total)
+    unique identifiers: ENSG00000110848, ENSG00000112149, ..., ENSG00000030419 (326 total)
+gene set size: [1, Inf]
+nonzero values: less than 2^31 (INT_MAX)
+ondisk:  auto 
+kcdf: Gaussian
+kcdfNoneMinSampleSize: 200
+tau: 1
+maxDiff: TRUE
+absRanking: FALSE
+sparse:  TRUE 
+checkNA: auto
+missing data: didn't check
+filterRows:  TRUE 
+
+Starting full GSVA scoring...
+ℹ GSVA version 2.6.12
+ℹ Searching for rows with constant (nonzero) values
+! 5819 rows with constant values throughout the columns
+! Rows with constant values are discarded
+! 2061 rows with constant nonzero values throughout the samples
+! Rows with constant nonzero values are discarded
+ℹ Calculating GSVA ranks
+ℹ GSVA sparse algorithm
+ℹ Row-wise ECDF estimation with Gaussian kernels
+ℹ Calculating row ECDFs
+Estimating ECDFs ■                                  2% |  ETA:  3m
+Estimating ECDFs ■■                                 3% |  ETA:  4m
+Estimating ECDFs ■■                                 4% |  ETA:  4m
+Estimating ECDFs ■■■                                5% |  ETA:  4m
+Estimating ECDFs ■■■                                7% |  ETA:  4m
+Estimating ECDFs ■■■                                8% |  ETA:  4m
+Estimating ECDFs ■■■■                               9% |  ETA:  4m
+Estimating ECDFs ■■■■                              10% |  ETA:  3m
+Estimating ECDFs ■■■■                              12% |  ETA:  3m
+Estimating ECDFs ■■■■■                             13% |  ETA:  3m
+Estimating ECDFs ■■■■■                             14% |  ETA:  3m
+Estimating ECDFs ■■■■■■                            15% |  ETA:  3m
+Estimating ECDFs ■■■■■■                            16% |  ETA:  3m
+Estimating ECDFs ■■■■■■                            17% |  ETA:  3m
+Estimating ECDFs ■■■■■■■                           18% |  ETA:  3m
+Estimating ECDFs ■■■■■■■                           20% |  ETA:  3m
+Estimating ECDFs ■■■■■■■                           21% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■                          22% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■                          23% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■                         25% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■                         26% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■                         28% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■                        29% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■                        30% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■                        31% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■■                       32% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■■                       34% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■■■                      36% |  ETA:  3m
+Estimating ECDFs ■■■■■■■■■■■■                      37% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■                     39% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■                     41% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■                    42% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■                    43% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■                    45% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■                   46% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■                   48% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■                  50% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■                 52% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■                 54% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■                55% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■                57% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■                57% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■               59% |  ETA:  2m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■              64% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■            71% |  ETA:  1m
+Estimating ECDFs ■■■■■■■■■■■■■■■■■■■■■■■■■■        83% |  ETA: 29s
+ℹ Calculating column ranks
+ℹ GSVA sparse algorithm
+ℹ Calculating GSVA scores for 62 gene sets
+ℹ Splitting calculations in 21 chunks of [25981, 481] and 95.343 MiB
+Progress ■■                                 5% | ETA: 36s
+Progress ■■■■                              10% | ETA: 34s
+Progress ■■■■■                             14% | ETA: 32s
+Progress ■■■■■■■■                          24% | ETA: 29s
+Progress ■■■■■■■■■■■                       34% | ETA: 25s
+Progress ■■■■■■■■■■■■■                     38% | ETA: 23s
+Progress ■■■■■■■■■■■■■■■                   48% | ETA: 20s
+Progress ■■■■■■■■■■■■■■■■■                 53% | ETA: 18s
+Progress ■■■■■■■■■■■■■■■■■■■■              63% | ETA: 15s
+Progress ■■■■■■■■■■■■■■■■■■■■■             67% | ETA: 13s
+Progress ■■■■■■■■■■■■■■■■■■■■■■■■          77% | ETA:  9s
+Progress ■■■■■■■■■■■■■■■■■■■■■■■■■■■       87% | ETA:  5s
+Progress ■■■■■■■■■■■■■■■■■■■■■■■■■■■■      91% | ETA:  3s
+Progress ■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■■  100% | ETA:  0s
+✔ Calculations finished
+
+GSVA scoring completed.
+
+Modules affected by internal filtering:
+                                                             Module Input_genes
+Class_switch_module                             Class_switch_module           6
+GC_dark_zone_module                             GC_dark_zone_module           5
+Tissue_resident_macrophage_module Tissue_resident_macrophage_module          15
+                                  Retained_genes
+Class_switch_module                            5
+GC_dark_zone_module                            4
+Tissue_resident_macrophage_module             14
+
+Raw score dimensions: 62 10000 
+Missing modules: 0 
+Score quality validation: PASS
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Modules: 62 
+Total scores: 620000 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: -0.2739663 
+Maximum score: 0.9995381 
+Scoring runtime: 181.2701 seconds
+Total runtime: 184.377 seconds
+
+GSVA SCORING COMPLETED

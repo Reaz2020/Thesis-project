@@ -1,0 +1,98 @@
+
+===== BIOLOGICAL TARGET SELECTION =====
+
+===== IDENTITY MODULES =====
+                 Module                         Target_population Target_cells
+ B_cell_identity_module               Naive B cell; Memory B cell         2500
+    Naive_B_cell_module                              Naive B cell         1250
+   Memory_B_cell_module                             Memory B cell         1250
+    CD4_identity_module Naive CD4 T cell; Memory CD4 T cell; Treg         1250
+    CD8_identity_module       Naive CD8 T cell; Memory CD8 T cell         1250
+            Treg_module                                      Treg          138
+   cDC1_identity_module                                      cDC1          238
+   cDC2_identity_module                                      cDC2          812
+    pDC_identity_module                                       pDC          200
+ Available_genes
+               7
+               7
+               6
+               4
+               4
+               7
+               5
+               7
+               6
+
+===== FUNCTIONAL/SHARED MODULES =====
+                            Module                            Target_population
+              Proliferating_module                         Proliferating T cell
+                  Cytotoxic_module                              CD56dim NK cell
+         Cycling_centrosome_module                         Proliferating T cell
+ Antigen_cross_presentation_module                                         cDC1
+ MHCII_antigen_presentation_module Naive B cell; Memory B cell; cDC1; cDC2; pDC
+ Target_cells Available_genes
+         1250               9
+         1146               8
+         1250               7
+          238               6
+         3750               8
+
+===== ORIGINAL MODULE REFERENCES =====
+                            Module
+            B_cell_identity_module
+               Naive_B_cell_module
+              Memory_B_cell_module
+               CD4_identity_module
+               CD8_identity_module
+                       Treg_module
+              cDC1_identity_module
+              cDC2_identity_module
+               pDC_identity_module
+              Proliferating_module
+                  Cytotoxic_module
+         Cycling_centrosome_module
+ Antigen_cross_presentation_module
+ MHCII_antigen_presentation_module
+                                              Original_genes
+             CD79A, MS4A1, CD19, CD22, PAX5, IGHM, TNFRSF13C
+                  IGHD, IGHM, TCL1A, FCER2, CR2, MS4A1, CD19
+                  CD27, TNFRSF13B, BANK1, CD80, IGHG1, IGHA1
+                                         CD4, IL7R, LTB, MAL
+                                      CD8A, NKG7, CTSW, PRF1
+         FOXP3, IL2RA, CTLA4, IKZF2, TIGIT, TNFRSF18, ENTPD1
+                            CLEC9A, XCR1, BATF3, IRF8, CADM1
+             CD1C, FCER1A, CLEC10A, CST3, CD74, IFI30, CIITA
+                       IL3RA, CLEC4C, TCF4, SPIB, IRF7, GZMB
+ MKI67, TOP2A, TYMS, HMGB2, STMN1, TUBA1B, CENPF, PCNA, MCM5
+           NKG7, GNLY, PRF1, GZMB, GZMH, CTSW, KLRD1, FGFBP2
+             CENPE, KNL1, CDCA7, CEP152, KIF20B, HELLS, MCM9
+                       CLEC9A, XCR1, BATF3, IRF8, TAP1, TAP2
+           CD74, CIITA, IFI30, TAP1, TAP2, B2M, FCER1A, CST3
+                                                                                                                                                                                   Original_module_references
+                   Human B-cell trajectory review\nhttps://www.cell.com/trends/immunology/fulltext/S1471-4906(22)00003-5\n\nCD27 and human memory B cells\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10361737/
+                   Human B-cell trajectory review\nhttps://www.cell.com/trends/immunology/fulltext/S1471-4906(22)00003-5\n\nCD27 and human memory B cells\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10361737/
+                   Human B-cell trajectory review\nhttps://www.cell.com/trends/immunology/fulltext/S1471-4906(22)00003-5\n\nCD27 and human memory B cells\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC10361737/
+                                                                                                       T-bet and GATA3 orchestrate Th1/Th2 differentiation\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC3535338/
+                             Single-cell cytotoxic T/NK programs\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8789099/\n\nCytotoxic genes GZMB/PRF1/GZMH/GNLY\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5931334/
+       Georgiev et al., 2019, FOXP3 Treg program\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC6754763/\n\nKim et al., Science 2015, Helios and Treg stability\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC4627635/
+                                          Villani et al., Science 2017\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5775029/\n\nAnderson et al., Nat Rev Immunol 2021\nhttps://pubmed.ncbi.nlm.nih.gov/32908299/
+                                          Villani et al., Science 2017\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5775029/\n\nAnderson et al., Nat Rev Immunol 2021\nhttps://pubmed.ncbi.nlm.nih.gov/32908299/
+                          pDC markers CLEC4C/CD123/GZMB/TCF4/IRF7\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8984281/\n\nTCF4/E2-2 controls pDC development\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC2631034/
+ Tirosh et al., Science 2016, cell-cycle programs\nhttps://www.science.org/doi/10.1126/science.aad0501\n\nSeurat cell-cycle scoring reference\nhttps://satijalab.org/seurat/articles/cell_cycle_vignette.html
+                             Single-cell cytotoxic T/NK programs\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC8789099/\n\nCytotoxic genes GZMB/PRF1/GZMH/GNLY\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5931334/
+ Tirosh et al., Science 2016, cell-cycle programs\nhttps://www.science.org/doi/10.1126/science.aad0501\n\nSeurat cell-cycle scoring reference\nhttps://satijalab.org/seurat/articles/cell_cycle_vignette.html
+                                          Villani et al., Science 2017\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5775029/\n\nAnderson et al., Nat Rev Immunol 2021\nhttps://pubmed.ncbi.nlm.nih.gov/32908299/
+                                          Villani et al., Science 2017\nhttps://pmc.ncbi.nlm.nih.gov/articles/PMC5775029/\n\nAnderson et al., Nat Rev Immunol 2021\nhttps://pubmed.ncbi.nlm.nih.gov/32908299/
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Identity modules: 9 
+Functional/shared modules: 5 
+Total biological modules: 14 
+Matched WuImmune modules: 10 
+Expected AUROC calculations: 126 
+Target membership validation: PASS
+Original library matching: PASS
+Results directory: PBMCpedia/results/biological_targets 
+
+BIOLOGICAL TARGET SELECTION COMPLETED

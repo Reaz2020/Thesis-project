@@ -1,0 +1,47 @@
+
+===== PBMCPEDIA VISION SCORING =====
+Cells: 10000 
+Gene features: 33861 
+Modules: 62 
+VISION version: 3.0.2 
+Random seed: 123
+           used  (Mb) gc trigger  (Mb) limit (Mb) max used  (Mb)
+Ncells  3735325 199.5    7175101 383.2         NA  4749067 253.7
+Vcells 28593240 218.2   89737842 684.7      16384 73173065 558.3
+VISION signatures created: 62 
+
+Initializing VISION object...
+
+Using 20403/33861 genes detected in 0.10% of cells for signature analysis.
+See the `sig_gene_threshold` input to change this behavior.
+
+
+Using 33861/33861 genes detected in 0.00% of cells for signature analysis.
+See the `sig_gene_threshold` input to change this behavior.
+
+Signature retention validation: PASS
+Signature gene validation: PASS
+Effective normalization: znorm_columns 
+
+Starting VISION scoring...
+Evaluating signature scores on cells...
+
+Evaluating signature-gene importance...
+
+VISION scoring completed.
+Raw score dimensions: 10000 62 
+Score quality validation: PASS
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Modules: 62 
+Total scores: 620000 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: -0.4010339 
+Maximum score: 12.31758 
+Scoring runtime: 2.371914 seconds
+Total runtime: 4.527654 seconds
+
+VISION SCORING COMPLETED

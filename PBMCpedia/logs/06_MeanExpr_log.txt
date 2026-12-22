@@ -1,0 +1,80 @@
+
+===== PBMCPEDIA MEANEXPR SCORING =====
+Cells: 10000 
+Gene features: 33861 
+Modules: 62 
+Completed: Activated_B_cell_module | Genes: 5 
+Completed: Activated_migratory_DC_module | Genes: 5 
+Completed: Adhesion_retention_egress_module | Genes: 6 
+Completed: Adhesion_stromal_interaction_module | Genes: 30 
+Completed: Age_associated_B_module | Genes: 4 
+Completed: Antigen_cross_presentation_module | Genes: 6 
+Completed: Autophagy_lysosomal_module | Genes: 13 
+Completed: B_cell_identity_module | Genes: 7 
+Completed: C1Q_module | Genes: 3 
+Completed: CD39_IL18R_T_module | Genes: 7 
+Completed: CD3_module | Genes: 7 
+Completed: CD4_identity_module | Genes: 4 
+Completed: CD8_identity_module | Genes: 4 
+Completed: cDC1_identity_module | Genes: 5 
+Completed: cDC2_identity_module | Genes: 7 
+Completed: cDC3_identity_module | Genes: 7 
+Completed: Chemokines_IFNG_module | Genes: 6 
+Completed: Class_switch_module | Genes: 6 
+Completed: Cycling_centrosome_module | Genes: 7 
+Completed: Cytotoxic_module | Genes: 8 
+Completed: Early_dysfunction_module | Genes: 7 
+Completed: ECM_remodeling_migration_module | Genes: 9 
+Completed: Effector_activation_module | Genes: 4 
+Completed: Endocytic_uptake_module | Genes: 12 
+Completed: GC_dark_zone_module | Genes: 5 
+Completed: GC_light_zone_module | Genes: 4 
+Completed: HOBIT_tissue_adaptation_module | Genes: 9 
+Completed: IFN_high_DC_module | Genes: 6 
+Completed: IFN_responsive_B_module | Genes: 5 
+Completed: IFN_stimulated_lymphocyte_module | Genes: 6 
+Completed: IFN_stimulated_module | Genes: 21 
+Completed: IL1B_inflammasome_effector_module | Genes: 17 
+Completed: Immediate_early_response_module | Genes: 8 
+Completed: Inflammatory_cDC3_module | Genes: 5 
+Completed: Inflammatory_monocyte_core_module | Genes: 17 
+Completed: Innate_NK_like_T_module | Genes: 10 
+Completed: Innate_sensing_regulation_module | Genes: 10 
+Completed: LAMP3_DC_module | Genes: 8 
+Completed: Lipid_handling_DC_module | Genes: 4 
+Completed: MAIT_like_T_module | Genes: 7 
+Completed: Memory_B_cell_module | Genes: 6 
+Completed: Metabolic_rewiring_module | Genes: 7 
+Completed: MHCII_antigen_presentation_module | Genes: 8 
+Completed: Naive_B_cell_module | Genes: 7 
+Completed: Naive_memory_module | Genes: 10 
+Completed: NFkB_activated_DC_module | Genes: 5 
+Completed: NFkB_feedback_response_module | Genes: 7 
+Completed: pDC_identity_module | Genes: 6 
+Completed: pDC_IFN_producer_module | Genes: 5 
+Completed: Plasma_cell_differentiation_module | Genes: 4 
+Completed: Proliferating_module | Genes: 9 
+Completed: Regulatory_B_module | Genes: 4 
+Completed: S_phase_module | Genes: 6 
+Completed: TCR_NFkB_activation_module | Genes: 10 
+Completed: Terminal_exhaustion_module | Genes: 6 
+Completed: Th1_effector_module | Genes: 4 
+Completed: Th2_module | Genes: 4 
+Completed: Tissue_resident_macrophage_module | Genes: 15 
+Completed: Tolerogenic_DC_module | Genes: 4 
+Completed: Tpex_stemlike_module | Genes: 11 
+Completed: Tph_B_help_module | Genes: 10 
+Completed: Treg_module | Genes: 7 
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Modules: 62 
+Total scores: 620000 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: 0 
+Maximum score: 5.366699 
+Runtime: 2.999161 seconds
+
+MEANEXPR SCORING COMPLETED

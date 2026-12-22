@@ -1,0 +1,14 @@
+Final two-stage ranking follows WuImmune.
+Biological score: equal identity and functional weights.
+Agreement score: equal Spearman and Pearson weights.
+Agreement excludes self-correlations.
+Final mean rank gives both stages equal weight.
+Tied methods retain the same rank.
+All ties at the shortlist cutoff are retained.
+AUROC remains supplementary.
+LOGO is not included in the ranking.
+Full-precision saved results are used.
+Dataset-specific biological targets differ.
+Matched-module comparison is required separately.
+Agreement does not establish biological accuracy.
+No original scores were recalculated.

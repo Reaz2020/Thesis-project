@@ -1,0 +1,6 @@
+"Module","Reason","Status"
+"LAMP3_DC_module","No LAMP3 DC annotation","Not evaluated biologically"
+"Activated_migratory_DC_module","No activated migratory DC annotation","Not evaluated biologically"
+"Terminal_exhaustion_module","No terminal exhaustion annotation","Not evaluated biologically"
+"Plasma_cell_differentiation_module","Plasma cells not included in selected subset","Not evaluated biologically"
+"IFN_stimulated_lymphocyte_module","No IFN-stimulated lymphocyte annotation","Not evaluated biologically"

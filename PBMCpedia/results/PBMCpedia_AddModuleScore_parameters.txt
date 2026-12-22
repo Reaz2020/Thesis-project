@@ -1,0 +1,10 @@
+Method: AddModuleScore
+Input: Normalized RNA data layer
+Cells: 10000
+Modules: 62
+Unique module genes: 326
+Background gene features: 33861
+nbin: 24
+ctrl: 100
+seed: 123
+Seurat version: 5.5.1

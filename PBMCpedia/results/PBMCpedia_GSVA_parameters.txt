@@ -1,0 +1,25 @@
+A GSVA::gsvaParam object
+expression data:
+  dgCMatrix [33861, 10000]
+    rows: ENSG00000000003, ENSG00000000005, ..., ENSG00000292309 (33861 total)
+    cols: CATCAAGTCCGCTAGG_SAMN14791305, CCTCACATCTGAACGT_SAMN14791305, ..., ACACCGGTCCTATTCA_SAMN15654548 (10000 total)
+    sparsity: 0.9564437
+using assay: none
+using annotation:
+  geneIdType: Null
+gene sets:
+  list
+    names: Activated_B_cell_module, Activated_migratory_DC_module, ..., Treg_module (62 total)
+    unique identifiers: ENSG00000110848, ENSG00000112149, ..., ENSG00000030419 (326 total)
+gene set size: [1, Inf]
+nonzero values: less than 2^31 (INT_MAX)
+ondisk:  auto 
+kcdf: Gaussian
+kcdfNoneMinSampleSize: 200
+tau: 1
+maxDiff: TRUE
+absRanking: FALSE
+sparse:  TRUE 
+checkNA: auto
+missing data: didn't check
+filterRows:  TRUE 

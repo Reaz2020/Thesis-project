@@ -1,0 +1,171 @@
+
+===== PBMCPEDIA AUROC EVALUATION =====
+Cells: 10000 
+Identity modules: 9
+Functional/shared modules: 5
+Scoring methods: 9 
+Expected evaluations: 126
+Input validation: PASS
+[PASS] B_cell_identity_module | AddModuleScore | AUROC: 0.974437 
+[PASS] B_cell_identity_module | UCell | AUROC: 0.967965 
+[PASS] B_cell_identity_module | AUCell | AUROC: 0.969125 
+[PASS] B_cell_identity_module | JASMINE | AUROC: 0.960756 
+[PASS] B_cell_identity_module | VISION | AUROC: 0.978199 
+[PASS] B_cell_identity_module | GSVA | AUROC: 0.972955 
+[PASS] B_cell_identity_module | singscore | AUROC: 0.977894 
+[PASS] B_cell_identity_module | MeanExpr | AUROC: 0.967547 
+[PASS] B_cell_identity_module | ssGSEA | AUROC: 0.977615 
+[PASS] Naive_B_cell_module | AddModuleScore | AUROC: 0.968118 
+[PASS] Naive_B_cell_module | UCell | AUROC: 0.965169 
+[PASS] Naive_B_cell_module | AUCell | AUROC: 0.967968 
+[PASS] Naive_B_cell_module | JASMINE | AUROC: 0.939852 
+[PASS] Naive_B_cell_module | VISION | AUROC: 0.970074 
+[PASS] Naive_B_cell_module | GSVA | AUROC: 0.959444 
+[PASS] Naive_B_cell_module | singscore | AUROC: 0.968977 
+[PASS] Naive_B_cell_module | MeanExpr | AUROC: 0.966282 
+[PASS] Naive_B_cell_module | ssGSEA | AUROC: 0.963151 
+[PASS] Memory_B_cell_module | AddModuleScore | AUROC: 0.869534 
+[PASS] Memory_B_cell_module | UCell | AUROC: 0.851275 
+[PASS] Memory_B_cell_module | AUCell | AUROC: 0.854808 
+[PASS] Memory_B_cell_module | JASMINE | AUROC: 0.800872 
+[PASS] Memory_B_cell_module | VISION | AUROC: 0.874321 
+[PASS] Memory_B_cell_module | GSVA | AUROC: 0.856717 
+[PASS] Memory_B_cell_module | singscore | AUROC: 0.876510 
+[PASS] Memory_B_cell_module | MeanExpr | AUROC: 0.852696 
+[PASS] Memory_B_cell_module | ssGSEA | AUROC: 0.881987 
+[PASS] CD4_identity_module | AddModuleScore | AUROC: 0.861515 
+[PASS] CD4_identity_module | UCell | AUROC: 0.843509 
+[PASS] CD4_identity_module | AUCell | AUROC: 0.845364 
+[PASS] CD4_identity_module | JASMINE | AUROC: 0.757796 
+[PASS] CD4_identity_module | VISION | AUROC: 0.858644 
+[PASS] CD4_identity_module | GSVA | AUROC: 0.838937 
+[PASS] CD4_identity_module | singscore | AUROC: 0.857190 
+[PASS] CD4_identity_module | MeanExpr | AUROC: 0.838184 
+[PASS] CD4_identity_module | ssGSEA | AUROC: 0.841331 
+[PASS] CD8_identity_module | AddModuleScore | AUROC: 0.790982 
+[PASS] CD8_identity_module | UCell | AUROC: 0.793466 
+[PASS] CD8_identity_module | AUCell | AUROC: 0.794058 
+[PASS] CD8_identity_module | JASMINE | AUROC: 0.775399 
+[PASS] CD8_identity_module | VISION | AUROC: 0.807714 
+[PASS] CD8_identity_module | GSVA | AUROC: 0.797119 
+[PASS] CD8_identity_module | singscore | AUROC: 0.810750 
+[PASS] CD8_identity_module | MeanExpr | AUROC: 0.786093 
+[PASS] CD8_identity_module | ssGSEA | AUROC: 0.804575 
+[PASS] Treg_module | AddModuleScore | AUROC: 0.747561 
+[PASS] Treg_module | UCell | AUROC: 0.701388 
+[PASS] Treg_module | AUCell | AUROC: 0.713334 
+[PASS] Treg_module | JASMINE | AUROC: 0.674947 
+[PASS] Treg_module | VISION | AUROC: 0.782241 
+[PASS] Treg_module | GSVA | AUROC: 0.795913 
+[PASS] Treg_module | singscore | AUROC: 0.784682 
+[PASS] Treg_module | MeanExpr | AUROC: 0.702427 
+[PASS] Treg_module | ssGSEA | AUROC: 0.783935 
+[PASS] cDC1_identity_module | AddModuleScore | AUROC: 0.481859 
+[PASS] cDC1_identity_module | UCell | AUROC: 0.445613 
+[PASS] cDC1_identity_module | AUCell | AUROC: 0.450877 
+[PASS] cDC1_identity_module | JASMINE | AUROC: 0.430558 
+[PASS] cDC1_identity_module | VISION | AUROC: 0.526336 
+[PASS] cDC1_identity_module | GSVA | AUROC: 0.550364 
+[PASS] cDC1_identity_module | singscore | AUROC: 0.524137 
+[PASS] cDC1_identity_module | MeanExpr | AUROC: 0.431439 
+[PASS] cDC1_identity_module | ssGSEA | AUROC: 0.518831 
+[PASS] cDC2_identity_module | AddModuleScore | AUROC: 0.750670 
+[PASS] cDC2_identity_module | UCell | AUROC: 0.721571 
+[PASS] cDC2_identity_module | AUCell | AUROC: 0.725204 
+[PASS] cDC2_identity_module | JASMINE | AUROC: 0.648058 
+[PASS] cDC2_identity_module | VISION | AUROC: 0.748012 
+[PASS] cDC2_identity_module | GSVA | AUROC: 0.749491 
+[PASS] cDC2_identity_module | singscore | AUROC: 0.755607 
+[PASS] cDC2_identity_module | MeanExpr | AUROC: 0.710776 
+[PASS] cDC2_identity_module | ssGSEA | AUROC: 0.767800 
+[PASS] pDC_identity_module | AddModuleScore | AUROC: 0.779302 
+[PASS] pDC_identity_module | UCell | AUROC: 0.739943 
+[PASS] pDC_identity_module | AUCell | AUROC: 0.732268 
+[PASS] pDC_identity_module | JASMINE | AUROC: 0.725950 
+[PASS] pDC_identity_module | VISION | AUROC: 0.761329 
+[PASS] pDC_identity_module | GSVA | AUROC: 0.724319 
+[PASS] pDC_identity_module | singscore | AUROC: 0.735926 
+[PASS] pDC_identity_module | MeanExpr | AUROC: 0.738405 
+[PASS] pDC_identity_module | ssGSEA | AUROC: 0.647467 
+[PASS] Proliferating_module | AddModuleScore | AUROC: 0.709810 
+[PASS] Proliferating_module | UCell | AUROC: 0.640856 
+[PASS] Proliferating_module | AUCell | AUROC: 0.656582 
+[PASS] Proliferating_module | JASMINE | AUROC: 0.607958 
+[PASS] Proliferating_module | VISION | AUROC: 0.692748 
+[PASS] Proliferating_module | GSVA | AUROC: 0.722277 
+[PASS] Proliferating_module | singscore | AUROC: 0.689117 
+[PASS] Proliferating_module | MeanExpr | AUROC: 0.653124 
+[PASS] Proliferating_module | ssGSEA | AUROC: 0.704023 
+[PASS] Cytotoxic_module | AddModuleScore | AUROC: 0.918917 
+[PASS] Cytotoxic_module | UCell | AUROC: 0.839503 
+[PASS] Cytotoxic_module | AUCell | AUROC: 0.847277 
+[PASS] Cytotoxic_module | JASMINE | AUROC: 0.824785 
+[PASS] Cytotoxic_module | VISION | AUROC: 0.884708 
+[PASS] Cytotoxic_module | GSVA | AUROC: 0.878338 
+[PASS] Cytotoxic_module | singscore | AUROC: 0.873907 
+[PASS] Cytotoxic_module | MeanExpr | AUROC: 0.841332 
+[PASS] Cytotoxic_module | ssGSEA | AUROC: 0.882792 
+[PASS] Cycling_centrosome_module | AddModuleScore | AUROC: 0.672690 
+[PASS] Cycling_centrosome_module | UCell | AUROC: 0.590428 
+[PASS] Cycling_centrosome_module | AUCell | AUROC: 0.611286 
+[PASS] Cycling_centrosome_module | JASMINE | AUROC: 0.610060 
+[PASS] Cycling_centrosome_module | VISION | AUROC: 0.698095 
+[PASS] Cycling_centrosome_module | GSVA | AUROC: 0.694999 
+[PASS] Cycling_centrosome_module | singscore | AUROC: 0.704758 
+[PASS] Cycling_centrosome_module | MeanExpr | AUROC: 0.621702 
+[PASS] Cycling_centrosome_module | ssGSEA | AUROC: 0.707509 
+[PASS] Antigen_cross_presentation_module | AddModuleScore | AUROC: 0.437796 
+[PASS] Antigen_cross_presentation_module | UCell | AUROC: 0.405422 
+[PASS] Antigen_cross_presentation_module | AUCell | AUROC: 0.411367 
+[PASS] Antigen_cross_presentation_module | JASMINE | AUROC: 0.381820 
+[PASS] Antigen_cross_presentation_module | VISION | AUROC: 0.425973 
+[PASS] Antigen_cross_presentation_module | GSVA | AUROC: 0.450719 
+[PASS] Antigen_cross_presentation_module | singscore | AUROC: 0.417716 
+[PASS] Antigen_cross_presentation_module | MeanExpr | AUROC: 0.380923 
+[PASS] Antigen_cross_presentation_module | ssGSEA | AUROC: 0.413244 
+[PASS] MHCII_antigen_presentation_module | AddModuleScore | AUROC: 0.678708 
+[PASS] MHCII_antigen_presentation_module | UCell | AUROC: 0.638905 
+[PASS] MHCII_antigen_presentation_module | AUCell | AUROC: 0.633177 
+[PASS] MHCII_antigen_presentation_module | JASMINE | AUROC: 0.580869 
+[PASS] MHCII_antigen_presentation_module | VISION | AUROC: 0.656181 
+[PASS] MHCII_antigen_presentation_module | GSVA | AUROC: 0.571720 
+[PASS] MHCII_antigen_presentation_module | singscore | AUROC: 0.599885 
+[PASS] MHCII_antigen_presentation_module | MeanExpr | AUROC: 0.652314 
+[PASS] MHCII_antigen_presentation_module | ssGSEA | AUROC: 0.567672 
+
+AUROC verification: PASS
+
+===== AUROC METHOD RANKING =====
+ Rank         Method Identity_mean State_shared_mean Combined_mean
+    1 AddModuleScore     0.8026643         0.6835843     0.7431243
+    2         VISION     0.8118744         0.6715410     0.7417077
+    3           GSVA     0.8050288         0.6636106     0.7343197
+    4      singscore     0.8101859         0.6570766     0.7336312
+    5         ssGSEA     0.7985212         0.6550480     0.7267846
+    6         AUCell     0.7836673         0.6319380     0.7078027
+    7       MeanExpr     0.7770944         0.6298789     0.7034866
+    8          UCell     0.7810998         0.6230230     0.7020614
+    9        JASMINE     0.7460208         0.6010986     0.6735597
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Identity modules: 9
+Functional/shared modules: 5
+Methods: 9 
+Total AUROC calculations: 126 
+Matched calculations: 90 
+Missing AUROC values: 0 
+Maximum verification difference: 5.67324e-14 
+AUROC verification: PASS
+ROC curves: 126
+Figure files: 8
+
+===== BEST METHOD =====
+         Method Identity_mean State_shared_mean Combined_mean
+ AddModuleScore     0.8026643         0.6835843     0.7431243
+
+Results directory: PBMCpedia/results/AUROC 
+Figures directory: PBMCpedia/figures/AUROC 
+Runtime: 10.75232 seconds
+
+PBMCPEDIA AUROC EVALUATION COMPLETED

@@ -1,0 +1,63 @@
+
+===== PBMCPEDIA AUCELL SCORING =====
+Cells: 10000 
+Gene features: 33861 
+Modules: 62 
+AUCell version: 1.34.0 
+           used  (Mb) gc trigger  (Mb) limit (Mb) max used  (Mb)
+Ncells  9675770 516.8   17436950 931.3         NA 10520324 561.9
+Vcells 39142334 298.7  102396758 781.3      16384 83788804 639.3
+
+===== AUCELL CONFIGURATION =====
+Batch size: 500 
+Total batches: 20 
+Ranking fraction: 0.05 
+aucMaxRank: 1694 
+normAUC: TRUE 
+CPU cores: 1 
+Random seed: 123 
+
+===== CELL DETECTION SUMMARY =====
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  168.0   822.8  1324.0  1474.9  1919.0  7117.0 
+Cells below aucMaxRank: 6762 
+
+Starting AUCell scoring...
+Completed batch: 1 / 20 | Cells completed: 500 
+Completed batch: 2 / 20 | Cells completed: 1000 
+Completed batch: 3 / 20 | Cells completed: 1500 
+Completed batch: 4 / 20 | Cells completed: 2000 
+Completed batch: 5 / 20 | Cells completed: 2500 
+Completed batch: 6 / 20 | Cells completed: 3000 
+Completed batch: 7 / 20 | Cells completed: 3500 
+Completed batch: 8 / 20 | Cells completed: 4000 
+Completed batch: 9 / 20 | Cells completed: 4500 
+Completed batch: 10 / 20 | Cells completed: 5000 
+Completed batch: 11 / 20 | Cells completed: 5500 
+Completed batch: 12 / 20 | Cells completed: 6000 
+Completed batch: 13 / 20 | Cells completed: 6500 
+Completed batch: 14 / 20 | Cells completed: 7000 
+Completed batch: 15 / 20 | Cells completed: 7500 
+Completed batch: 16 / 20 | Cells completed: 8000 
+Completed batch: 17 / 20 | Cells completed: 8500 
+Completed batch: 18 / 20 | Cells completed: 9000 
+Completed batch: 19 / 20 | Cells completed: 9500 
+Completed batch: 20 / 20 | Cells completed: 10000 
+
+Score quality validation: PASS
+
+===== FINAL SUMMARY =====
+Cells: 10000 
+Modules: 62 
+Total scores: 620000 
+Batches completed: 20 
+Missing scores: 0 
+Infinite scores: 0 
+Constant modules: 0 
+Minimum score: 0 
+Maximum score: 0.9982254 
+aucMaxRank: 1694 
+Cells below aucMaxRank: 6762 
+Runtime: 26.45968 seconds
+
+AUCELL SCORING COMPLETED

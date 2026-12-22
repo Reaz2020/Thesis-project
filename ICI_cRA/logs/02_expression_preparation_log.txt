@@ -1,0 +1,89 @@
+
+===== DATASET LOADED =====
+Cells: 7788 
+Features: 14559 
+
+===== EXPRESSION LAYERS =====
+Expression dimensions: 14559 7788 
+Counts dimensions: 14559 7788 
+
+===== EXPRESSION VALIDATION =====
+       Layer Genes Cells Minimum     Maximum Nonzero_entries
+1 SCT_counts 14559  7788       0 4358.000000        20100081
+2   SCT_data 14559  7788       0    8.379998        20100081
+Missing or infinite values: NONE
+Negative values: NONE
+Expression validation: PASS
+
+===== SCT TRANSFORMATION CHECK =====
+Maximum difference from log1p(SCT counts): 8.881784e-16 
+Matches log1p(SCT counts): TRUE 
+
+===== GENE BACKGROUND =====
+Total genes: 14559 
+Genes with positive expression: 13513 
+All-zero genes: 1046 
+Genes retained in initial scoring background: 14559 
+
+===== MODULE GENE VALIDATION =====
+Original genes: 327 
+Available genes: 324 
+Detected genes: 321 
+
+Missing genes:
+[1] "ITGAE"   "CASP1"   "TRAV1-2"
+
+Available but undetected genes:
+[1] "IL13" "IL4"  "IL5" 
+
+===== DETECTION BY DISEASE =====
+RA cells: 4084 
+ICI cells: 3704 
+Module genes detected in RA: 320 
+Module genes detected in ICI: 320 
+Module genes detected in both: 319 
+
+===== FINAL MODULE COVERAGE =====
+Fully detected modules: 58 
+Partially detected modules: 4 
+Empty modules: 0 
+Minimum detected module size: 1 
+
+Modules with incomplete detection:
+                            Module Original_genes Available_genes
+    HOBIT_tissue_adaptation_module              9               8
+ IL1B_inflammasome_effector_module             17              16
+                MAIT_like_T_module              7               6
+                        Th2_module              4               4
+ Detected_genes Missing_genes Undetected_genes Detected_coverage_percentage
+              8         ITGAE                                      88.88889
+             16         CASP1                                      94.11765
+              6       TRAV1-2                                      85.71429
+              1                 IL13; IL4; IL5                     25.00000
+
+===== MINIMUM MODULE SIZE CHECK =====
+Modules with fewer than three detected genes: 1 
+       Module Original_genes Available_genes Detected_genes Missing_genes
+57 Th2_module              4               4              1              
+   Undetected_genes Detected_coverage_percentage
+57   IL13; IL4; IL5                           25
+Warning message:
+Some modules require review before scoring. 
+
+===== FINAL EXPRESSION SUMMARY =====
+Cells: 7788 
+Initial gene background: 14559 
+Original modules: 62 
+Original module genes: 327 
+Available module genes: 324 
+Detected module genes: 321 
+Prepared modules: 62 
+Empty modules: 0 
+Selected methods: 4
+
+Expression preparation completed.
+Results directory: ICI_cRA/results/expression_preparation 
+Prepared modules directory: ICI_cRA/data 
+Runtime: 21.52215 seconds
+
+ICI_cRA EXPRESSION PREPARATION COMPLETED
