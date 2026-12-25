@@ -1,0 +1,2 @@
+"Method","Assay","Layer","Cells","Modules","Background_genes","nbin","ctrl","Seed","Scoring_runtime_seconds","Seurat_version"
+"AddModuleScore","RNA","data",96857,62,324,24,10,123,4.30876803398132,"5.5.1"

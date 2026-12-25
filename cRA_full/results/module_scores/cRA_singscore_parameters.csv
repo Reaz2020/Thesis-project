@@ -1,0 +1,2 @@
+"Method","Assay","Layer","Cells","Modules","Background_genes","Ties_method","Center_score","Known_direction","Seed","Scoring_runtime_seconds","Package_version"
+"singscore","RNA","data",96857,62,324,"average",TRUE,TRUE,123,173.273452997208,"1.32.0"

@@ -1,0 +1,2 @@
+"Method","Assay","Layer","Cells","Modules","Background_genes","kcdf","minSize","maxSize","tau","maxDiff","absRanking","sparse","filterRows","Seed","Scoring_runtime_seconds","GSVA_version"
+"GSVA","RNA","data",96857,62,324,"Gaussian",1,Inf,1,TRUE,FALSE,TRUE,TRUE,123,1644.02567791939,"2.6.12"
